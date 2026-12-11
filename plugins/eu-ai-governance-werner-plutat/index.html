@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lexbeam · Source-grounded EU AI Act governance for Claude</title>
+<meta name="description" content="Open-source EU AI Act governance for Claude. Classify systems, coordinate DPIA and FRIA work, assess vendors, review policies, and assemble traceable evidence." />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.bunny.net" />
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+<link href="https://fonts.bunny.net/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,wght@1,400;1,500&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --cream:#f4efe5;
+    --elev:#faf6ef;
+    --slate:#0e3d5c;
+    --slate-deep:#0a2d44;
+    --amber:#c87533;
+    --hair:#c8bfae;
+    --tert:#9ca3af;
+    --ink:#1a2230;
+    --ink-soft:#384455;
+
+    --f-sans:'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+    --f-mono:'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+    --f-serif:'Source Serif 4', ui-serif, Georgia, 'Times New Roman', serif;
+
+    --maxw:1120px;
+    --gutter:48px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--f-sans);
+    font-weight:400;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+    position:relative;
+    min-height:100vh;
+  }
+
+  a{color:inherit}
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--slate);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  ::selection{ background:rgba(14,61,92,.18); color:var(--slate-deep); }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 var(--gutter);
+    position:relative;
+    z-index:2;
+  }
+
+  /* ------- Nav ------- */
+  .nav{
+    position:sticky; top:0; z-index:40;
+    background:rgba(244,239,229,.82);
+    backdrop-filter:saturate(1.1) blur(10px);
+    -webkit-backdrop-filter:saturate(1.1) blur(10px);
+    border-bottom:1px solid rgba(200,191,174,.55);
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .brand{
+    display:flex; align-items:baseline; gap:10px;
+    text-decoration:none; color:var(--slate-deep);
+    font-weight:600; letter-spacing:-0.01em; font-size:17px;
+  }
+  .brand .mark{
+    width:22px; height:22px; border-radius:50%;
+    background:var(--slate);
+    display:inline-block;
+    position:relative; top:4px;
+  }
+  .brand .mark::after{
+    content:""; position:absolute; inset:5px;
+    border-radius:50%;
+    background:var(--cream);
+  }
+  .brand .tag{ font-family:var(--f-mono); font-size:11px; color:var(--ink-soft); letter-spacing:.02em; font-weight:400;}
+  .nav-right{ display:flex; align-items:center; gap:22px; }
+  .nav-link{
+    text-decoration:none;
+    font-family:var(--f-mono);
+    font-size:12.5px;
+    color:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .nav-link:hover{ color:var(--slate); }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:var(--f-sans);
+    font-size:14px; font-weight:500;
+    padding:9px 16px;
+    border-radius:999px;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:transform .15s ease, background .2s ease, color .2s ease;
+    cursor:pointer;
+    background:transparent;
+  }
+  .btn-primary{
+    background:var(--slate); color:var(--cream);
+  }
+  .btn-primary:hover{ background:var(--slate-deep); }
+  .btn-ghost{
+    color:var(--slate-deep);
+    border:1px solid var(--hair);
+    background:var(--elev);
+  }
+  .btn-ghost:hover{ border-color:var(--slate); }
+  .btn .arrow{ transition:transform .2s ease; }
+  .btn:hover .arrow{ transform:translateX(2px); }
+
+  /* ------- Hero ------- */
+  .hero{
+    padding:120px 0 96px;
+    position:relative;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:var(--f-mono);
+    font-size:11.5px; letter-spacing:.08em;
+    color:var(--ink-soft); text-transform:uppercase;
+    margin-bottom:36px;
+  }
+  .eyebrow .dot{
+    width:6px; height:6px; border-radius:50%;
+    background:var(--amber);
+    box-shadow:0 0 0 3px rgba(200,117,51,.14);
+  }
+  .hero h1{
+    font-family:var(--f-sans);
+    font-weight:500;
+    font-size:clamp(40px, 6.2vw, 82px);
+    line-height:1.02;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+    margin:0 0 40px;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero h1 .hl{ color:var(--slate); }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--ink-soft);
+  }
+  .hero-lede{
+    font-size:19px; line-height:1.55;
+    color:var(--ink-soft);
+    max-width:62ch;
+    margin:0 0 40px;
+  }
+  .hero-actions{
+    display:flex; flex-wrap:wrap; align-items:center; gap:18px;
+    margin-bottom:28px;
+  }
+  .install-pill{
+    display:inline-flex; align-items:center; gap:14px;
+    background:var(--elev);
+    border:1px solid var(--hair);
+    border-radius:999px;
+    padding:10px 16px 10px 18px;
+    font-family:var(--f-mono);
+    font-size:13.5px;
+    color:var(--slate-deep);
+    box-shadow:0 1px 0 rgba(14,45,68,.04), 0 18px 40px -20px rgba(14,45,68,.18);
+    max-width:100%;
+    overflow:hidden;
+  }
+  .install-pill .prompt{ color:var(--amber); user-select:none;}
+  .install-pill code{
+    font-family:inherit;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .install-pill .copy{
+    font-family:var(--f-mono);
+    font-size:11px;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    background:transparent;
+    border:1px solid var(--hair);
+    color:var(--ink-soft);
+    padding:5px 9px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all .2s ease;
+  }
+  .install-pill .copy:hover{ color:var(--slate); border-color:var(--slate);}
+  .install-pill .copy.ok{ color:var(--slate); border-color:var(--slate); background:rgba(14,61,92,.04);}
+  .jump-link{
+    font-family:var(--f-mono);
+    font-size:12.5px;
+    letter-spacing:.02em;
+    color:var(--slate);
+    text-decoration:none;
+    border-bottom:1px dashed var(--slate);
+    padding-bottom:2px;
+  }
+  .jump-link:hover{ color:var(--slate-deep); border-color:var(--slate-deep);}
+
+  .hero-meta{
+    display:flex; flex-wrap:wrap; gap:28px;
+    margin-top:72px;
+    padding-top:28px;
+    border-top:1px solid var(--hair);
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    color:var(--ink-soft);
+    letter-spacing:.03em;
+    text-transform:uppercase;
+  }
+  .hero-meta b{ color:var(--slate-deep); font-weight:500;}
+
+  /* ------- Deadline strip ------- */
+  .deadline{
+    background:var(--elev);
+    border-top:1px solid var(--hair);
+    border-bottom:1px solid var(--hair);
+    padding:18px 0;
+  }
+  .deadline-row{
+    display:grid;
+    grid-template-columns:auto 1fr auto auto;
+    gap:32px;
+    align-items:center;
+    font-family:var(--f-mono);
+    font-size:12.5px;
+    color:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .deadline-label{
+    display:flex; align-items:center; gap:10px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-size:11px;
+    color:var(--ink-soft);
+  }
+  .deadline-label .dot{
+    width:7px; height:7px; border-radius:50%;
+    background:var(--amber);
+  }
+  .deadline-target{ color:var(--slate-deep); font-weight:500; }
+  .deadline-days{ color:var(--slate-deep); font-weight:500; }
+  .deadline-today{ color:var(--tert); }
+
+  /* ------- Section scaffolding ------- */
+  section{ padding:112px 0; position:relative;}
+  .section-head{
+    display:block;
+    margin-bottom:56px;
+    align-items:start;
+  }
+  .section-title{
+    font-family:var(--f-sans);
+    font-weight:500;
+    font-size:clamp(28px, 3.4vw, 44px);
+    line-height:1.1;
+    letter-spacing:-0.025em;
+    color:var(--ink);
+    margin:0 0 16px;
+    max-width:22ch;
+    text-wrap:balance;
+  }
+  .section-sub{
+    color:var(--ink-soft);
+    max-width:58ch;
+    font-size:17px;
+  }
+
+  /* ------- Commands grid ------- */
+  .cmd-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--hair);
+    border:1px solid var(--hair);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .cmd{
+    background:var(--elev);
+    padding:28px 28px 32px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    min-height:200px;
+    transition:background .2s ease;
+  }
+  .cmd:hover{ background:#fffaf0;}
+  .cmd-name{
+    font-family:var(--f-mono);
+    font-size:14px;
+    color:var(--slate);
+    font-weight:500;
+    letter-spacing:-0.005em;
+    overflow-wrap:anywhere;
+  }
+  .cmd-desc{
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.5;
+  }
+  .cmd-meta{
+    margin-top:auto;
+    font-family:var(--f-mono);
+    font-size:11px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--tert);
+    display:flex; gap:14px;
+  }
+
+  /* ------- Worked example ------- */
+  .example{
+    background:var(--elev);
+    border:1px solid var(--hair);
+    border-radius:6px;
+    overflow:hidden;
+  }
+  .example-bar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 20px;
+    border-bottom:1px solid var(--hair);
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    background:var(--cream);
+  }
+  .example-bar .session{ color:var(--tert);}
+  .example-body{ padding:8px 0;}
+  .turn{
+    padding:24px 28px;
+    border-bottom:1px dashed var(--hair);
+  }
+  .turn:last-child{ border-bottom:none;}
+  .turn-label{
+    font-family:var(--f-mono);
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--tert);
+    margin-bottom:10px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .turn-label .caret{ color:var(--slate);}
+  .turn-prompt{
+    font-family:var(--f-mono);
+    font-size:14px;
+    color:var(--slate-deep);
+    line-height:1.55;
+    max-width:80ch;
+  }
+  .turn-system{
+    font-family:var(--f-mono);
+    font-size:13px;
+    color:var(--ink-soft);
+    line-height:1.55;
+  }
+  .chips{
+    display:flex; flex-wrap:wrap; gap:10px;
+    margin-top:14px;
+  }
+  .chip{
+    display:inline-flex; align-items:stretch;
+    border:1px solid var(--hair);
+    border-radius:999px;
+    background:var(--cream);
+    font-family:var(--f-mono);
+    font-size:12px;
+    overflow:hidden;
+  }
+  .chip .k{
+    padding:6px 10px 6px 12px;
+    color:var(--ink-soft);
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    font-size:10.5px;
+    display:inline-flex; align-items:center;
+    border-right:1px solid var(--hair);
+    background:var(--elev);
+  }
+  .chip .v{
+    padding:6px 12px 6px 10px;
+    color:var(--slate-deep);
+    display:inline-flex; align-items:center; gap:7px;
+    font-weight:500;
+  }
+  .chip .swatch{
+    width:6px; height:6px; border-radius:50%;
+    background:var(--slate);
+  }
+  .chip.high .swatch{ background:var(--amber);}
+  .chip.high .v{ color:var(--amber);}
+  .chip.ok .swatch{ background:#2f6f4e;}
+  .chip.ok .v{ color:#2f6f4e;}
+
+  .analysis{
+    font-family:var(--f-sans);
+    font-size:15px; line-height:1.6;
+    color:var(--ink-soft);
+    margin-top:10px;
+    max-width:70ch;
+  }
+  .analysis .ref{
+    font-family:var(--f-mono);
+    color:var(--slate);
+    font-size:13px;
+  }
+  .evidence{
+    margin-top:16px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--hair);
+    border:1px solid var(--hair);
+  }
+  .ev{
+    background:var(--elev);
+    padding:14px 16px;
+    font-family:var(--f-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+    display:flex; flex-direction:column; gap:4px;
+  }
+  .ev b{
+    color:var(--slate-deep);
+    font-weight:500;
+    font-size:12.5px;
+    overflow-wrap:anywhere;
+  }
+  .ev .hint{ color:var(--tert); font-size:10.5px; letter-spacing:.05em; text-transform:uppercase;}
+
+  .example-foot{
+    padding:18px 28px;
+    border-top:1px solid var(--hair);
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    color:var(--tert);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    background:var(--cream);
+  }
+  .example-foot a{ color:var(--slate); text-decoration:none; border-bottom:1px dashed var(--slate); padding-bottom:1px;}
+
+  /* ------- Founder ------- */
+  .founder{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:72px;
+    align-items:start;
+  }
+  .founder-card{
+    display:flex; align-items:center; gap:20px;
+  }
+  .monogram{
+    width:72px; height:72px;
+    border-radius:50%;
+    background:var(--slate);
+    color:var(--cream);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--f-sans);
+    font-weight:500;
+    font-size:22px;
+    letter-spacing:-0.01em;
+    flex:none;
+  }
+  .founder-meta .name{
+    font-size:18px;
+    font-weight:500;
+    color:var(--ink);
+    letter-spacing:-0.01em;
+  }
+  .founder-meta .title{
+    font-family:var(--f-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+    margin-top:4px;
+    letter-spacing:.02em;
+  }
+  .founder-meta .cv{
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    color:var(--tert);
+    margin-top:10px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  .founder-quote{
+    font-family:var(--f-serif);
+    font-style:italic;
+    font-weight:400;
+    font-size:clamp(22px, 2.4vw, 30px);
+    line-height:1.35;
+    color:var(--slate-deep);
+    letter-spacing:-0.005em;
+    max-width:32ch;
+    margin:0;
+    position:relative;
+    padding-left:24px;
+  }
+  .founder-quote::before{
+    content:"";
+    position:absolute; left:0; top:10px; bottom:10px;
+    width:2px;
+    background:var(--amber);
+  }
+  .founder-quote cite{
+    display:block;
+    margin-top:16px;
+    font-family:var(--f-mono);
+    font-style:normal;
+    font-size:11px;
+    letter-spacing:.06em;
+    color:var(--tert);
+    text-transform:uppercase;
+  }
+
+  /* ------- Install ------- */
+  .install{
+    background:var(--slate-deep);
+    color:var(--cream);
+    padding:88px 0;
+    margin-top:0;
+    position:relative;
+  }
+  .install::before{
+    content:""; position:absolute; inset:0;
+    pointer-events:none;
+  }
+  .install .wrap{ position:relative; z-index:1;}
+  .install .section-title{ color:var(--cream);}
+  .install .section-sub{ color:rgba(244,239,229,.7);}
+  .install-block{
+    margin-top:40px;
+    background:rgba(0,0,0,.25);
+    border:1px solid rgba(244,239,229,.14);
+    border-radius:6px;
+    padding:22px 24px;
+    display:flex; align-items:center; justify-content:space-between;
+    gap:20px;
+    font-family:var(--f-mono);
+    font-size:15px;
+  }
+  .install-block .cmd-line{
+    color:var(--cream);
+    white-space:pre;
+    overflow-x:auto;
+  }
+  .install-block .cmd-line .prompt{ color:var(--amber); margin-right:10px;}
+  .install-block .copy-big{
+    font-family:var(--f-mono);
+    font-size:11.5px; letter-spacing:.06em;
+    text-transform:uppercase;
+    background:var(--amber);
+    color:var(--slate-deep);
+    border:none;
+    padding:10px 16px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:transform .15s ease, background .2s ease;
+    flex:none;
+  }
+  .install-block .copy-big:hover{ background:#d98646;}
+  .install-block .copy-big.ok{ background:var(--cream); }
+  .install-note{
+    margin-top:22px;
+    font-family:var(--f-mono);
+    font-size:12.5px;
+    color:rgba(244,239,229,.6);
+    letter-spacing:.02em;
+    line-height:1.7;
+    display:grid; grid-template-columns:14ch 1fr; row-gap:6px; column-gap:16px;
+    max-width:640px;
+  }
+  .install-note b{ color:var(--amber); font-weight:400;}
+
+  /* ------- Legal ------- */
+  .legal-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .legal-card{
+    background:var(--elev);
+    border:1px solid var(--hair);
+    border-radius:6px;
+    padding:28px 28px 24px;
+    display:flex; flex-direction:column; gap:14px;
+  }
+  .legal-card h4{
+    font-family:var(--f-sans);
+    font-size:18px; font-weight:500;
+    color:var(--ink);
+    letter-spacing:-0.01em;
+    margin:0;
+  }
+  .legal-card .stub{
+    font-family:var(--f-mono);
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--slate); margin-bottom:-6px;
+  }
+  .legal-card p{
+    margin:0; color:var(--ink-soft); font-size:14.5px; line-height:1.55;
+  }
+  .legal-card a{
+    margin-top:auto;
+    align-self:flex-start;
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    color:var(--slate);
+    text-decoration:none;
+    border-bottom:1px dashed var(--slate);
+    padding-bottom:2px;
+    padding-top:4px;
+  }
+  .legal-card a:hover{ color:var(--slate-deep); border-color:var(--slate-deep);}
+
+  /* ------- Changelog ------- */
+  .changelog{
+    border-top:1px solid var(--hair);
+  }
+  .log-row{
+    display:grid;
+    grid-template-columns: 140px 1fr auto;
+    gap:32px;
+    padding:26px 0;
+    border-bottom:1px solid var(--hair);
+    align-items:baseline;
+  }
+  .log-date{
+    font-family:var(--f-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:10px;
+  }
+  .log-date .ver{
+    background:var(--cream);
+    border:1px solid var(--hair);
+    padding:3px 7px;
+    border-radius:3px;
+    color:var(--slate-deep);
+    font-size:11px;
+  }
+  .log-entry{
+    font-size:16px;
+    color:var(--ink);
+    max-width:60ch;
+    line-height:1.55;
+  }
+  .log-entry .label{
+    display:inline-block;
+    font-family:var(--f-mono);
+    font-size:10.5px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--slate);
+    background:var(--cream);
+    border:1px solid var(--hair);
+    padding:2px 7px;
+    border-radius:3px;
+    margin-right:8px;
+    vertical-align:1px;
+  }
+  .log-more{
+    font-family:var(--f-mono);
+    font-size:11.5px;
+    color:var(--tert);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+
+  /* ------- Footer ------- */
+  footer{
+    border-top:1px solid var(--hair);
+    padding:48px 0 56px;
+    background:var(--cream);
+  }
+  .foot{
+    display:grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap:40px;
+    font-family:var(--f-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .foot h5{
+    font-family:var(--f-mono);
+    font-weight:500;
+    font-size:10.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--tert);
+    margin:0 0 14px;
+  }
+  .foot a{
+    display:block;
+    color:var(--ink-soft);
+    text-decoration:none;
+    padding:3px 0;
+  }
+  .foot a:hover{ color:var(--slate);}
+  .foot .disclaimer{
+    color:var(--tert);
+    font-size:11.5px;
+    line-height:1.6;
+    max-width:34ch;
+  }
+  .foot-bottom{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px solid var(--hair);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px;
+    font-family:var(--f-mono);
+    font-size:11px;
+    color:var(--tert);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+
+  /* ------- Responsive ------- */
+  @media (max-width: 1080px){
+    :root{ --gutter:40px; }
+    .cmd-grid{ grid-template-columns:repeat(2,1fr);}
+    .evidence{ grid-template-columns:repeat(2,1fr);}
+    .founder{ gap:48px;}
+  }
+  @media (max-width: 840px){
+    :root{ --gutter:28px; }
+    .hero{ padding:88px 0 72px;}
+    section{ padding:88px 0;}
+    .section-head{ display:block;}
+    .founder{ grid-template-columns:1fr; gap:40px;}
+    .legal-grid{ grid-template-columns:1fr; gap:16px;}
+    .foot{ grid-template-columns:1fr 1fr; gap:32px;}
+    .deadline-row{ grid-template-columns:1fr; gap:10px; text-align:left;}
+    .log-row{ grid-template-columns:1fr; gap:8px; padding:20px 0;}
+    .install-block{ flex-direction:column; align-items:stretch; gap:14px;}
+    .install-block .copy-big{ align-self:flex-start;}
+    .install-note{ grid-template-columns:1fr;}
+  }
+  @media (max-width: 480px){
+    :root{ --gutter:20px; }
+    .nav-right .nav-link{ display:none;}
+    .hero h1{ letter-spacing:-0.028em;}
+    .install-pill{ font-size:12px;}
+    .cmd-grid{ grid-template-columns:1fr;}
+    .evidence{ grid-template-columns:1fr;}
+    .foot{ grid-template-columns:1fr;}
+    .hero-meta{ gap:12px; flex-direction:column;}
+    .brand .tag{ display:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Lexbeam">
+      <span class="mark" aria-hidden="true"></span>
+      <span>Lexbeam</span>
+      <span class="tag">// legal engineering</span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-link" href="#example">worked example</a>
+      <a class="nav-link" href="#commands">commands</a>
+      <a class="nav-link" href="https://github.com/lexbeam-software/eu-ai-governance-plugin" rel="noopener">github</a>
+      <a class="btn btn-primary" href="#install">
+        Install
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ============== HERO ============== -->
+<header class="hero">
+  <div class="wrap">
+    <h1>
+      EU AI Act <span class="hl">governance work</span>, grounded at the point of decision.
+    </h1>
+
+    <p class="hero-lede">
+      An open-source Claude plugin for classification, DPIA and FRIA coordination, vendor and policy review, and traceable evidence packs. Embedded guidance is reviewed against enacted law; the Lexbeam MCP returns versioned legal summaries, obligations, deadlines, and official source links.
+    </p>
+
+    <div class="hero-actions">
+      <div class="install-pill" role="group" aria-label="Install command">
+        <span class="prompt" aria-hidden="true">$</span>
+        <code id="install-cmd-hero">claude plugin marketplace add lexbeam-software/eu-ai-governance-plugin</code>
+        <button class="copy" data-copy="#install-cmd-hero" aria-label="Copy install command">Copy</button>
+      </div>
+      <a class="jump-link" href="#example">→ see a worked example</a>
+    </div>
+
+    <div class="hero-meta">
+      <span><b>v1.2.1</b> · Apache 2.0</span>
+      <span><b>Source dated</b> · 6 Aug 2026 · standards 20 Oct 2026</span>
+      <span><b>EN / DE</b> · bilingual output</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============== DEADLINE ============== -->
+<section class="deadline" aria-label="EU AI Act high-risk deadline" style="padding:0;">
+  <div class="wrap" style="padding-top:18px; padding-bottom:18px;">
+    <div class="deadline-row">
+      <span class="deadline-label">
+        <span class="dot" aria-hidden="true"></span>
+        EU AI Act · Annex III high-risk rules
+      </span>
+      <span class="deadline-today">today · <span id="today-date">—</span></span>
+      <span class="deadline-target">target · Dec 2, 2027</span>
+      <span class="deadline-days"><span id="days-left">—</span> days remaining</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== COMMANDS ============== -->
+<section id="commands">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Six bounded workflows, each with evidence and a source note.</h2>
+        <p class="section-sub">The commands separate supplied facts, legal duties, national-law questions, contractual controls, and recommended practice.</p>
+      </div>
+    </div>
+
+    <div class="cmd-grid">
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:classify-ai-risk</div>
+        <p class="cmd-desc">Tests scope, every Article 5 prohibition, Article 6 and Annex I/III, Article 50, GPAI duties, roles, and dates.</p>
+        <div class="cmd-meta"><span>art. 5 · art. 6 · annex i/iii</span></div>
+      </article>
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:run-dpia</div>
+        <p class="cmd-desc">Runs a structured Data Protection Impact Assessment with GDPR Art. 35 scaffolding and AI-specific risk prompts.</p>
+        <div class="cmd-meta"><span>gdpr art. 35</span></div>
+      </article>
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:assess-ai-vendor</div>
+        <p class="cmd-desc">Builds a role map and evidence matrix, then ranks contractual, data-protection, security, change, and incident gaps.</p>
+        <div class="cmd-meta"><span>roles · evidence · redlines</span></div>
+      </article>
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:generate-evidence-pack</div>
+        <p class="cmd-desc">Maps requirements to approved artifacts and assembles a scoped review pack without claiming false completeness.</p>
+        <div class="cmd-meta"><span>art. 11 · annex iv</span></div>
+      </article>
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:review-ai-policy</div>
+        <p class="cmd-desc">Maps an internal AI policy to applicable controls and returns section-level gaps, owners, and proposed edits.</p>
+        <div class="cmd-meta"><span>internal policy</span></div>
+      </article>
+      <article class="cmd">
+        <div class="cmd-name">/eu-ai-governance:ai-act-status</div>
+        <p class="cmd-desc">Snapshot of your organisation's readiness across classifications, DPIAs, vendors, and evidence, with the things that are still open.</p>
+        <div class="cmd-meta"><span>readiness dashboard</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WORKED EXAMPLE ============== -->
+<section id="example" style="padding-top:24px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">A fictional classification, shown with its decisive boundary.</h2>
+        <p class="section-sub">The example demonstrates output structure. It is not a current vendor finding or legal opinion.</p>
+      </div>
+    </div>
+
+    <div class="example" role="group" aria-label="Worked classification example">
+      <div class="example-bar">
+        <span>example · fictional system · eu-ai-gov v1.1.0</span>
+        <span class="session">legal baseline · 6 aug 2026</span>
+      </div>
+
+      <div class="example-body">
+
+        <div class="turn">
+          <div class="turn-label"><span class="caret">›</span> you</div>
+          <div class="turn-prompt">/eu-ai-governance:classify-ai-risk<br>
+            system: "CV-Screen", an applicant tracking tool we are procuring from a German vendor. It ranks incoming CVs for role fit and filters out the bottom 40% before a recruiter sees them. Used across DE, FR, NL entities.
+          </div>
+        </div>
+
+        <div class="turn">
+          <div class="turn-label"><span class="caret">›</span> lexbeam · eu-ai-gov</div>
+          <div class="chips">
+            <span class="chip high"><span class="k">Risk</span><span class="v"><span class="swatch"></span>High</span></span>
+            <span class="chip"><span class="k">Citation</span><span class="v"><span class="swatch"></span>Annex III § 4(a)</span></span>
+            <span class="chip"><span class="k">Provider</span><span class="v"><span class="swatch"></span>Third-party (DE)</span></span>
+            <span class="chip"><span class="k">Deployer</span><span class="v"><span class="swatch"></span>You · Art. 26</span></span>
+            <span class="chip high"><span class="k">DPIA</span><span class="v"><span class="swatch"></span>Required · Art. 35 GDPR</span></span>
+            <span class="chip"><span class="k">FRIA</span><span class="v"><span class="swatch"></span>Consider · Art. 27</span></span>
+            <span class="chip ok"><span class="k">Evidence pack</span><span class="v"><span class="swatch"></span>Ready to generate</span></span>
+          </div>
+
+          <p class="analysis">
+            CV-Screen matches <span class="ref">Annex III point 4(a)</span> because it analyses and filters applications. Profiling defeats the <span class="ref">Article 6(3)</span> exception on these facts. Deployer duties under <span class="ref">Article 26</span> attach when the high-risk rules apply. <span class="ref">Article 27</span> does not make a FRIA mandatory for every private employer, so scope must be established separately. Automated rejection makes a <span class="ref">GDPR Article 35</span> DPIA highly likely, subject to the controller’s documented test.
+          </p>
+
+          <div class="evidence">
+            <div class="ev"><span class="hint">Next</span><b>Run /eu-ai-governance:run-dpia</b></div>
+            <div class="ev"><span class="hint">Then</span><b>Run /eu-ai-governance:assess-ai-vendor</b></div>
+            <div class="ev"><span class="hint">Output</span><b>/eu-ai-governance:generate-evidence-pack</b></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="example-foot">
+        <span>fictional example · verify current law and facts</span>
+        <a href="#install">install to run this yourself →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOUNDER ============== -->
+<section id="founder" style="padding-top:24px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Built in public by a legal engineer.</h2>
+      </div>
+    </div>
+
+    <div class="founder">
+      <div>
+        <div class="founder-card">
+          <div class="monogram" aria-hidden="true">WP</div>
+          <div class="founder-meta">
+            <div class="name">Werner Plutat</div>
+            <div class="title">Legal Engineer · LL.M. Business Law</div>
+            <div class="cv">Legal engineering · EU AI governance</div>
+          </div>
+        </div>
+        <p style="color:var(--ink-soft); margin-top:28px; font-size:15.5px; max-width:44ch; line-height:1.6;">
+          This plugin is shaped around recurring in-house governance tasks: classification, vendor evidence, impact assessment, policy, and review packs. It is open source because compliance workflows should be inspectable and reusable.
+        </p>
+      </div>
+
+      <blockquote class="founder-quote">
+        "I did not want another dashboard. I wanted the Act itself at the cursor, cited, structured, and defensible to the partner on the other side of the table."
+        <cite>· Werner Plutat, on why the plugin exists</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============== INSTALL ============== -->
+<section id="install" class="install">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Two commands, then start with your inventory.</h2>
+        <p class="section-sub">Use the two commands below in Claude Code. In Cowork, upload the validated release ZIP from Settings → Plugins → Add → Create plugin. The Lexbeam MCP connects when the plugin is enabled and receives tool arguments when invoked.</p>
+      </div>
+    </div>
+
+    <div class="install-block">
+      <div class="cmd-line"><span class="prompt">$</span><span id="install-cmd-main">claude plugin marketplace add lexbeam-software/eu-ai-governance-plugin</span></div>
+      <button class="copy-big" data-copy="#install-cmd-main">Copy</button>
+    </div>
+
+    <div class="install-block">
+      <div class="cmd-line"><span class="prompt">$</span><span id="install-cmd-second">claude plugin install eu-ai-governance@lexbeam</span></div>
+      <button class="copy-big" data-copy="#install-cmd-second">Copy</button>
+    </div>
+
+    <div class="install-note">
+      <b>You get</b><span>six commands, six skills, source discipline, and optional current-law retrieval.</span>
+      <b>You control</b><span>which documents and connected sources are placed in scope.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== LEGAL ============== -->
+<section id="legal">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">We are serious about what this is, and what it is not.</h2>
+        <p class="section-sub">This plugin supports professional governance work. It does not replace legal advice, and it is published under the limitations set out below in full.</p>
+      </div>
+    </div>
+
+    <div class="legal-grid">
+      <article class="legal-card">
+        <span class="stub">Use boundary</span>
+        <h4>Workflow support, not a legal opinion or certification.</h4>
+        <p>Whether a particular use is a legal service depends on the facts, user, workflow, and degree of individual assessment. Outputs require appropriate professional review before consequential use.</p>
+        <a href="./LEGAL-DISCLAIMER.md">Read full disclaimer →</a>
+      </article>
+      <article class="legal-card">
+        <span class="stub">License and sources</span>
+        <h4>Apache 2.0 terms, with no categorical liability claim.</h4>
+        <p>The license applies according to its terms and only to the extent permitted by law. The project does not predetermine which liability rules apply to a distribution or use.</p>
+        <a href="./LEGAL-DISCLAIMER.md">Read full disclaimer →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CHANGELOG ============== -->
+<section id="changelog" style="padding-top:24px;">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title">Shipped recently.</h2>
+      </div>
+    </div>
+
+    <div class="changelog">
+      <div class="log-row">
+        <div class="log-date"><span class="ver">v1.2.1</span>20 Oct 2026</div>
+        <div class="log-entry"><span class="label">distribution</span>The Lawve link works again, the plugin manifest names its 512 x 512 listing icon, and the distribution checklist compares the files of the Lawve download with the release, since Lawve repacks uploaded archives.</div>
+        <div class="log-more">see CHANGELOG.md →</div>
+      </div>
+      <div class="log-row">
+        <div class="log-date"><span class="ver">v1.2.0</span>20 Oct 2026</div>
+        <div class="log-entry"><span class="label">harmonised standards</span>EN 18286:2026, the first harmonised standard under the AI Act (Article 17 quality management system, Official Journal of 14 October 2026), with its scope and limits; the Article 43(1) route for biometric systems; ISO/IEC 42001 without presumption of conformity; and the status of the Commission’s classification guidelines (draft), Article 50 guidelines and transparency code of practice.</div>
+        <div class="log-more">see CHANGELOG.md →</div>
+      </div>
+      <div class="log-row">
+        <div class="log-date"><span class="ver">v1.1.0</span>06 Aug 2026</div>
+        <div class="log-entry"><span class="label">source-grounded</span>Connected Lexbeam’s EU AI Act MCP, corrected Article 5, Article 6, Annex III, FRIA, documentation and DPO boundaries, added deterministic validation, completed Apache licensing, and removed categorical liability and currency claims.</div>
+        <div class="log-more">see CHANGELOG.md →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h5>Lexbeam</h5>
+        <a href="mailto:werner@lexbeam.com">werner@lexbeam.com</a>
+        <a href="https://github.com/lexbeam-software/eu-ai-governance-plugin">github.com/lexbeam-software</a>
+        <p class="disclaimer" style="margin-top:14px;">Open-source legal engineering designed to make governance work inspectable and reusable.</p>
+      </div>
+      <div>
+        <h5>Plugin</h5>
+        <a href="#commands">Commands</a>
+        <a href="#example">Worked example</a>
+        <a href="#install">Install</a>
+        <a href="#changelog">Changelog</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <a href="./LEGAL-DISCLAIMER.md">Full disclaimer</a>
+        <a href="./LEGAL-DISCLAIMER.md">§ 2 RDG</a>
+        <a href="./LEGAL-DISCLAIMER.md">ProdHaftG</a>
+        <a href="./LICENSE">License · Apache 2.0</a>
+        <a href="https://www.lexbeam.com/de/impressum">Impressum</a>
+        <a href="https://www.lexbeam.com/de/datenschutz">Datenschutz</a>
+      </div>
+      <div>
+        <h5>Meta</h5>
+        <a href="#founder">Who built it</a>
+        <a href="https://github.com/lexbeam-software/eu-ai-governance-plugin/issues">Issues</a>
+        <a href="https://lawve.ai/@werner-plutat/plugin/eu-ai-governance">Lawve distribution</a>
+        <a href="https://github.com/lexbeam-software/eu-ai-governance-plugin/blob/main/CHANGELOG.md">CHANGELOG.md</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Werner Plutat · Lexbeam</span>
+      <span>Apache 2.0 · source dated · no Lexbeam account</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ---- Deadline countdown ----
+  var target = new Date(Date.UTC(2027, 11, 2)); // Dec 2, 2027
+  var today = new Date();
+  var diffMs = target - new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
+  var days = Math.max(0, Math.ceil(diffMs / 86400000));
+  var daysEl = document.getElementById('days-left');
+  if (daysEl) daysEl.textContent = days.toString();
+  var todayEl = document.getElementById('today-date');
+  if (todayEl) {
+    var fmt = today.toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' });
+    todayEl.textContent = fmt;
+  }
+
+  // ---- Copy buttons ----
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var sel = btn.getAttribute('data-copy');
+      var el = document.querySelector(sel);
+      if (!el) return;
+      var text = el.textContent.trim();
+      var onOk = function(){
+        var prev = btn.textContent;
+        btn.textContent = 'Copied';
+        btn.classList.add('ok');
+        setTimeout(function(){
+          btn.textContent = prev;
+          btn.classList.remove('ok');
+        }, 1400);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onOk, function(){
+          // fallback
+          var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta);
+          ta.select(); try{ document.execCommand('copy'); }catch(e){}; document.body.removeChild(ta);
+          onOk();
+        });
+      } else {
+        var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta);
+        ta.select(); try{ document.execCommand('copy'); }catch(e){}; document.body.removeChild(ta);
+        onOk();
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

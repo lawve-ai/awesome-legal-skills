@@ -1,0 +1,54 @@
+# Matter Configuration — TEMPLATE
+# Copy into <matter-slug>-production/, fill in, and keep with the index.
+# This file IS the privilege screen's matter-specific half and the assembly settings.
+# References: privilege-review.md §4 (what belongs here and why),
+#             qc-and-production.md §6 (assembly settings).
+#
+# Completeness rule: an attorney or staffer missing from this file is a privileged
+# document waiting to be produced. Update it when anyone touches the file — lateral
+# hires, new case managers, contract paralegals, the answering service.
+
+matter:
+  slug: example-v-defendant          # SHARE with the offensive skill's index
+  caption: "Jane Example v. Defendant Corp."
+  cause_no: ""
+  court: ""
+  forum_rules: texas                 # texas | federal — drives deadline math
+  client: "Jane Example"
+  role: plaintiff
+
+bates:
+  prefix: EXAMPLE                    # produces EXAMPLE-000001
+  digits: 6
+  next: 1                            # maintained by build_production.py via the index
+  stamp_position: bottom-right
+  legend_position: bottom-left       # confidentiality legends
+
+designations:                        # EXACT defined terms from the protective order
+  confidential: "CONFIDENTIAL"
+  aeo: "CONFIDENTIAL — ATTORNEYS' EYES ONLY"
+
+privilege_screen:
+  firm:
+    name: "Bearstone Law, PLLC"
+    email_domains: ["example-firm.com"]        # every domain the firm has ever used
+    phone_numbers: ["+1 555 555 0100"]         # office, intake line, every attorney cell,
+                                               # the texting service number
+    people:                                    # every timekeeper AND staffer
+      - { name: "[Attorney Name]", role: attorney, emails: [], phones: [] }
+      - { name: "", role: paralegal, emails: [], phones: [] }
+    system_senders: []                         # portal no-reply, e-sign notifications
+  prior_counsel:                               # consulted OR retained — both privileged
+    - { name: "", firm: "", domains: [], phones: [], period: "" }
+  representatives:                             # investigators, consulting experts
+    - { name: "", role: "", emails: [], phones: [] }
+  funders:
+    - { name: "", domains: [], phones: [] }
+  extra_terms: []                              # matter-specific additions to priv-terms
+  released_hits: []                            # doc_ids reviewed and RELEASED by an
+                                               # attorney (leak-check will not re-flag;
+                                               # each needs a decision-log entry)
+
+sensitive_extra:                               # matter-specific sensitive routing —
+  phrases: []                                  # e.g., the prior accident's location,
+                                               # a diagnosis to watch for

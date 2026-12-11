@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legal research"
+  short_description: "Case law, laws at any date, official journals"
+  default_prompt: "Use $legal-research to find the decisions and the texts that govern the case, read and linked."
+policy:
+  allow_implicit_invocation: true

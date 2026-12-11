@@ -1,0 +1,4837 @@
+[
+  {
+    "number": "401",
+    "title": "GENERAL PROVISIONS",
+    "line": 68,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "SHORT TITLE;       APPLICATION OF SUNSET ACT",
+        "line": 69,
+        "chapter": "401"
+      },
+      {
+        "letter": "B",
+        "title": "DEFINITIONS",
+        "line": 108,
+        "chapter": "401"
+      },
+      {
+        "letter": "C",
+        "title": "MISCELLANEOUS PROVISIONS",
+        "line": 541,
+        "chapter": "401"
+      }
+    ],
+    "sections": [
+      {
+        "number": "401.001",
+        "title": "SHORT TITLE",
+        "line": 71,
+        "subchapter": "A"
+      },
+      {
+        "number": "401.003",
+        "title": "ACTIVITIES OF THE STATE AUDITOR",
+        "line": 77,
+        "subchapter": "A"
+      },
+      {
+        "number": "401.011",
+        "title": "GENERAL DEFINITIONS",
+        "line": 110,
+        "subchapter": "B"
+      },
+      {
+        "number": "401.012",
+        "title": "DEFINITION OF EMPLOYEE",
+        "line": 434,
+        "subchapter": "B"
+      },
+      {
+        "number": "401.013",
+        "title": "DEFINITION OF INTOXICATION",
+        "line": 475,
+        "subchapter": "B"
+      },
+      {
+        "number": "401.014",
+        "title": "FRANCHISORS EXCLUDED",
+        "line": 518,
+        "subchapter": "B"
+      },
+      {
+        "number": "401.021",
+        "title": "APPLICATION OF OTHER ACTS",
+        "line": 543,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.022",
+        "title": "DISCRIMINATION PROHIBITED",
+        "line": 582,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.023",
+        "title": "INTEREST OR DISCOUNT RATE",
+        "line": 596,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.024",
+        "title": "TRANSMISSION OF INFORMATION",
+        "line": 620,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.025",
+        "title": "REFERENCES TO COMMISSION AND EXECUTIVE DIRECTOR",
+        "line": 669,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.026",
+        "title": "APPLICABILITY TO CERTAIN EMERGENCY RESPONSE",
+        "line": 684,
+        "subchapter": "C"
+      },
+      {
+        "number": "401.027",
+        "title": "APPLICABILITY TO CERTAIN MEMBERS OF TEXAS MILITARY FORCES",
+        "line": 701,
+        "subchapter": "C"
+      }
+    ]
+  },
+  {
+    "number": "402",
+    "title": "OPERATION AND ADMINISTRATION OF WORKERS' COMPENSATION SYSTEM",
+    "line": 724,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL ADMINISTRATION OF SYSTEM; WORKERS' COMPENSATION DIVISION",
+        "line": 726,
+        "chapter": "402"
+      },
+      {
+        "letter": "B",
+        "title": "SYSTEM GOALS; GENERAL ADMINISTRATION OF SYSTEM",
+        "line": 1109,
+        "chapter": "402"
+      },
+      {
+        "letter": "C",
+        "title": "PERSONNEL",
+        "line": 1339,
+        "chapter": "402"
+      },
+      {
+        "letter": "D",
+        "title": "GENERAL POWERS AND DUTIES OF DIVISION AND COMMISSIONER",
+        "line": 1441,
+        "chapter": "402"
+      },
+      {
+        "letter": "E",
+        "title": "RECORDS AND EMPLOYEE INFORMATION",
+        "line": 1734,
+        "chapter": "402"
+      },
+      {
+        "letter": "F",
+        "title": "COOPERATION WITH OFFICE OF INJURED EMPLOYEE COUNSEL",
+        "line": 2238,
+        "chapter": "402"
+      }
+    ],
+    "sections": [
+      {
+        "number": "402.001",
+        "title": "ADMINISTRATION OF SYSTEM: TEXAS DEPARTMENT OF INSURANCE; WORKERS' COMPENSATION DIVISION",
+        "line": 729,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00111",
+        "title": "RELATIONSHIP BETWEEN COMMISSIONER OF INSURANCE AND COMMISSIONER OF WORKERS' COMPENSATION; SEPARATION",
+        "line": 750,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00112",
+        "title": "INVESTIGATION OF DIVISION",
+        "line": 781,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00113",
+        "title": "ADMINISTRATIVE ATTACHMENT TO DEPARTMENT",
+        "line": 791,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00114",
+        "title": "DUTIES OF DIVISION; SINGLE POINT OF CONTACT",
+        "line": 809,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00115",
+        "title": "COMPOSITION OF DIVISION",
+        "line": 829,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00116",
+        "title": "CHIEF EXECUTIVE",
+        "line": 842,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00117",
+        "title": "APPOINTMENT; TERM",
+        "line": 860,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00118",
+        "title": "QUALIFICATIONS",
+        "line": 872,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00119",
+        "title": "INELIGIBILITY FOR PUBLIC OFFICE",
+        "line": 885,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00120",
+        "title": "COMPENSATION",
+        "line": 894,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00121",
+        "title": "GROUNDS FOR REMOVAL",
+        "line": 905,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00122",
+        "title": "PROHIBITED GIFTS; ADMINISTRATIVE VIOLATION",
+        "line": 924,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00123",
+        "title": "CIVIL LIABILITY OF COMMISSIONER",
+        "line": 937,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00124",
+        "title": "CONFLICT OF INTEREST",
+        "line": 950,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00125",
+        "title": "PROHIBITION ON CERTAIN EMPLOYMENT OR REPRESENTATION",
+        "line": 974,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00126",
+        "title": "LOBBYING ACTIVITIES",
+        "line": 1011,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00127",
+        "title": "TRAINING PROGRAM FOR COMMISSIONER",
+        "line": 1025,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.00128",
+        "title": "GENERAL POWERS AND DUTIES OF COMMISSIONER",
+        "line": 1056,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.002",
+        "title": "ADMINISTRATION OF SYSTEM: OFFICE OF INJURED",
+        "line": 1091,
+        "subchapter": "A"
+      },
+      {
+        "number": "402.021",
+        "title": "GOALS; LEGISLATIVE INTENT; GENERAL WORKERS' COMPENSATION MISSION OF DEPARTMENT",
+        "line": 1111,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.0215",
+        "title": "REFERENCE TO COMMISSION DIVISIONS",
+        "line": 1173,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.022",
+        "title": "PUBLIC INTEREST INFORMATION",
+        "line": 1189,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.023",
+        "title": "COMPLAINT INFORMATION",
+        "line": 1211,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.0231",
+        "title": "DOCUMENTATION AND ANALYSIS OF COMPLAINTS",
+        "line": 1275,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.0235",
+        "title": "PRIORITIES FOR COMPLAINT INVESTIGATIONS",
+        "line": 1297,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.024",
+        "title": "PUBLIC PARTICIPATION",
+        "line": 1318,
+        "subchapter": "B"
+      },
+      {
+        "number": "402.041",
+        "title": "APPOINTMENTS",
+        "line": 1341,
+        "subchapter": "C"
+      },
+      {
+        "number": "402.042",
+        "title": "DIVISION OF RESPONSIBILITIES",
+        "line": 1364,
+        "subchapter": "C"
+      },
+      {
+        "number": "402.043",
+        "title": "CAREER LADDER; ANNUAL PERFORMANCE EVALUATIONS",
+        "line": 1375,
+        "subchapter": "C"
+      },
+      {
+        "number": "402.044",
+        "title": "EQUAL EMPLOYMENT OPPORTUNITY POLICY STATEMENT",
+        "line": 1397,
+        "subchapter": "C"
+      },
+      {
+        "number": "402.061",
+        "title": "ADOPTION OF RULES",
+        "line": 1444,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.062",
+        "title": "ACCEPTANCE OF GIFTS, GRANTS, AND DONATIONS",
+        "line": 1454,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.064",
+        "title": "FEES",
+        "line": 1475,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.065",
+        "title": "EMPLOYMENT OF COUNSEL",
+        "line": 1486,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.066",
+        "title": "RECOMMENDATIONS TO LEGISLATURE",
+        "line": 1497,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.0665",
+        "title": "LEGISLATIVE OVERSIGHT",
+        "line": 1515,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.067",
+        "title": "ADVISORY COMMITTEES",
+        "line": 1528,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.068",
+        "title": "DELEGATION OF RIGHTS AND DUTIES",
+        "line": 1538,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.069",
+        "title": "QUALIFICATIONS AND STANDARDS OF CONDUCT",
+        "line": 1553,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.071",
+        "title": "REPRESENTATIVES",
+        "line": 1570,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.073",
+        "title": "HEARINGS CONDUCTED BY STATE OFFICE OF ADMINISTRATIVE HEARINGS",
+        "line": 1587,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.075",
+        "title": "INCENTIVES; PERFORMANCE-BASED OVERSIGHT",
+        "line": 1634,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.076",
+        "title": "GENERAL DUTIES; FUNDING",
+        "line": 1689,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.077",
+        "title": "EDUCATIONAL PROGRAMS",
+        "line": 1714,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.078",
+        "title": "REGIONAL OFFICES",
+        "line": 1725,
+        "subchapter": "D"
+      },
+      {
+        "number": "402.081",
+        "title": "DIVISION RECORDS",
+        "line": 1736,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.082",
+        "title": "INJURY INFORMATION MAINTAINED BY DIVISION",
+        "line": 1775,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.083",
+        "title": "CONFIDENTIALITY OF INJURY INFORMATION",
+        "line": 1802,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.084",
+        "title": "RECORD CHECK; RELEASE OF INFORMATION",
+        "line": 1818,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.085",
+        "title": "EXCEPTIONS TO CONFIDENTIALITY",
+        "line": 2003,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.086",
+        "title": "TRANSFER OF CONFIDENTIALITY",
+        "line": 2063,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.087",
+        "title": "INFORMATION AVAILABLE TO PROSPECTIVE EMPLOYERS",
+        "line": 2080,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.088",
+        "title": "REPORT OF PRIOR INJURY",
+        "line": 2100,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.089",
+        "title": "FAILURE TO FILE AUTHORIZATION",
+        "line": 2128,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.090",
+        "title": "STATISTICAL INFORMATION",
+        "line": 2140,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.091",
+        "title": "FAILURE TO MAINTAIN CONFIDENTIALITY; OFFENSE; PENALTY",
+        "line": 2154,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.092",
+        "title": "INVESTIGATION FILES CONFIDENTIAL; DISCLOSURE OF CERTAIN INFORMATION",
+        "line": 2181,
+        "subchapter": "E"
+      },
+      {
+        "number": "402.251",
+        "title": "COOPERATION; FACILITIES",
+        "line": 2241,
+        "subchapter": "F"
+      }
+    ]
+  },
+  {
+    "number": "403",
+    "title": "DIVISION FINANCING",
+    "line": 2261,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "403.001",
+        "title": "FUNDS",
+        "line": 2262,
+        "subchapter": null
+      },
+      {
+        "number": "403.002",
+        "title": "MAINTENANCE TAXES",
+        "line": 2305,
+        "subchapter": null
+      },
+      {
+        "number": "403.003",
+        "title": "RATE OF ASSESSMENT",
+        "line": 2381,
+        "subchapter": null
+      },
+      {
+        "number": "403.004",
+        "title": "COLLECTION OF TAX AFTER WITHDRAWAL FROM",
+        "line": 2474,
+        "subchapter": null
+      },
+      {
+        "number": "403.005",
+        "title": "TAX RATE",
+        "line": 2512,
+        "subchapter": null
+      },
+      {
+        "number": "403.0055",
+        "title": "RECOVERY OF SURCHARGE",
+        "line": 2552,
+        "subchapter": null
+      },
+      {
+        "number": "403.006",
+        "title": "SUBSEQUENT INJURY FUND",
+        "line": 2562,
+        "subchapter": null
+      },
+      {
+        "number": "403.007",
+        "title": "FUNDING OF SUBSEQUENT INJURY FUND",
+        "line": 2602,
+        "subchapter": null
+      },
+      {
+        "number": "403.008",
+        "title": "DEPOSIT OF ADMINISTRATIVE PENALTIES",
+        "line": 2678,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "404",
+    "title": "OFFICE OF INJURED EMPLOYEE COUNSEL",
+    "line": 2696,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "OFFICE; GENERAL PROVISIONS",
+        "line": 2698,
+        "chapter": "404"
+      },
+      {
+        "letter": "B",
+        "title": "INJURED EMPLOYEE PUBLIC COUNSEL",
+        "line": 2842,
+        "chapter": "404"
+      },
+      {
+        "letter": "C",
+        "title": "GENERAL POWERS AND DUTIES OF OFFICE",
+        "line": 3001,
+        "chapter": "404"
+      },
+      {
+        "letter": "D",
+        "title": "OMBUDSMAN PROGRAM",
+        "line": 3344,
+        "chapter": "404"
+      }
+    ],
+    "sections": [
+      {
+        "number": "404.001",
+        "title": "DEFINITIONS",
+        "line": 2700,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.002",
+        "title": "ESTABLISHMENT OF OFFICE; ADMINISTRATIVE ATTACHMENT TO TEXAS DEPARTMENT OF WORKERS' COMPENSATION",
+        "line": 2710,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.003",
+        "title": "SUNSET PROVISION",
+        "line": 2737,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.004",
+        "title": "PUBLIC INTEREST INFORMATION",
+        "line": 2760,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.005",
+        "title": "ACCESS TO PROGRAMS AND FACILITIES",
+        "line": 2772,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.006",
+        "title": "RULEMAKING",
+        "line": 2783,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.007",
+        "title": "NEGOTIATED RULEMAKING; ALTERNATIVE DISPUTE RESOLUTION",
+        "line": 2792,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.008",
+        "title": "COMPLAINTS",
+        "line": 2827,
+        "subchapter": "A"
+      },
+      {
+        "number": "404.051",
+        "title": "APPOINTMENT; TERM",
+        "line": 2844,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.052",
+        "title": "QUALIFICATIONS",
+        "line": 2867,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.053",
+        "title": "BUSINESS INTEREST; SERVICE AS PUBLIC",
+        "line": 2884,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.054",
+        "title": "LOBBYING ACTIVITIES",
+        "line": 2907,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.055",
+        "title": "GROUNDS FOR REMOVAL",
+        "line": 2917,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.056",
+        "title": "PROHIBITED REPRESENTATION OR EMPLOYMENT",
+        "line": 2937,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.057",
+        "title": "TRADE ASSOCIATIONS",
+        "line": 2983,
+        "subchapter": "B"
+      },
+      {
+        "number": "404.101",
+        "title": "GENERAL DUTIES",
+        "line": 3003,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.1015",
+        "title": "REFUSAL TO PROVIDE OR TERMINATION OF SERVICES",
+        "line": 3056,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.102",
+        "title": "GENERAL POWERS AND DUTIES OF PUBLIC COUNSEL",
+        "line": 3079,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.103",
+        "title": "OPERATION OF OMBUDSMAN PROGRAM",
+        "line": 3093,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.104",
+        "title": "AUTHORITY TO APPEAR OR INTERVENE",
+        "line": 3108,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.105",
+        "title": "AUTHORITY TO ASSIST INDIVIDUAL INJURED EMPLOYEES IN ADMINISTRATIVE PROCEDURES",
+        "line": 3145,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.106",
+        "title": "LEGISLATIVE REPORT",
+        "line": 3167,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.107",
+        "title": "ACCESS TO INFORMATION BY PUBLIC COUNSEL",
+        "line": 3200,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.108",
+        "title": "LEGISLATIVE RECOMMENDATIONS",
+        "line": 3221,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.109",
+        "title": "INJURED EMPLOYEE RIGHTS; NOTICE",
+        "line": 3230,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.110",
+        "title": "APPLICABILITY TO PUBLIC COUNSEL OF CONFIDENTIALITY REQUIREMENTS",
+        "line": 3249,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.111",
+        "title": "ACCESS TO INFORMATION",
+        "line": 3272,
+        "subchapter": "C"
+      },
+      {
+        "number": "404.151",
+        "title": "OMBUDSMAN PROGRAM",
+        "line": 3346,
+        "subchapter": "D"
+      },
+      {
+        "number": "404.152",
+        "title": "DESIGNATION AS OMBUDSMAN; ELIGIBILITY AND TRAINING REQUIREMENTS; CONTINUING EDUCATION REQUIREMENTS",
+        "line": 3370,
+        "subchapter": "D"
+      },
+      {
+        "number": "404.1525",
+        "title": "FIRST RESPONDER LIAISON",
+        "line": 3420,
+        "subchapter": "D"
+      },
+      {
+        "number": "404.153",
+        "title": "EMPLOYER NOTIFICATION; ADMINISTRATIVE VIOLATION",
+        "line": 3439,
+        "subchapter": "D"
+      },
+      {
+        "number": "404.154",
+        "title": "PUBLIC INFORMATION",
+        "line": 3465,
+        "subchapter": "D"
+      },
+      {
+        "number": "404.155",
+        "title": "COST FOR CERTAIN COPIES OF MEDICAL RECORDS; ADMINISTRATIVE VIOLATION",
+        "line": 3476,
+        "subchapter": "D"
+      }
+    ]
+  },
+  {
+    "number": "405",
+    "title": "WORKERS' COMPENSATION RESEARCH",
+    "line": 3522,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "405.001",
+        "title": "DEFINITION",
+        "line": 3523,
+        "subchapter": null
+      },
+      {
+        "number": "405.002",
+        "title": "WORKERS' COMPENSATION RESEARCH DUTIES OF DEPARTMENT",
+        "line": 3533,
+        "subchapter": null
+      },
+      {
+        "number": "405.0025",
+        "title": "RESEARCH DUTIES OF GROUP",
+        "line": 3556,
+        "subchapter": null
+      },
+      {
+        "number": "405.0026",
+        "title": "RESEARCH AGENDA",
+        "line": 3589,
+        "subchapter": null
+      },
+      {
+        "number": "405.003",
+        "title": "FUNDING; MAINTENANCE TAX",
+        "line": 3606,
+        "subchapter": null
+      },
+      {
+        "number": "405.004",
+        "title": "COORDINATION WITH OTHER STATE AGENCIES; CONFIDENTIALITY",
+        "line": 3726,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "406",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE",
+    "line": 3789,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "COVERAGE ELECTION;        SECURITY PROCEDURES",
+        "line": 3791,
+        "chapter": "406"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE REQUIREMENTS",
+        "line": 4088,
+        "chapter": "406"
+      },
+      {
+        "letter": "C",
+        "title": "COVERAGE THROUGH COMMERCIAL INSURANCE",
+        "line": 4247,
+        "chapter": "406"
+      },
+      {
+        "letter": "D",
+        "title": "EXTRATERRITORIAL COVERAGE",
+        "line": 4311,
+        "chapter": "406"
+      },
+      {
+        "letter": "E",
+        "title": "APPLICATION OF COVERAGE TO CERTAIN EMPLOYEES",
+        "line": 4401,
+        "chapter": "406"
+      },
+      {
+        "letter": "F",
+        "title": "COVERAGE OF CERTAIN INDEPENDENT CONTRACTORS",
+        "line": 4628,
+        "chapter": "406"
+      },
+      {
+        "letter": "G",
+        "title": "COVERAGE OF CERTAIN BUILDING AND CONSTRUCTION WORKERS",
+        "line": 4802,
+        "chapter": "406"
+      },
+      {
+        "letter": "H",
+        "title": "COVERAGE OF FARM AND RANCH EMPLOYEES",
+        "line": 4992,
+        "chapter": "406"
+      }
+    ],
+    "sections": [
+      {
+        "number": "406.001",
+        "title": "DEFINITION",
+        "line": 3793,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.002",
+        "title": "COVERAGE GENERALLY ELECTIVE",
+        "line": 3799,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.003",
+        "title": "METHODS OF OBTAINING COVERAGE",
+        "line": 3809,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.004",
+        "title": "EMPLOYER NOTICE TO DIVISION",
+        "line": 3819,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.005",
+        "title": "EMPLOYER NOTICE TO EMPLOYEES; ADMINISTRATIVE VIOLATION",
+        "line": 3846,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.006",
+        "title": "INSURANCE COVERAGE AND CLAIM ADMINISTRATION REPORTING REQUIREMENTS; ADMINISTRATIVE VIOLATION",
+        "line": 3878,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.007",
+        "title": "TERMINATION OF COVERAGE BY EMPLOYER; NOTICE",
+        "line": 3916,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.008",
+        "title": "CANCELLATION OR NONRENEWAL OF COVERAGE BY INSURANCE COMPANY; NOTICE",
+        "line": 3948,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.009",
+        "title": "COLLECTING AND MAINTAINING INFORMATION; MONITORING AND ENFORCING COMPLIANCE",
+        "line": 3999,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.010",
+        "title": "CLAIMS SERVICE; ADMINISTRATIVE VIOLATION",
+        "line": 4038,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.011",
+        "title": "AUSTIN REPRESENTATIVE; ADMINISTRATIVE VIOLATION",
+        "line": 4066,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.012",
+        "title": "ENFORCEMENT OF SUBCHAPTER",
+        "line": 4081,
+        "subchapter": "A"
+      },
+      {
+        "number": "406.031",
+        "title": "LIABILITY FOR COMPENSATION",
+        "line": 4090,
+        "subchapter": "B"
+      },
+      {
+        "number": "406.032",
+        "title": "EXCEPTIONS",
+        "line": 4110,
+        "subchapter": "B"
+      },
+      {
+        "number": "406.033",
+        "title": "COMMON-LAW DEFENSES; BURDEN OF PROOF",
+        "line": 4135,
+        "subchapter": "B"
+      },
+      {
+        "number": "406.034",
+        "title": "EMPLOYEE ELECTION",
+        "line": 4201,
+        "subchapter": "B"
+      },
+      {
+        "number": "406.035",
+        "title": "WAIVER OF COMPENSATION PROHIBITED",
+        "line": 4240,
+        "subchapter": "B"
+      },
+      {
+        "number": "406.051",
+        "title": "SECURITY BY COMMERCIAL INSURANCE",
+        "line": 4249,
+        "subchapter": "C"
+      },
+      {
+        "number": "406.052",
+        "title": "EFFECT OF OTHER INSURANCE COVERAGE",
+        "line": 4278,
+        "subchapter": "C"
+      },
+      {
+        "number": "406.053",
+        "title": "ALL STATES COVERAGE",
+        "line": 4295,
+        "subchapter": "C"
+      },
+      {
+        "number": "406.071",
+        "title": "EXTRATERRITORIAL COVERAGE",
+        "line": 4313,
+        "subchapter": "D"
+      },
+      {
+        "number": "406.072",
+        "title": "PRINCIPAL LOCATION",
+        "line": 4332,
+        "subchapter": "D"
+      },
+      {
+        "number": "406.073",
+        "title": "AGREEMENT ON PRINCIPAL LOCATION; ADMINISTRATIVE VIOLATION",
+        "line": 4344,
+        "subchapter": "D"
+      },
+      {
+        "number": "406.074",
+        "title": "INTERJURISDICTIONAL AGREEMENTS",
+        "line": 4360,
+        "subchapter": "D"
+      },
+      {
+        "number": "406.075",
+        "title": "EFFECT OF COMPENSATION PAID IN OTHER JURISDICTION",
+        "line": 4388,
+        "subchapter": "D"
+      },
+      {
+        "number": "406.091",
+        "title": "EXEMPT EMPLOYEES; VOLUNTARY COVERAGE",
+        "line": 4403,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.092",
+        "title": "ALIEN EMPLOYEES AND BENEFICIARIES",
+        "line": 4431,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.093",
+        "title": "LEGALLY INCOMPETENT EMPLOYEES",
+        "line": 4446,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.094",
+        "title": "CERTAIN PERSONS LICENSED BY TEXAS REAL ESTATE COMMISSION",
+        "line": 4461,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.095",
+        "title": "CERTAIN PROFESSIONAL ATHLETES",
+        "line": 4483,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.096",
+        "title": "REQUIRED COVERAGE FOR CERTAIN BUILDING OR CONSTRUCTION CONTRACTORS",
+        "line": 4521,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.097",
+        "title": "EXECUTIVE EMPLOYEES OF CERTAIN BUSINESS ENTITIES",
+        "line": 4559,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.098",
+        "title": "VOLUNTEER EMERGENCY SERVICE MEMBERS AND PERSONNEL",
+        "line": 4582,
+        "subchapter": "E"
+      },
+      {
+        "number": "406.121",
+        "title": "DEFINITIONS",
+        "line": 4630,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.122",
+        "title": "STATUS AS EMPLOYEE",
+        "line": 4673,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.123",
+        "title": "ELECTION TO PROVIDE COVERAGE; ADMINISTRATIVE VIOLATION",
+        "line": 4700,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.124",
+        "title": "CAUSE OF ACTION",
+        "line": 4763,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.125",
+        "title": "RESTRICTION OF UNSAFE WORK PRACTICES",
+        "line": 4778,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.126",
+        "title": "EXEMPTION",
+        "line": 4787,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.127",
+        "title": "EFFECT OF CERTAIN CONTRACTS OF HIRE",
+        "line": 4793,
+        "subchapter": "F"
+      },
+      {
+        "number": "406.141",
+        "title": "DEFINITIONS",
+        "line": 4805,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.142",
+        "title": "APPLICATION",
+        "line": 4827,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.143",
+        "title": "PROVISION OF WORKERS' COMPENSATION INSURANCE; INDEPENDENT CONTRACTOR WITHOUT EMPLOYEES",
+        "line": 4839,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.144",
+        "title": "ELECTION TO PROVIDE COVERAGE; AGREEMENT",
+        "line": 4858,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.145",
+        "title": "JOINT AGREEMENT",
+        "line": 4901,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.146",
+        "title": "WRONGFUL INDUCEMENT PROHIBITED",
+        "line": 4959,
+        "subchapter": "G"
+      },
+      {
+        "number": "406.161",
+        "title": "DEFINITIONS",
+        "line": 4994,
+        "subchapter": "H"
+      },
+      {
+        "number": "406.162",
+        "title": "SCOPE",
+        "line": 5030,
+        "subchapter": "H"
+      },
+      {
+        "number": "406.163",
+        "title": "LIABILITY OF LABOR AGENT; JOINT AND SEVERAL LIABILITY",
+        "line": 5087,
+        "subchapter": "H"
+      },
+      {
+        "number": "406.164",
+        "title": "ELECTIVE COVERAGE OF EMPLOYER AND FAMILY MEMBERS",
+        "line": 5120,
+        "subchapter": "H"
+      },
+      {
+        "number": "406.165",
+        "title": "NOT APPLICABLE TO INDEPENDENT CONTRACTORS",
+        "line": 5135,
+        "subchapter": "H"
+      }
+    ]
+  },
+  {
+    "number": "407",
+    "title": "SELF-INSURANCE REGULATION",
+    "line": 5168,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 5169,
+        "chapter": "407"
+      },
+      {
+        "letter": "B",
+        "title": "DIVISION OF SELF-INSURANCE REGULATION",
+        "line": 5216,
+        "chapter": "407"
+      },
+      {
+        "letter": "C",
+        "title": "CERTIFICATE OF AUTHORITY TO SELF-INSURE",
+        "line": 5250,
+        "chapter": "407"
+      },
+      {
+        "letter": "D",
+        "title": "REQUIREMENTS FOR CERTIFICATE OF AUTHORITY",
+        "line": 5407,
+        "chapter": "407"
+      },
+      {
+        "letter": "E",
+        "title": "POWERS AND DUTIES OF CERTIFIED SELF-INSURER",
+        "line": 5668,
+        "chapter": "407"
+      },
+      {
+        "letter": "F",
+        "title": "FINANCING OF SELF-INSURANCE PROGRAM",
+        "line": 5758,
+        "chapter": "407"
+      },
+      {
+        "letter": "G",
+        "title": "TEXAS CERTIFIED SELF-INSURER GUARANTY ASSOCIATION",
+        "line": 5955,
+        "chapter": "407"
+      }
+    ],
+    "sections": [
+      {
+        "number": "407.001",
+        "title": "DEFINITIONS",
+        "line": 5171,
+        "subchapter": "A"
+      },
+      {
+        "number": "407.023",
+        "title": "EXCLUSIVE POWERS AND DUTIES OF COMMISSIONER",
+        "line": 5218,
+        "subchapter": "B"
+      },
+      {
+        "number": "407.024",
+        "title": "CLAIM OR SUIT",
+        "line": 5236,
+        "subchapter": "B"
+      },
+      {
+        "number": "407.041",
+        "title": "APPLICATION",
+        "line": 5252,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.042",
+        "title": "ISSUANCE OF CERTIFICATE",
+        "line": 5276,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.043",
+        "title": "PROCEDURES ON DENIAL OF APPLICATION",
+        "line": 5288,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.044",
+        "title": "TERM OF CERTIFICATE OF AUTHORITY; RENEWAL",
+        "line": 5306,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.045",
+        "title": "WITHDRAWAL FROM SELF-INSURANCE",
+        "line": 5325,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.046",
+        "title": "REVOCATION OF CERTIFICATE OF AUTHORITY",
+        "line": 5359,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.047",
+        "title": "EFFECT OF REVOCATION",
+        "line": 5387,
+        "subchapter": "C"
+      },
+      {
+        "number": "407.061",
+        "title": "GENERAL REQUIREMENTS",
+        "line": 5409,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.062",
+        "title": "FINANCIAL STRENGTH AND LIQUIDITY",
+        "line": 5460,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.063",
+        "title": "PREMIUM REQUIREMENTS",
+        "line": 5488,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.064",
+        "title": "GENERAL SECURITY REQUIREMENTS",
+        "line": 5507,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.065",
+        "title": "SPECIFIC SECURITY REQUIREMENTS",
+        "line": 5550,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.066",
+        "title": "EFFECT OF DISPUTE",
+        "line": 5607,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.067",
+        "title": "EXCESS INSURANCE; REINSURANCE; ADMINISTRATIVE VIOLATION",
+        "line": 5639,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.068",
+        "title": "GUARANTEE BY PARENT ORGANIZATION",
+        "line": 5660,
+        "subchapter": "D"
+      },
+      {
+        "number": "407.081",
+        "title": "ANNUAL REPORT",
+        "line": 5670,
+        "subchapter": "E"
+      },
+      {
+        "number": "407.082",
+        "title": "EXAMINATION OF RECORDS; ADMINISTRATIVE VIOLATION",
+        "line": 5717,
+        "subchapter": "E"
+      },
+      {
+        "number": "407.083",
+        "title": "PAYMENT OF INSURANCE AGENT'S COMMISSION",
+        "line": 5747,
+        "subchapter": "E"
+      },
+      {
+        "number": "407.101",
+        "title": "FUND",
+        "line": 5760,
+        "subchapter": "F"
+      },
+      {
+        "number": "407.102",
+        "title": "REGULATORY FEE",
+        "line": 5776,
+        "subchapter": "F"
+      },
+      {
+        "number": "407.103",
+        "title": "SELF-INSURER MAINTENANCE TAX; EFFECT ON GENERAL MAINTENANCE TAX",
+        "line": 5800,
+        "subchapter": "F"
+      },
+      {
+        "number": "407.104",
+        "title": "COLLECTION OF TAXES AND FEES; ADMINISTRATIVE VIOLATION",
+        "line": 5886,
+        "subchapter": "F"
+      },
+      {
+        "number": "407.121",
+        "title": "GUARANTY ASSOCIATION",
+        "line": 5960,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.122",
+        "title": "BOARD OF DIRECTORS",
+        "line": 5970,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.123",
+        "title": "BOARD RULES",
+        "line": 5995,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.124",
+        "title": "IMPAIRED EMPLOYER; ASSESSMENTS",
+        "line": 6010,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.125",
+        "title": "PAYMENT OF ASSESSMENTS",
+        "line": 6045,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.126",
+        "title": "TRUST FUND; FEE; SCHEDULE",
+        "line": 6055,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.127",
+        "title": "PAYMENT OF BENEFITS THROUGH ASSOCIATION",
+        "line": 6091,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.128",
+        "title": "POSSESSION OF SECURITY BY ASSOCIATION",
+        "line": 6112,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.129",
+        "title": "RELEASE OF CLAIM INFORMATION TO ASSOCIATION",
+        "line": 6131,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.130",
+        "title": "ASSOCIATION AS PARTY IN INTEREST",
+        "line": 6139,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.131",
+        "title": "PREFERENCE",
+        "line": 6154,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.132",
+        "title": "SPECIAL FUND",
+        "line": 6168,
+        "subchapter": "G"
+      },
+      {
+        "number": "407.133",
+        "title": "SUSPENSION OR REVOCATION OF CERTIFICATE FOR FAILURE TO PAY ASSESSMENT",
+        "line": 6181,
+        "subchapter": "G"
+      }
+    ]
+  },
+  {
+    "number": "407A",
+    "title": "GROUP SELF-INSURANCE COVERAGE",
+    "line": 6213,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 6214,
+        "chapter": "407A"
+      },
+      {
+        "letter": "B",
+        "title": "APPLICATION REQUIREMENTS FOR CERTIFICATE OF APPROVAL FOR SELF-INSURANCE GROUP",
+        "line": 6388,
+        "chapter": "407A"
+      },
+      {
+        "letter": "C",
+        "title": "TERMINATION OF CERTIFICATE OF APPROVAL",
+        "line": 6666,
+        "chapter": "407A"
+      },
+      {
+        "letter": "D",
+        "title": "BOARD OF TRUSTEES",
+        "line": 6686,
+        "chapter": "407A"
+      },
+      {
+        "letter": "E",
+        "title": "GROUP MEMBERSHIP;        TERMINATION;   LIABILITY",
+        "line": 6747,
+        "chapter": "407A"
+      },
+      {
+        "letter": "F",
+        "title": "EXAMINATIONS, FINANCIAL STATEMENTS, AND OTHER REPORTS",
+        "line": 6801,
+        "chapter": "407A"
+      },
+      {
+        "letter": "G",
+        "title": "TAXES, SURCHARGES, AND ASSESSMENTS",
+        "line": 6876,
+        "chapter": "407A"
+      },
+      {
+        "letter": "H",
+        "title": "RATES;       REFUNDS; PREMIUM PAYMENTS;    RESERVES; DEFICITS",
+        "line": 7348,
+        "chapter": "407A"
+      },
+      {
+        "letter": "I",
+        "title": "DISCIPLINARY ACTIONS;         PENALTIES",
+        "line": 7480,
+        "chapter": "407A"
+      },
+      {
+        "letter": "J",
+        "title": "TEXAS SELF-INSURANCE GROUP GUARANTY FUND",
+        "line": 7558,
+        "chapter": "407A"
+      }
+    ],
+    "sections": []
+  },
+  {
+    "number": "408",
+    "title": "WORKERS' COMPENSATION BENEFITS",
+    "line": 7928,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 7929,
+        "chapter": "408"
+      },
+      {
+        "letter": "B",
+        "title": "MEDICAL BENEFITS",
+        "line": 8500,
+        "chapter": "408"
+      },
+      {
+        "letter": "C",
+        "title": "COMPUTATION OF AVERAGE WEEKLY WAGE",
+        "line": 9709,
+        "chapter": "408"
+      },
+      {
+        "letter": "D",
+        "title": "COMPUTATION OF BENEFITS",
+        "line": 10039,
+        "chapter": "408"
+      },
+      {
+        "letter": "E",
+        "title": "INCOME BENEFITS IN GENERAL",
+        "line": 10126,
+        "chapter": "408"
+      },
+      {
+        "letter": "F",
+        "title": "TEMPORARY INCOME BENEFITS",
+        "line": 10291,
+        "chapter": "408"
+      },
+      {
+        "letter": "G",
+        "title": "IMPAIRMENT INCOME BENEFITS",
+        "line": 10420,
+        "chapter": "408"
+      },
+      {
+        "letter": "H",
+        "title": "SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10807,
+        "chapter": "408"
+      },
+      {
+        "letter": "I",
+        "title": "LIFETIME INCOME BENEFITS",
+        "line": 11109,
+        "chapter": "408"
+      },
+      {
+        "letter": "J",
+        "title": "DEATH AND BURIAL BENEFITS",
+        "line": 11300,
+        "chapter": "408"
+      },
+      {
+        "letter": "K",
+        "title": "PROTECTION OF RIGHTS TO BENEFITS",
+        "line": 11582,
+        "chapter": "408"
+      },
+      {
+        "letter": "L",
+        "title": "ATTORNEY'S FEES IN WORKERS' COMPENSATION BENEFIT MATTERS",
+        "line": 11628,
+        "chapter": "408"
+      }
+    ],
+    "sections": [
+      {
+        "number": "408.001",
+        "title": "EXCLUSIVE REMEDY; EXEMPLARY DAMAGES",
+        "line": 7931,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.002",
+        "title": "SURVIVAL OF CAUSE OF ACTION",
+        "line": 7955,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.003",
+        "title": "REIMBURSABLE EMPLOYER PAYMENTS; SALARY CONTINUATION; OFFSET AGAINST INCOME BENEFITS; LIMITS",
+        "line": 7964,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.004",
+        "title": "REQUIRED MEDICAL EXAMINATIONS; ADMINISTRATIVE VIOLATION",
+        "line": 8019,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0041",
+        "title": "DESIGNATED DOCTOR EXAMINATION",
+        "line": 8091,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0042",
+        "title": "MEDICAL EXAMINATION BY TREATING DOCTOR TO DEFINE COMPENSABLE INJURY",
+        "line": 8270,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0043",
+        "title": "PROFESSIONAL SPECIALTY CERTIFICATION REQUIRED FOR CERTAIN REVIEW",
+        "line": 8315,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0044",
+        "title": "REVIEW OF DENTAL SERVICES",
+        "line": 8352,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0045",
+        "title": "REVIEW OF CHIROPRACTIC SERVICES",
+        "line": 8374,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.0046",
+        "title": "RULES",
+        "line": 8404,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.005",
+        "title": "SETTLEMENTS AND AGREEMENTS",
+        "line": 8416,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.006",
+        "title": "MENTAL TRAUMA INJURIES",
+        "line": 8457,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.007",
+        "title": "DATE OF INJURY FOR OCCUPATIONAL DISEASE",
+        "line": 8473,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.008",
+        "title": "COMPENSABILITY OF HEART ATTACKS",
+        "line": 8482,
+        "subchapter": "A"
+      },
+      {
+        "number": "408.021",
+        "title": "ENTITLEMENT TO MEDICAL BENEFITS",
+        "line": 8502,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.022",
+        "title": "SELECTION OF DOCTOR",
+        "line": 8525,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0221",
+        "title": "REQUEST FOR DESCRIPTION OF EMPLOYMENT",
+        "line": 8581,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.023",
+        "title": "LIST OF APPROVED DOCTORS; DUTIES OF TREATING DOCTORS",
+        "line": 8636,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0231",
+        "title": "MAINTENANCE OF LIST OF APPROVED DOCTORS; SANCTIONS AND PRIVILEGES RELATING TO HEALTH CARE",
+        "line": 8833,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.024",
+        "title": "NONCOMPLIANCE WITH SELECTION REQUIREMENTS",
+        "line": 8961,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.025",
+        "title": "REPORTS AND RECORDS REQUIRED FROM HEALTH CARE PROVIDERS",
+        "line": 8974,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0251",
+        "title": "ELECTRONIC BILLING REQUIREMENTS",
+        "line": 9022,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0252",
+        "title": "UNDERSERVED AREAS",
+        "line": 9045,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.026",
+        "title": "SPINAL SURGERY",
+        "line": 9055,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.027",
+        "title": "PAYMENT OF HEALTH CARE PROVIDER",
+        "line": 9069,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0271",
+        "title": "REIMBURSEMENT BY HEALTH CARE PROVIDER",
+        "line": 9192,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0272",
+        "title": "CERTAIN EXCEPTIONS FOR UNTIMELY SUBMISSION OF CLAIM",
+        "line": 9219,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.028",
+        "title": "PHARMACEUTICAL SERVICES",
+        "line": 9267,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0281",
+        "title": "REIMBURSEMENT FOR PHARMACEUTICAL SERVICES; ADMINISTRATIVE VIOLATION",
+        "line": 9346,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0282",
+        "title": "REQUIREMENTS FOR CERTAIN INFORMAL OR VOLUNTARY NETWORKS",
+        "line": 9484,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.0284",
+        "title": "REIMBURSEMENT FOR DURABLE MEDICAL EQUIPMENT AND HOME HEALTH CARE SERVICES; ADMINISTRATIVE VIOLATION",
+        "line": 9527,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.029",
+        "title": "NURSE FIRST ASSISTANT SERVICES",
+        "line": 9675,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.031",
+        "title": "WORKERS' COMPENSATION HEALTH CARE NETWORKS",
+        "line": 9687,
+        "subchapter": "B"
+      },
+      {
+        "number": "408.041",
+        "title": "AVERAGE WEEKLY WAGE",
+        "line": 9711,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.042",
+        "title": "AVERAGE WEEKLY WAGE FOR PART-TIME EMPLOYEE OR EMPLOYEE WITH MULTIPLE EMPLOYMENT",
+        "line": 9746,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.043",
+        "title": "AVERAGE WEEKLY WAGE FOR SEASONAL EMPLOYEE",
+        "line": 9854,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.044",
+        "title": "AVERAGE WEEKLY WAGE FOR MINOR, APPRENTICE, TRAINEE, OR STUDENT",
+        "line": 9886,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.0445",
+        "title": "AVERAGE WEEKLY WAGE FOR MEMBERS OF STATE MILITARY FORCES",
+        "line": 9910,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.0446",
+        "title": "AVERAGE WEEKLY WAGE; SCHOOL DISTRICT EMPLOYEE",
+        "line": 9950,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.045",
+        "title": "NONPECUNIARY WAGES",
+        "line": 9994,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.046",
+        "title": "SIMILAR EMPLOYEES, SERVICES, OR EMPLOYMENT",
+        "line": 10005,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.047",
+        "title": "STATE AVERAGE WEEKLY WAGE",
+        "line": 10016,
+        "subchapter": "C"
+      },
+      {
+        "number": "408.061",
+        "title": "MAXIMUM WEEKLY BENEFIT",
+        "line": 10041,
+        "subchapter": "D"
+      },
+      {
+        "number": "408.062",
+        "title": "MINIMUM WEEKLY INCOME BENEFIT",
+        "line": 10075,
+        "subchapter": "D"
+      },
+      {
+        "number": "408.063",
+        "title": "WAGE PRESUMPTIONS; ADMINISTRATIVE VIOLATION",
+        "line": 10092,
+        "subchapter": "D"
+      },
+      {
+        "number": "408.064",
+        "title": "INTEREST ON ACCRUED BENEFITS",
+        "line": 10116,
+        "subchapter": "D"
+      },
+      {
+        "number": "408.081",
+        "title": "INCOME BENEFITS",
+        "line": 10128,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.0815",
+        "title": "RESOLUTION OF OVERPAYMENT OR UNDERPAYMENT OF INCOME BENEFITS",
+        "line": 10163,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.082",
+        "title": "ACCRUAL OF RIGHT TO INCOME BENEFITS",
+        "line": 10200,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.083",
+        "title": "TERMINATION OF RIGHT TO TEMPORARY INCOME, IMPAIRMENT INCOME, AND SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10222,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.084",
+        "title": "CONTRIBUTING INJURY",
+        "line": 10242,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.085",
+        "title": "ADVANCE OF BENEFITS FOR HARDSHIP",
+        "line": 10260,
+        "subchapter": "E"
+      },
+      {
+        "number": "408.101",
+        "title": "TEMPORARY INCOME BENEFITS",
+        "line": 10293,
+        "subchapter": "F"
+      },
+      {
+        "number": "408.102",
+        "title": "DURATION OF TEMPORARY INCOME BENEFITS",
+        "line": 10303,
+        "subchapter": "F"
+      },
+      {
+        "number": "408.103",
+        "title": "AMOUNT OF TEMPORARY INCOME BENEFITS",
+        "line": 10321,
+        "subchapter": "F"
+      },
+      {
+        "number": "408.104",
+        "title": "MAXIMUM MEDICAL IMPROVEMENT AFTER SPINAL SURGERY",
+        "line": 10374,
+        "subchapter": "F"
+      },
+      {
+        "number": "408.105",
+        "title": "SALARY CONTINUATION IN LIEU OF TEMPORARY INCOME BENEFITS",
+        "line": 10402,
+        "subchapter": "F"
+      },
+      {
+        "number": "408.121",
+        "title": "IMPAIRMENT INCOME BENEFITS",
+        "line": 10422,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.122",
+        "title": "ELIGIBILITY FOR IMPAIRMENT INCOME BENEFITS",
+        "line": 10447,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.1225",
+        "title": "DESIGNATED DOCTOR",
+        "line": 10465,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.123",
+        "title": "CERTIFICATION OF MAXIMUM MEDICAL IMPROVEMENT; EVALUATION OF IMPAIRMENT RATING",
+        "line": 10566,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.124",
+        "title": "IMPAIRMENT RATING GUIDELINES",
+        "line": 10656,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.125",
+        "title": "DISPUTE AS TO IMPAIRMENT RATING",
+        "line": 10683,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.126",
+        "title": "AMOUNT OF IMPAIRMENT INCOME BENEFITS",
+        "line": 10736,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.127",
+        "title": "REDUCTION OF IMPAIRMENT INCOME BENEFITS",
+        "line": 10744,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.128",
+        "title": "COMMUTATION OF IMPAIRMENT INCOME BENEFITS",
+        "line": 10766,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.129",
+        "title": "ACCELERATION OF IMPAIRMENT INCOME BENEFITS",
+        "line": 10779,
+        "subchapter": "G"
+      },
+      {
+        "number": "408.141",
+        "title": "AWARD OF SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10809,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.1415",
+        "title": "WORK SEARCH COMPLIANCE STANDARDS",
+        "line": 10820,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.142",
+        "title": "SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10861,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.143",
+        "title": "EMPLOYEE STATEMENT",
+        "line": 10899,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.144",
+        "title": "COMPUTATION OF SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10929,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.145",
+        "title": "PAYMENT OF SUPPLEMENTAL INCOME BENEFITS",
+        "line": 10955,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.146",
+        "title": "TERMINATION OF SUPPLEMENTAL INCOME BENEFITS; REINITIATION",
+        "line": 10964,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.147",
+        "title": "CONTEST OF SUPPLEMENTAL INCOME BENEFITS BY INSURANCE CARRIER; ATTORNEY'S FEES",
+        "line": 10984,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.148",
+        "title": "EMPLOYEE DISCHARGE AFTER TERMINATION",
+        "line": 11019,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.149",
+        "title": "STATUS REVIEW; BENEFIT REVIEW CONFERENCE",
+        "line": 11036,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.150",
+        "title": "VOCATIONAL REHABILITATION",
+        "line": 11053,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.151",
+        "title": "MEDICAL EXAMINATIONS FOR SUPPLEMENTAL INCOME BENEFITS",
+        "line": 11082,
+        "subchapter": "H"
+      },
+      {
+        "number": "408.161",
+        "title": "LIFETIME INCOME BENEFITS",
+        "line": 11111,
+        "subchapter": "I"
+      },
+      {
+        "number": "408.1615",
+        "title": "LIFETIME INCOME BENEFITS FOR CERTAIN FIRST RESPONDERS",
+        "line": 11168,
+        "subchapter": "I"
+      },
+      {
+        "number": "408.162",
+        "title": "SUBSEQUENT INJURY FUND BENEFITS",
+        "line": 11285,
+        "subchapter": "I"
+      },
+      {
+        "number": "408.181",
+        "title": "DEATH BENEFITS",
+        "line": 11302,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.182",
+        "title": "DISTRIBUTION OF DEATH BENEFITS",
+        "line": 11336,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.183",
+        "title": "DURATION OF DEATH BENEFITS",
+        "line": 11421,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.184",
+        "title": "REDISTRIBUTION OF DEATH BENEFITS",
+        "line": 11507,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.185",
+        "title": "EFFECT OF BENEFICIARY DISPUTE; ATTORNEY'S",
+        "line": 11530,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.186",
+        "title": "BURIAL BENEFITS",
+        "line": 11541,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.187",
+        "title": "AUTOPSY",
+        "line": 11566,
+        "subchapter": "J"
+      },
+      {
+        "number": "408.201",
+        "title": "BENEFITS EXEMPT FROM LEGAL PROCESS",
+        "line": 11584,
+        "subchapter": "K"
+      },
+      {
+        "number": "408.202",
+        "title": "ASSIGNABILITY OF BENEFITS",
+        "line": 11597,
+        "subchapter": "K"
+      },
+      {
+        "number": "408.203",
+        "title": "ALLOWABLE LIENS",
+        "line": 11607,
+        "subchapter": "K"
+      },
+      {
+        "number": "408.221",
+        "title": "ATTORNEY'S FEES PAID TO CLAIMANT'S COUNSEL",
+        "line": 11631,
+        "subchapter": "L"
+      },
+      {
+        "number": "408.222",
+        "title": "ATTORNEY'S FEES PAID TO DEFENSE COUNSEL",
+        "line": 11706,
+        "subchapter": "L"
+      }
+    ]
+  },
+  {
+    "number": "409",
+    "title": "COMPENSATION PROCEDURES",
+    "line": 11741,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "INJURY REPORTS, CLAIMS, AND RECORDS",
+        "line": 11742,
+        "chapter": "409"
+      },
+      {
+        "letter": "B",
+        "title": "PAYMENT OF BENEFITS",
+        "line": 12312,
+        "chapter": "409"
+      }
+    ],
+    "sections": [
+      {
+        "number": "409.001",
+        "title": "NOTICE OF INJURY TO EMPLOYER",
+        "line": 11744,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.002",
+        "title": "FAILURE TO FILE NOTICE OF INJURY",
+        "line": 11768,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.003",
+        "title": "CLAIM FOR COMPENSATION",
+        "line": 11786,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.004",
+        "title": "EFFECT OF FAILURE TO FILE CLAIM FOR",
+        "line": 11804,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.005",
+        "title": "REPORT OF INJURY; MODIFIED DUTY PROGRAM NOTICE; ADMINISTRATIVE VIOLATION",
+        "line": 11820,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.006",
+        "title": "RECORD OF INJURIES; ADMINISTRATIVE VIOLATION",
+        "line": 11901,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.007",
+        "title": "DEATH BENEFIT CLAIMS",
+        "line": 11927,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.008",
+        "title": "FAILURE TO FILE EMPLOYER REPORT OF INJURY;",
+        "line": 11959,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.009",
+        "title": "SUBCLAIMS",
+        "line": 11973,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.0091",
+        "title": "REIMBURSEMENT PROCEDURES FOR CERTAIN ENTITIES",
+        "line": 11987,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.010",
+        "title": "INFORMATION PROVIDED TO EMPLOYEE OR LEGAL",
+        "line": 12176,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.011",
+        "title": "INFORMATION PROVIDED TO EMPLOYER; EMPLOYER'S RIGHTS",
+        "line": 12201,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.012",
+        "title": "VOCATIONAL REHABILITATION INFORMATION",
+        "line": 12243,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.013",
+        "title": "PLAIN LANGUAGE INFORMATION; NOTIFICATION OF INJURED EMPLOYEE",
+        "line": 12287,
+        "subchapter": "A"
+      },
+      {
+        "number": "409.021",
+        "title": "INITIATION OF BENEFITS; INSURANCE CARRIER'S REFUSAL; ADMINISTRATIVE VIOLATION",
+        "line": 12318,
+        "subchapter": "B"
+      },
+      {
+        "number": "409.022",
+        "title": "REFUSAL TO PAY BENEFITS; NOTICE; ADMINISTRATIVE VIOLATION",
+        "line": 12422,
+        "subchapter": "B"
+      },
+      {
+        "number": "409.023",
+        "title": "PAYMENT OF BENEFITS; ADMINISTRATIVE VIOLATION",
+        "line": 12478,
+        "subchapter": "B"
+      },
+      {
+        "number": "409.0231",
+        "title": "PAYMENT BY ELECTRONIC FUNDS TRANSFER",
+        "line": 12501,
+        "subchapter": "B"
+      },
+      {
+        "number": "409.0232",
+        "title": "TIMELINESS OF PAYMENTS",
+        "line": 12525,
+        "subchapter": "B"
+      },
+      {
+        "number": "409.024",
+        "title": "TERMINATION OR REDUCTION OF BENEFITS; NOTICE; ADMINISTRATIVE VIOLATION",
+        "line": 12543,
+        "subchapter": "B"
+      }
+    ]
+  },
+  {
+    "number": "410",
+    "title": "ADJUDICATION OF DISPUTES",
+    "line": 12571,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 12572,
+        "chapter": "410"
+      },
+      {
+        "letter": "B",
+        "title": "BENEFIT REVIEW CONFERENCE",
+        "line": 12690,
+        "chapter": "410"
+      },
+      {
+        "letter": "C",
+        "title": "ARBITRATION",
+        "line": 13064,
+        "chapter": "410"
+      },
+      {
+        "letter": "D",
+        "title": "CONTESTED CASE HEARING",
+        "line": 13437,
+        "chapter": "410"
+      },
+      {
+        "letter": "E",
+        "title": "APPEALS PANEL",
+        "line": 13771,
+        "chapter": "410"
+      },
+      {
+        "letter": "F",
+        "title": "JUDICIAL REVIEW--GENERAL PROVISIONS",
+        "line": 14004,
+        "chapter": "410"
+      }
+    ],
+    "sections": [
+      {
+        "number": "410.002",
+        "title": "LAW GOVERNING LIABILITY PROCEEDINGS",
+        "line": 12574,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.003",
+        "title": "APPLICATION OF ADMINISTRATIVE PROCEDURE AND",
+        "line": 12585,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.005",
+        "title": "CONDUCTING ADMINISTRATIVE PROCEEDINGS",
+        "line": 12595,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.0055",
+        "title": "CONDUCTING CERTAIN CONTESTED CASE HEARINGS BY REMOTE COMMUNICATION",
+        "line": 12631,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.006",
+        "title": "REPRESENTATION AT ADMINISTRATIVE PROCEEDINGS",
+        "line": 12649,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.007",
+        "title": "INFORMATION LIST",
+        "line": 12664,
+        "subchapter": "A"
+      },
+      {
+        "number": "410.021",
+        "title": "PURPOSE",
+        "line": 12692,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.022",
+        "title": "BENEFIT REVIEW OFFICERS; QUALIFICATIONS",
+        "line": 12711,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.023",
+        "title": "REQUEST FOR BENEFIT REVIEW CONFERENCE",
+        "line": 12737,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.024",
+        "title": "BENEFIT REVIEW CONFERENCE AS PREREQUISITE TO FURTHER PROCEEDINGS ON CERTAIN CLAIMS",
+        "line": 12770,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.025",
+        "title": "SCHEDULING OF BENEFIT REVIEW CONFERENCE; NOTICE",
+        "line": 12787,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.026",
+        "title": "POWERS AND DUTIES OF BENEFIT REVIEW OFFICER",
+        "line": 12809,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.027",
+        "title": "RULES",
+        "line": 12853,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.028",
+        "title": "FAILURE TO ATTEND; ADMINISTRATIVE VIOLATION",
+        "line": 12864,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.029",
+        "title": "RESOLUTION AT BENEFIT REVIEW CONFERENCE; WRITTEN AGREEMENT",
+        "line": 12902,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.030",
+        "title": "BINDING EFFECT OF AGREEMENT",
+        "line": 12917,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.031",
+        "title": "INCOMPLETE RESOLUTION; REPORT",
+        "line": 12941,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.032",
+        "title": "PAYMENT OF BENEFITS UNDER INTERLOCUTORY ORDER",
+        "line": 12974,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.033",
+        "title": "MULTIPLE CARRIERS",
+        "line": 13024,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.034",
+        "title": "FILING OF AGREEMENT AND REPORT",
+        "line": 13043,
+        "subchapter": "B"
+      },
+      {
+        "number": "410.101",
+        "title": "PURPOSE",
+        "line": 13066,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.102",
+        "title": "ARBITRATORS; QUALIFICATIONS",
+        "line": 13077,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.103",
+        "title": "DUTIES OF ARBITRATOR",
+        "line": 13105,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.104",
+        "title": "ELECTION OF ARBITRATION; EFFECT",
+        "line": 13118,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.105",
+        "title": "LISTS OF ARBITRATORS",
+        "line": 13148,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.106",
+        "title": "SELECTION OF ARBITRATOR",
+        "line": 13184,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.107",
+        "title": "ASSIGNMENT OF ARBITRATOR",
+        "line": 13198,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.108",
+        "title": "REJECTION OF ARBITRATOR",
+        "line": 13214,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.109",
+        "title": "SCHEDULING OF ARBITRATION",
+        "line": 13231,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.110",
+        "title": "CONTINUANCE",
+        "line": 13247,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.111",
+        "title": "RULES",
+        "line": 13266,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.112",
+        "title": "EXCHANGE AND FILING OF INFORMATION; ADMINISTRATIVE VIOLATION",
+        "line": 13276,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.113",
+        "title": "DUTIES OF PARTIES AT ARBITRATION; ATTENDANCE; ADMINISTRATIVE VIOLATION",
+        "line": 13296,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.114",
+        "title": "TESTIMONY; RECORD",
+        "line": 13311,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.115",
+        "title": "EVIDENCE",
+        "line": 13326,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.116",
+        "title": "CLOSING STATEMENTS; BRIEFS",
+        "line": 13342,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.117",
+        "title": "EX PARTE CONTACTS PROHIBITED",
+        "line": 13350,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.118",
+        "title": "AWARD",
+        "line": 13358,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.119",
+        "title": "EFFECT OF AWARD",
+        "line": 13384,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.120",
+        "title": "CLERICAL ERROR",
+        "line": 13396,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.121",
+        "title": "COURT VACATING AWARD",
+        "line": 13403,
+        "subchapter": "C"
+      },
+      {
+        "number": "410.151",
+        "title": "CONTESTED CASE HEARING; SCOPE",
+        "line": 13439,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.152",
+        "title": "ADMINISTRATIVE LAW JUDGES; QUALIFICATIONS",
+        "line": 13461,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.153",
+        "title": "APPLICATION OF ADMINISTRATIVE PROCEDURE ACT",
+        "line": 13473,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.154",
+        "title": "SCHEDULING OF HEARING",
+        "line": 13491,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.155",
+        "title": "CONTINUANCE",
+        "line": 13506,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.156",
+        "title": "ATTENDANCE REQUIRED; ADMINISTRATIVE VIOLATION",
+        "line": 13519,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.157",
+        "title": "RULES",
+        "line": 13534,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.158",
+        "title": "DISCOVERY",
+        "line": 13549,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.159",
+        "title": "STANDARD INTERROGATORIES",
+        "line": 13572,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.160",
+        "title": "EXCHANGE OF INFORMATION",
+        "line": 13590,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.161",
+        "title": "FAILURE TO DISCLOSE INFORMATION",
+        "line": 13607,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.162",
+        "title": "ADDITIONAL DISCOVERY",
+        "line": 13625,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.163",
+        "title": "POWERS AND DUTIES OF ADMINISTRATIVE LAW JUDGE",
+        "line": 13635,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.164",
+        "title": "RECORD",
+        "line": 13657,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.165",
+        "title": "EVIDENCE",
+        "line": 13685,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.166",
+        "title": "STIPULATIONS",
+        "line": 13700,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.167",
+        "title": "EX PARTE CONTACTS PROHIBITED",
+        "line": 13710,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.168",
+        "title": "DECISION",
+        "line": 13722,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.169",
+        "title": "EFFECT OF DECISION",
+        "line": 13760,
+        "subchapter": "D"
+      },
+      {
+        "number": "410.201",
+        "title": "APPEALS JUDGES; QUALIFICATIONS",
+        "line": 13773,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.202",
+        "title": "REQUEST FOR APPEAL; RESPONSE",
+        "line": 13789,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.203",
+        "title": "POWERS AND DUTIES OF APPEALS PANEL; PRIORITY OF HEARING ON REMAND",
+        "line": 13816,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.204",
+        "title": "DECISION",
+        "line": 13853,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.205",
+        "title": "EFFECT OF DECISION",
+        "line": 13908,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.206",
+        "title": "CLERICAL ERROR",
+        "line": 13923,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.207",
+        "title": "CONTINUATION OF DIVISION JURISDICTION",
+        "line": 13933,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.208",
+        "title": "JUDICIAL ENFORCEMENT OF ORDER OR DECISION; ADMINISTRATIVE VIOLATION",
+        "line": 13945,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.209",
+        "title": "REIMBURSEMENT FOR OVERPAYMENT",
+        "line": 13985,
+        "subchapter": "E"
+      },
+      {
+        "number": "410.251",
+        "title": "EXHAUSTION OF REMEDIES",
+        "line": 14006,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.252",
+        "title": "TIME FOR FILING PETITION; VENUE",
+        "line": 14015,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.253",
+        "title": "SERVICE",
+        "line": 14058,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.254",
+        "title": "INTERVENTION",
+        "line": 14081,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.255",
+        "title": "JUDICIAL REVIEW OF ISSUES OTHER THAN COMPENSABILITY OR INCOME OR DEATH BENEFITS",
+        "line": 14092,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.256",
+        "title": "COURT APPROVAL OF SETTLEMENT",
+        "line": 14106,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.257",
+        "title": "JUDGMENT AFTER JUDICIAL REVIEW",
+        "line": 14156,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.258",
+        "title": "NOTIFICATION OF DIVISION OF PROPOSED JUDGMENTS AND SETTLEMENTS; RIGHT TO INTERVENE",
+        "line": 14190,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.301",
+        "title": "JUDICIAL REVIEW OF ISSUES REGARDING COMPENSABILITY OR INCOME OR DEATH BENEFITS",
+        "line": 14256,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.302",
+        "title": "ADMISSIBILITY OF RECORDS; LIMITATION OF ISSUES",
+        "line": 14275,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.303",
+        "title": "BURDEN OF PROOF",
+        "line": 14291,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.304",
+        "title": "CONSIDERATION OF APPEALS PANEL DECISION",
+        "line": 14298,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.305",
+        "title": "CONFLICT WITH RULES OF CIVIL PROCEDURE",
+        "line": 14317,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.306",
+        "title": "EVIDENCE",
+        "line": 14339,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.307",
+        "title": "SUBSTANTIAL CHANGE OF CONDITION",
+        "line": 14360,
+        "subchapter": "F"
+      },
+      {
+        "number": "410.308",
+        "title": "CERTIFIED COPY OF NOTICE SECURING COMPENSATION",
+        "line": 14405,
+        "subchapter": "F"
+      }
+    ]
+  },
+  {
+    "number": "411",
+    "title": "WORKERS' HEALTH AND SAFETY",
+    "line": 14429,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 14430,
+        "chapter": "411"
+      },
+      {
+        "letter": "B",
+        "title": "GENERAL POWERS AND DUTIES OF DIVISION",
+        "line": 14521,
+        "chapter": "411"
+      },
+      {
+        "letter": "C",
+        "title": "JOB SAFETY INFORMATION SYSTEM",
+        "line": 14653,
+        "chapter": "411"
+      },
+      {
+        "letter": "E",
+        "title": "ACCIDENT PREVENTION SERVICES",
+        "line": 14769,
+        "chapter": "411"
+      },
+      {
+        "letter": "F",
+        "title": "EMPLOYEE REPORTS OF SAFETY VIOLATIONS; EDUCATIONAL MATERIALS",
+        "line": 14910,
+        "chapter": "411"
+      },
+      {
+        "letter": "H",
+        "title": "GENERAL REQUIREMENTS RELATING TO OCCUPATIONAL HEALTH AND SAFETY",
+        "line": 14988,
+        "chapter": "411"
+      }
+    ],
+    "sections": [
+      {
+        "number": "411.001",
+        "title": "DEFINITIONS",
+        "line": 14435,
+        "subchapter": "A"
+      },
+      {
+        "number": "411.002",
+        "title": "APPLICATION",
+        "line": 14447,
+        "subchapter": "A"
+      },
+      {
+        "number": "411.003",
+        "title": "IMMUNITY FROM CERTAIN LIABILITY",
+        "line": 14464,
+        "subchapter": "A"
+      },
+      {
+        "number": "411.004",
+        "title": "EXCLUSIVE REMEDY",
+        "line": 14490,
+        "subchapter": "A"
+      },
+      {
+        "number": "411.005",
+        "title": "FRANCHISORS EXCLUDED",
+        "line": 14498,
+        "subchapter": "A"
+      },
+      {
+        "number": "411.011",
+        "title": "COORDINATION AND ENFORCEMENT OF STATE LAWS",
+        "line": 14523,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.012",
+        "title": "COLLECTION AND ANALYSIS OF INFORMATION",
+        "line": 14531,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.013",
+        "title": "FEDERAL CONTRACTS AND PROGRAMS",
+        "line": 14548,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.014",
+        "title": "EDUCATIONAL PROGRAMS; COOPERATION WITH OTHER ENTITIES",
+        "line": 14565,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.015",
+        "title": "EDUCATIONAL PUBLICATIONS",
+        "line": 14584,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.016",
+        "title": "PEER REVIEW SAFETY PROGRAM",
+        "line": 14617,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.017",
+        "title": "ADVISORY SERVICE TO INSURANCE CARRIERS",
+        "line": 14624,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.018",
+        "title": "FEDERAL OSHA COMPLIANCE",
+        "line": 14642,
+        "subchapter": "B"
+      },
+      {
+        "number": "411.031",
+        "title": "JOB SAFETY INFORMATION SYSTEM; COOPERATION WITH OTHER AGENCIES",
+        "line": 14655,
+        "subchapter": "C"
+      },
+      {
+        "number": "411.032",
+        "title": "EMPLOYER INJURY AND OCCUPATIONAL DISEASE REPORT; ADMINISTRATIVE VIOLATION",
+        "line": 14674,
+        "subchapter": "C"
+      },
+      {
+        "number": "411.033",
+        "title": "JOB SAFETY DATA BASE",
+        "line": 14701,
+        "subchapter": "C"
+      },
+      {
+        "number": "411.034",
+        "title": "CONFIDENTIALITY REQUIREMENT; OFFENSE; PENALTY",
+        "line": 14727,
+        "subchapter": "C"
+      },
+      {
+        "number": "411.035",
+        "title": "USE OF INJURY REPORT",
+        "line": 14753,
+        "subchapter": "C"
+      },
+      {
+        "number": "411.061",
+        "title": "ACCIDENT PREVENTION SERVICES; PREREQUISITE FOR LICENSE",
+        "line": 14771,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.063",
+        "title": "ACCIDENT PREVENTION PERSONNEL",
+        "line": 14792,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.064",
+        "title": "INSPECTIONS",
+        "line": 14812,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.065",
+        "title": "ANNUAL INFORMATION SUBMITTED BY INSURANCE COMPANY",
+        "line": 14836,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.066",
+        "title": "NOTICE TO POLICYHOLDERS",
+        "line": 14864,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.067",
+        "title": "DIVISION PERSONNEL",
+        "line": 14873,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.068",
+        "title": "ADMINISTRATIVE VIOLATION",
+        "line": 14895,
+        "subchapter": "E"
+      },
+      {
+        "number": "411.081",
+        "title": "TELEPHONE HOTLINE",
+        "line": 14913,
+        "subchapter": "F"
+      },
+      {
+        "number": "411.082",
+        "title": "EMPLOYER RETALIATION PROHIBITED",
+        "line": 14937,
+        "subchapter": "F"
+      },
+      {
+        "number": "411.083",
+        "title": "JUDICIAL RELIEF FOR EMPLOYER RETALIATION",
+        "line": 14946,
+        "subchapter": "F"
+      },
+      {
+        "number": "411.084",
+        "title": "EDUCATIONAL PUBLICATIONS",
+        "line": 14965,
+        "subchapter": "F"
+      },
+      {
+        "number": "411.101",
+        "title": "LEGISLATIVE POLICY; PURPOSE",
+        "line": 14991,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.102",
+        "title": "DEFINITIONS",
+        "line": 15011,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.103",
+        "title": "DUTY OF EMPLOYER TO PROVIDE SAFE WORKPLACE",
+        "line": 15045,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.104",
+        "title": "DIVISION DUTIES",
+        "line": 15064,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.105",
+        "title": "CONFIDENTIAL INFORMATION; PENALTY",
+        "line": 15074,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.106",
+        "title": "SAFETY CLASSIFICATION",
+        "line": 15096,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.107",
+        "title": "ELIMINATION OF SAFETY IMPEDIMENTS",
+        "line": 15120,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.108",
+        "title": "ACCIDENT REPORTS",
+        "line": 15137,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.109",
+        "title": "EFFECT ON OTHER LAW",
+        "line": 15150,
+        "subchapter": "H"
+      },
+      {
+        "number": "411.110",
+        "title": "LABOR DISPUTES",
+        "line": 15158,
+        "subchapter": "H"
+      }
+    ]
+  },
+  {
+    "number": "412",
+    "title": "STATE OFFICE OF RISK MANAGEMENT",
+    "line": 15183,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 15184,
+        "chapter": "412"
+      },
+      {
+        "letter": "B",
+        "title": "OFFICE",
+        "line": 15203,
+        "chapter": "412"
+      },
+      {
+        "letter": "C",
+        "title": "BOARD",
+        "line": 15678,
+        "chapter": "412"
+      },
+      {
+        "letter": "D",
+        "title": "GENERAL POWERS AND DUTIES OF BOARD",
+        "line": 15871,
+        "chapter": "412"
+      },
+      {
+        "letter": "E",
+        "title": "DIRECTOR",
+        "line": 15973,
+        "chapter": "412"
+      },
+      {
+        "letter": "F",
+        "title": "STATE AGENCIES",
+        "line": 16107,
+        "chapter": "412"
+      }
+    ],
+    "sections": [
+      {
+        "number": "412.001",
+        "title": "DEFINITIONS",
+        "line": 15186,
+        "subchapter": "A"
+      },
+      {
+        "number": "412.011",
+        "title": "POWERS AND DUTIES OF OFFICE",
+        "line": 15205,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0111",
+        "title": "AFFILIATION WITH OFFICE OF ATTORNEY",
+        "line": 15318,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.012",
+        "title": "FUNDING",
+        "line": 15334,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0121",
+        "title": "INTERAGENCY CONTRACTS",
+        "line": 15365,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0122",
+        "title": "STATE SELF-INSURING FOR WORKERS'",
+        "line": 15435,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0123",
+        "title": "ALLOCATION OF WORKERS' COMPENSATION AND RISK MANAGEMENT COSTS; RISK REWARD PROGRAM",
+        "line": 15472,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0124",
+        "title": "DEPOSIT OF WORKERS' COMPENSATION",
+        "line": 15533,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0125",
+        "title": "RETURN-TO-WORK COORDINATION SERVICES; CASE MANAGEMENT",
+        "line": 15548,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0126",
+        "title": "ANALYSIS",
+        "line": 15573,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0127",
+        "title": "PAYMENT BY ELECTRONIC FUNDS TRANSFER",
+        "line": 15609,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.0128",
+        "title": "CONFIDENTIALITY OF INFORMATION",
+        "line": 15631,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.013",
+        "title": "REVIEW AND UPDATE OF RISK MANAGEMENT PROGRAM GUIDELINES",
+        "line": 15660,
+        "subchapter": "B"
+      },
+      {
+        "number": "412.021",
+        "title": "RISK MANAGEMENT BOARD",
+        "line": 15680,
+        "subchapter": "C"
+      },
+      {
+        "number": "412.022",
+        "title": "TRAINING PROGRAM FOR BOARD MEMBERS",
+        "line": 15739,
+        "subchapter": "C"
+      },
+      {
+        "number": "412.023",
+        "title": "EFFECT OF LOBBYING ACTIVITY",
+        "line": 15787,
+        "subchapter": "C"
+      },
+      {
+        "number": "412.024",
+        "title": "GROUNDS FOR REMOVAL FROM BOARD",
+        "line": 15822,
+        "subchapter": "C"
+      },
+      {
+        "number": "412.027",
+        "title": "USE OF TECHNOLOGY",
+        "line": 15861,
+        "subchapter": "C"
+      },
+      {
+        "number": "412.031",
+        "title": "RULEMAKING AUTHORITY",
+        "line": 15873,
+        "subchapter": "D"
+      },
+      {
+        "number": "412.032",
+        "title": "BOARD'S REPORT TO LEGISLATURE",
+        "line": 15882,
+        "subchapter": "D"
+      },
+      {
+        "number": "412.033",
+        "title": "HIRING DIRECTOR",
+        "line": 15926,
+        "subchapter": "D"
+      },
+      {
+        "number": "412.034",
+        "title": "PUBLIC HEARING",
+        "line": 15934,
+        "subchapter": "D"
+      },
+      {
+        "number": "412.035",
+        "title": "DISPUTE RESOLUTION",
+        "line": 15947,
+        "subchapter": "D"
+      },
+      {
+        "number": "412.041",
+        "title": "DIRECTOR DUTIES",
+        "line": 15975,
+        "subchapter": "E"
+      },
+      {
+        "number": "412.042",
+        "title": "REPORTS TO THE LEGISLATURE",
+        "line": 16068,
+        "subchapter": "E"
+      },
+      {
+        "number": "412.051",
+        "title": "DUTIES OF STATE AGENCIES; INSURANCE NOTIFICATION REQUIREMENTS",
+        "line": 16109,
+        "subchapter": "F"
+      },
+      {
+        "number": "412.052",
+        "title": "EXEMPTION OF CERTAIN STATE AGENCIES",
+        "line": 16140,
+        "subchapter": "F"
+      },
+      {
+        "number": "412.053",
+        "title": "ANNUAL REPORT BY STATE AGENCY",
+        "line": 16150,
+        "subchapter": "F"
+      },
+      {
+        "number": "412.054",
+        "title": "CONTINUITY OF OPERATIONS PLAN",
+        "line": 16191,
+        "subchapter": "F"
+      }
+    ]
+  },
+  {
+    "number": "413",
+    "title": "MEDICAL REVIEW",
+    "line": 16252,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 16253,
+        "chapter": "413"
+      },
+      {
+        "letter": "B",
+        "title": "MEDICAL SERVICES AND FEES",
+        "line": 16394,
+        "chapter": "413"
+      },
+      {
+        "letter": "C",
+        "title": "DISPUTE RESOLUTION",
+        "line": 17123,
+        "chapter": "413"
+      },
+      {
+        "letter": "D",
+        "title": "HEALTH CARE PROVIDERS",
+        "line": 17450,
+        "chapter": "413"
+      },
+      {
+        "letter": "E",
+        "title": "IMPLEMENTATION OF COMMISSION POWERS AND DUTIES",
+        "line": 17553,
+        "chapter": "413"
+      }
+    ],
+    "sections": [
+      {
+        "number": "413.002",
+        "title": "MEDICAL REVIEW",
+        "line": 16255,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.003",
+        "title": "AUTHORITY TO CONTRACT",
+        "line": 16299,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.004",
+        "title": "COORDINATION WITH PROVIDERS",
+        "line": 16309,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.006",
+        "title": "ADVISORY COMMITTEES",
+        "line": 16324,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.007",
+        "title": "INFORMATION MAINTAINED BY DIVISION",
+        "line": 16334,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.008",
+        "title": "INFORMATION FROM INSURANCE CARRIERS; ADMINISTRATIVE VIOLATION",
+        "line": 16367,
+        "subchapter": "A"
+      },
+      {
+        "number": "413.011",
+        "title": "REIMBURSEMENT POLICIES AND GUIDELINES; TREATMENT GUIDELINES AND PROTOCOLS",
+        "line": 16396,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.0111",
+        "title": "PROCESSING AGENTS",
+        "line": 16516,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.0112",
+        "title": "REIMBURSEMENT OF FEDERAL MILITARY TREATMENT FACILITY",
+        "line": 16527,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.0115",
+        "title": "REQUIREMENTS FOR CERTAIN VOLUNTARY OR INFORMAL NETWORKS",
+        "line": 16568,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.012",
+        "title": "MEDICAL POLICY AND GUIDELINE UPDATES",
+        "line": 16609,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.013",
+        "title": "PROGRAMS",
+        "line": 16620,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.014",
+        "title": "PREAUTHORIZATION REQUIREMENTS; CONCURRENT REVIEW AND CERTIFICATION OF HEALTH CARE",
+        "line": 16648,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.0141",
+        "title": "INITIAL PHARMACEUTICAL COVERAGE",
+        "line": 16718,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.015",
+        "title": "PAYMENT BY INSURANCE CARRIERS; AUDIT AND REVIEW",
+        "line": 16743,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.016",
+        "title": "PAYMENTS IN VIOLATION OF MEDICAL POLICIES AND FEE GUIDELINES",
+        "line": 16770,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.017",
+        "title": "PRESUMPTION OF REASONABLENESS",
+        "line": 16798,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.018",
+        "title": "REVIEW OF MEDICAL CARE IF GUIDELINES EXCEEDED",
+        "line": 16813,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.019",
+        "title": "INTEREST EARNED FOR DELAYED PAYMENT, REFUND, OR OVERPAYMENT",
+        "line": 16854,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.020",
+        "title": "DIVISION CHARGES",
+        "line": 16872,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.021",
+        "title": "RETURN-TO-WORK COORDINATION SERVICES",
+        "line": 16890,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.022",
+        "title": "RETURN-TO-WORK REIMBURSEMENT PROGRAM FOR EMPLOYERS; FUND",
+        "line": 16956,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.023",
+        "title": "INFORMATION TO EMPLOYERS",
+        "line": 17041,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.024",
+        "title": "INFORMATION TO EMPLOYEES",
+        "line": 17073,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.025",
+        "title": "RETURN-TO-WORK GOALS AND ASSISTANCE",
+        "line": 17083,
+        "subchapter": "B"
+      },
+      {
+        "number": "413.031",
+        "title": "MEDICAL DISPUTE RESOLUTION",
+        "line": 17125,
+        "subchapter": "C"
+      },
+      {
+        "number": "413.0311",
+        "title": "REVIEW OF MEDICAL NECESSITY DISPUTES; CONTESTED CASE HEARING",
+        "line": 17289,
+        "subchapter": "C"
+      },
+      {
+        "number": "413.0312",
+        "title": "REVIEW OF MEDICAL FEE DISPUTES; BENEFIT REVIEW CONFERENCE",
+        "line": 17342,
+        "subchapter": "C"
+      },
+      {
+        "number": "413.032",
+        "title": "INDEPENDENT REVIEW ORGANIZATION DECISION; APPEAL",
+        "line": 17421,
+        "subchapter": "C"
+      },
+      {
+        "number": "413.041",
+        "title": "DISCLOSURE",
+        "line": 17452,
+        "subchapter": "D"
+      },
+      {
+        "number": "413.042",
+        "title": "PRIVATE CLAIMS; ADMINISTRATIVE VIOLATION",
+        "line": 17488,
+        "subchapter": "D"
+      },
+      {
+        "number": "413.043",
+        "title": "OVERCHARGING PROHIBITED; OFFENSE",
+        "line": 17510,
+        "subchapter": "D"
+      },
+      {
+        "number": "413.044",
+        "title": "SANCTIONS ON DESIGNATED DOCTOR",
+        "line": 17522,
+        "subchapter": "D"
+      },
+      {
+        "number": "413.051",
+        "title": "CONTRACTS WITH REVIEW ORGANIZATIONS AND HEALTH CARE PROVIDERS",
+        "line": 17555,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.0511",
+        "title": "MEDICAL ADVISOR",
+        "line": 17592,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.05115",
+        "title": "MEDICAL QUALITY REVIEW PROCESS",
+        "line": 17636,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.0512",
+        "title": "MEDICAL QUALITY REVIEW PANEL",
+        "line": 17659,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.05121",
+        "title": "QUALITY ASSURANCE PANEL",
+        "line": 17736,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.05122",
+        "title": "MEDICAL QUALITY REVIEW PANEL: RULES; TRAINING",
+        "line": 17757,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.0513",
+        "title": "CONFIDENTIALITY REQUIREMENTS",
+        "line": 17809,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.0514",
+        "title": "INFORMATION SHARING WITH OCCUPATIONAL LICENSING BOARDS",
+        "line": 17835,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.0515",
+        "title": "REPORTS OF CHIROPRACTOR VIOLATIONS",
+        "line": 17908,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.052",
+        "title": "PRODUCTION OF DOCUMENTS",
+        "line": 17934,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.053",
+        "title": "STANDARDS OF REPORTING AND BILLING",
+        "line": 17944,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.054",
+        "title": "IMMUNITY FROM LIABILITY",
+        "line": 17954,
+        "subchapter": "E"
+      },
+      {
+        "number": "413.055",
+        "title": "INTERLOCUTORY ORDERS; REIMBURSEMENT",
+        "line": 17974,
+        "subchapter": "E"
+      }
+    ]
+  },
+  {
+    "number": "414",
+    "title": "ENFORCEMENT OF COMPLIANCE AND PRACTICE REQUIREMENTS",
+    "line": 18008,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "414.002",
+        "title": "MONITORING DUTIES",
+        "line": 18013,
+        "subchapter": null
+      },
+      {
+        "number": "414.003",
+        "title": "COMPILATION AND USE OF INFORMATION",
+        "line": 18038,
+        "subchapter": null
+      },
+      {
+        "number": "414.004",
+        "title": "PERFORMANCE REVIEW OF INSURANCE CARRIERS",
+        "line": 18059,
+        "subchapter": null
+      },
+      {
+        "number": "414.005",
+        "title": "INVESTIGATION UNIT",
+        "line": 18079,
+        "subchapter": null
+      },
+      {
+        "number": "414.006",
+        "title": "REFERRAL TO OTHER AUTHORITIES",
+        "line": 18117,
+        "subchapter": null
+      },
+      {
+        "number": "414.007",
+        "title": "MEDICAL REVIEW",
+        "line": 18140,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "415",
+    "title": "ADMINISTRATIVE VIOLATIONS",
+    "line": 18162,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "PROHIBITED ACTS",
+        "line": 18163,
+        "chapter": "415"
+      },
+      {
+        "letter": "B",
+        "title": "SANCTIONS",
+        "line": 18548,
+        "chapter": "415"
+      },
+      {
+        "letter": "C",
+        "title": "PROCEDURES",
+        "line": 18779,
+        "chapter": "415"
+      }
+    ],
+    "sections": [
+      {
+        "number": "415.001",
+        "title": "ADMINISTRATIVE VIOLATION BY REPRESENTATIVE",
+        "line": 18165,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.002",
+        "title": "ADMINISTRATIVE VIOLATION BY INSURANCE CARRIER",
+        "line": 18207,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.003",
+        "title": "ADMINISTRATIVE VIOLATION BY HEALTH CARE",
+        "line": 18289,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.0035",
+        "title": "ADDITIONAL VIOLATIONS BY INSURANCE CARRIER OR HEALTH CARE PROVIDER",
+        "line": 18314,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.0036",
+        "title": "ADMINISTRATIVE VIOLATION BY PERSON PERFORMING CERTAIN CLAIM SERVICES",
+        "line": 18357,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.005",
+        "title": "OVERCHARGING BY HEALTH CARE PROVIDERS PROHIBITED; ADMINISTRATIVE VIOLATION",
+        "line": 18387,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.006",
+        "title": "EMPLOYER CHARGEBACKS PROHIBITED; ADMINISTRATIVE VIOLATION",
+        "line": 18404,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.007",
+        "title": "LOANS BY ATTORNEYS PROHIBITED",
+        "line": 18425,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.008",
+        "title": "FRAUDULENTLY OBTAINING OR DENYING BENEFITS; ADMINISTRATIVE VIOLATION",
+        "line": 18439,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.009",
+        "title": "FRIVOLOUS ACTIONS; ADMINISTRATIVE VIOLATION",
+        "line": 18483,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.010",
+        "title": "BREACH OF AGREEMENT; ADMINISTRATIVE",
+        "line": 18504,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.011",
+        "title": "NOTICE OF PROFESSIONAL EMPLOYER ORGANIZATION WORKERS' COMPENSATION CLAIM AND PAYMENT INFORMATION;",
+        "line": 18517,
+        "subchapter": "A"
+      },
+      {
+        "number": "415.021",
+        "title": "ASSESSMENT OF ADMINISTRATIVE PENALTIES",
+        "line": 18550,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.0211",
+        "title": "EMERGENCY CEASE AND DESIST ORDER",
+        "line": 18644,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.0215",
+        "title": "SANCTIONS",
+        "line": 18698,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.023",
+        "title": "COMMISSION OF WRONGFUL ACT AS MATTER OF PRACTICE; ADMINISTRATIVE VIOLATION",
+        "line": 18717,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.024",
+        "title": "BREACH OF SETTLEMENT AGREEMENT;",
+        "line": 18746,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.025",
+        "title": "REFERENCES TO A CLASS OF VIOLATION OR",
+        "line": 18760,
+        "subchapter": "B"
+      },
+      {
+        "number": "415.031",
+        "title": "INITIATION OF ADMINISTRATIVE VIOLATION",
+        "line": 18781,
+        "subchapter": "C"
+      },
+      {
+        "number": "415.032",
+        "title": "NOTICE OF POSSIBLE ADMINISTRATIVE VIOLATION; RESPONSE",
+        "line": 18792,
+        "subchapter": "C"
+      },
+      {
+        "number": "415.033",
+        "title": "FAILURE TO RESPOND",
+        "line": 18820,
+        "subchapter": "C"
+      },
+      {
+        "number": "415.034",
+        "title": "HEARING PROCEDURES",
+        "line": 18832,
+        "subchapter": "C"
+      },
+      {
+        "number": "415.035",
+        "title": "JUDICIAL REVIEW",
+        "line": 18850,
+        "subchapter": "C"
+      },
+      {
+        "number": "415.036",
+        "title": "STANDARD OF JUDICIAL REVIEW OF",
+        "line": 18867,
+        "subchapter": "C"
+      }
+    ]
+  },
+  {
+    "number": "416",
+    "title": "ACTIONS AGAINST INSURANCE CARRIER FOR BREACH OF DUTY",
+    "line": 18883,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "416.001",
+        "title": "CERTAIN CAUSES OF ACTION PRECLUDED",
+        "line": 18885,
+        "subchapter": null
+      },
+      {
+        "number": "416.002",
+        "title": "EXEMPLARY DAMAGES",
+        "line": 18901,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "417",
+    "title": "THIRD-PARTY LIABILITY",
+    "line": 18923,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "417.001",
+        "title": "THIRD-PARTY LIABILITY",
+        "line": 18924,
+        "subchapter": null
+      },
+      {
+        "number": "417.002",
+        "title": "RECOVERY IN THIRD-PARTY ACTION",
+        "line": 18971,
+        "subchapter": null
+      },
+      {
+        "number": "417.003",
+        "title": "ATTORNEY'S FEE FOR REPRESENTATION OF INSURANCE CARRIER'S INTEREST",
+        "line": 18993,
+        "subchapter": null
+      },
+      {
+        "number": "417.004",
+        "title": "EMPLOYER LIABILITY TO THIRD PARTY",
+        "line": 19042,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "418",
+    "title": "CRIMINAL INVESTIGATIONS AND PENALTIES",
+    "line": 19068,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "418.001",
+        "title": "PENALTY FOR FRAUDULENTLY OBTAINING OR DENYING BENEFITS",
+        "line": 19070,
+        "subchapter": null
+      },
+      {
+        "number": "418.002",
+        "title": "PENALTY FOR FRAUDULENTLY OBTAINING WORKERS' COMPENSATION INSURANCE COVERAGE",
+        "line": 19092,
+        "subchapter": null
+      },
+      {
+        "number": "418.003",
+        "title": "ELECTION OF PROSECUTION",
+        "line": 19124,
+        "subchapter": null
+      },
+      {
+        "number": "418.004",
+        "title": "SUBPOENA AUTHORITY",
+        "line": 19133,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "419",
+    "title": "MISUSE OF DIVISION NAME",
+    "line": 19157,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "419.001",
+        "title": "DEFINITIONS",
+        "line": 19158,
+        "subchapter": null
+      },
+      {
+        "number": "419.002",
+        "title": "MISUSE OF DIVISION'S NAME OR SYMBOLS PROHIBITED",
+        "line": 19198,
+        "subchapter": null
+      },
+      {
+        "number": "419.003",
+        "title": "RULES",
+        "line": 19236,
+        "subchapter": null
+      },
+      {
+        "number": "419.004",
+        "title": "CIVIL PENALTY",
+        "line": 19244,
+        "subchapter": null
+      },
+      {
+        "number": "419.005",
+        "title": "ADMINISTRATIVE PENALTY",
+        "line": 19255,
+        "subchapter": null
+      },
+      {
+        "number": "419.006",
+        "title": "INJUNCTIVE RELIEF",
+        "line": 19270,
+        "subchapter": null
+      },
+      {
+        "number": "419.007",
+        "title": "REMEDIES NOT EXCLUSIVE",
+        "line": 19283,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "451",
+    "title": "DISCRIMINATION PROHIBITED",
+    "line": 19300,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "451.001",
+        "title": "DISCRIMINATION AGAINST EMPLOYEES PROHIBITED",
+        "line": 19301,
+        "subchapter": null
+      },
+      {
+        "number": "451.002",
+        "title": "REMEDIES; BURDEN OF PROOF",
+        "line": 19321,
+        "subchapter": null
+      },
+      {
+        "number": "451.0025",
+        "title": "WAIVER OF IMMUNITY; PERMISSION FOR FIRST RESPONDER TO SUE",
+        "line": 19333,
+        "subchapter": null
+      },
+      {
+        "number": "451.003",
+        "title": "INJUNCTION",
+        "line": 19354,
+        "subchapter": null
+      }
+    ]
+  },
+  {
+    "number": "501",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE FOR STATE EMPLOYEES,",
+    "line": 19369,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 19374,
+        "chapter": "501"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE",
+        "line": 19513,
+        "chapter": "501"
+      },
+      {
+        "letter": "C",
+        "title": "ADMINISTRATION",
+        "line": 19718,
+        "chapter": "501"
+      }
+    ],
+    "sections": [
+      {
+        "number": "501.001",
+        "title": "DEFINITIONS",
+        "line": 19376,
+        "subchapter": "A"
+      },
+      {
+        "number": "501.002",
+        "title": "APPLICATION OF GENERAL WORKERS' COMPENSATION LAWS; LIMIT ON ACTIONS AND DAMAGES",
+        "line": 19441,
+        "subchapter": "A"
+      },
+      {
+        "number": "501.003",
+        "title": "LEGAL BENEFICIARY OF DECEASED EMPLOYEE",
+        "line": 19497,
+        "subchapter": "A"
+      },
+      {
+        "number": "501.021",
+        "title": "WORKERS' COMPENSATION COVERAGE FOR",
+        "line": 19515,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.022",
+        "title": "EMPLOYEES OF COMPONENT INSTITUTIONS OR SYSTEM ADMINISTRATION OF TEXAS TECH UNIVERSITY SYSTEM",
+        "line": 19522,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.024",
+        "title": "EXCLUSIONS FROM COVERAGE",
+        "line": 19567,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.025",
+        "title": "COVERAGE FOR OUT-OF-STATE EMPLOYEES",
+        "line": 19595,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.026",
+        "title": "COVERAGE FOR CERTAIN SERVICES PROVIDED BY VOLUNTEERS",
+        "line": 19611,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.027",
+        "title": "COVERAGE FOR POST-TRAUMATIC STRESS DISORDER FOR MEMBERS OF TEXAS MILITARY FORCES",
+        "line": 19653,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.028",
+        "title": "EXPEDITED PROVISION OF MEDICAL BENEFITS FOR CERTAIN INJURIES SUSTAINED BY CERTAIN MEMBERS OF TEXAS MILITARY",
+        "line": 19676,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.029",
+        "title": "INTENT OF EXPEDITED PROVISION OF MEDICAL BENEFITS FOR CERTAIN INJURIES SUSTAINED BY CERTAIN MEMBERS OF",
+        "line": 19703,
+        "subchapter": "B"
+      },
+      {
+        "number": "501.0431",
+        "title": "COMPILATION OF STATISTICS RELATING TO",
+        "line": 19720,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.044",
+        "title": "EFFECT OF SICK LEAVE; ANNUAL LEAVE",
+        "line": 19729,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.045",
+        "title": "EFFECT OF EMERGENCY LEAVE",
+        "line": 19747,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.046",
+        "title": "REPORTS OF TERMINATION OR CONTINUATION OF",
+        "line": 19772,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.048",
+        "title": "STATE AGENCY SUMMARY IN BUDGET REQUESTS",
+        "line": 19786,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.050",
+        "title": "NOTICE OF APPEAL; NOTICE OF TRIAL COURT JUDGMENT; OFFENSE",
+        "line": 19808,
+        "subchapter": "C"
+      },
+      {
+        "number": "501.051",
+        "title": "PAYMENT OF MEDICAL AND INDEMNITY BENEFITS",
+        "line": 19839,
+        "subchapter": "C"
+      }
+    ]
+  },
+  {
+    "number": "502",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE FOR EMPLOYEES OF THE",
+    "line": 19857,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 19861,
+        "chapter": "502"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE",
+        "line": 19931,
+        "chapter": "502"
+      },
+      {
+        "letter": "C",
+        "title": "OFFSETS",
+        "line": 20011,
+        "chapter": "502"
+      },
+      {
+        "letter": "D",
+        "title": "ADMINISTRATION",
+        "line": 20032,
+        "chapter": "502"
+      }
+    ],
+    "sections": [
+      {
+        "number": "502.001",
+        "title": "DEFINITIONS",
+        "line": 19863,
+        "subchapter": "A"
+      },
+      {
+        "number": "502.002",
+        "title": "APPLICATION OF GENERAL WORKERS' COMPENSATION LAWS; LIMIT ON ACTIONS AND DAMAGES",
+        "line": 19884,
+        "subchapter": "A"
+      },
+      {
+        "number": "502.003",
+        "title": "LEGAL BENEFICIARY OF DECEASED EMPLOYEE",
+        "line": 19921,
+        "subchapter": "A"
+      },
+      {
+        "number": "502.021",
+        "title": "WORKERS' COMPENSATION COVERAGE FOR INSTITUTION EMPLOYEES",
+        "line": 19933,
+        "subchapter": "B"
+      },
+      {
+        "number": "502.022",
+        "title": "AUTHORITY TO SELF-INSURE",
+        "line": 19956,
+        "subchapter": "B"
+      },
+      {
+        "number": "502.023",
+        "title": "INSURANCE REQUIREMENT",
+        "line": 19962,
+        "subchapter": "B"
+      },
+      {
+        "number": "502.024",
+        "title": "PREEXISTING DISQUALIFYING CONDITION",
+        "line": 19973,
+        "subchapter": "B"
+      },
+      {
+        "number": "502.025",
+        "title": "COVERAGE FOR OUT-OF-STATE EMPLOYEES",
+        "line": 19991,
+        "subchapter": "B"
+      },
+      {
+        "number": "502.041",
+        "title": "EXHAUSTION OF ANNUAL AND SICK LEAVE",
+        "line": 20013,
+        "subchapter": "C"
+      },
+      {
+        "number": "502.061",
+        "title": "ADMINISTRATION AND RULES",
+        "line": 20034,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.062",
+        "title": "PERCENTAGE OF PAYROLL SET ASIDE FOR WORKERS' COMPENSATION EXPENSES; ACCOUNT; REPORTS",
+        "line": 20054,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.063",
+        "title": "CERTIFIED COPIES OF DIVISION DOCUMENTS",
+        "line": 20074,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.064",
+        "title": "PREEMPLOYMENT PHYSICAL REQUIRED; EXAMINING PHYSICIANS; INSTITUTION RECORDS",
+        "line": 20095,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.065",
+        "title": "REPORTS OF INJURIES",
+        "line": 20124,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.066",
+        "title": "REQUIRED EXAMINATION OF INJURED EMPLOYEE; REFUSAL TO SUBMIT TO EXAMINATION",
+        "line": 20146,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.067",
+        "title": "REFUSAL TO SUBMIT TO MEDICAL TREATMENT",
+        "line": 20184,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.068",
+        "title": "POSTPONEMENT OF HEARING",
+        "line": 20207,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.069",
+        "title": "NOTICE OF APPEAL; NOTICE OF TRIAL COURT JUDGMENT; OFFENSE",
+        "line": 20220,
+        "subchapter": "D"
+      },
+      {
+        "number": "502.070",
+        "title": "ATTORNEY GENERAL AS LEGAL REPRESENTATIVE",
+        "line": 20252,
+        "subchapter": "D"
+      }
+    ]
+  },
+  {
+    "number": "503",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE FOR EMPLOYEES OF THE",
+    "line": 20269,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 20273,
+        "chapter": "503"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE",
+        "line": 20347,
+        "chapter": "503"
+      },
+      {
+        "letter": "C",
+        "title": "OFFSETS",
+        "line": 20420,
+        "chapter": "503"
+      },
+      {
+        "letter": "D",
+        "title": "ADMINISTRATION",
+        "line": 20441,
+        "chapter": "503"
+      }
+    ],
+    "sections": [
+      {
+        "number": "503.001",
+        "title": "DEFINITIONS",
+        "line": 20275,
+        "subchapter": "A"
+      },
+      {
+        "number": "503.002",
+        "title": "APPLICATION OF GENERAL WORKERS' COMPENSATION LAWS; LIMIT ON ACTIONS AND DAMAGES",
+        "line": 20300,
+        "subchapter": "A"
+      },
+      {
+        "number": "503.003",
+        "title": "LEGAL BENEFICIARY OF DECEASED EMPLOYEE",
+        "line": 20337,
+        "subchapter": "A"
+      },
+      {
+        "number": "503.021",
+        "title": "WORKERS' COMPENSATION COVERAGE FOR SYSTEM AND INSTITUTION EMPLOYEES",
+        "line": 20349,
+        "subchapter": "B"
+      },
+      {
+        "number": "503.022",
+        "title": "AUTHORITY TO SELF-INSURE",
+        "line": 20374,
+        "subchapter": "B"
+      },
+      {
+        "number": "503.023",
+        "title": "INSURANCE REQUIREMENT",
+        "line": 20383,
+        "subchapter": "B"
+      },
+      {
+        "number": "503.024",
+        "title": "WAIVER OF RIGHTS",
+        "line": 20392,
+        "subchapter": "B"
+      },
+      {
+        "number": "503.025",
+        "title": "COVERAGE FOR OUT-OF-STATE EMPLOYEES",
+        "line": 20400,
+        "subchapter": "B"
+      },
+      {
+        "number": "503.041",
+        "title": "EXHAUSTION OF ANNUAL AND SICK LEAVE",
+        "line": 20422,
+        "subchapter": "C"
+      },
+      {
+        "number": "503.061",
+        "title": "ADMINISTRATION AND RULES",
+        "line": 20443,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.062",
+        "title": "PERCENTAGE OF PAYROLL SET ASIDE FOR WORKERS' COMPENSATION EXPENSES; ACCOUNT; REPORTS",
+        "line": 20464,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.063",
+        "title": "CERTIFIED COPIES OF DIVISION DOCUMENTS",
+        "line": 20484,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.064",
+        "title": "EXAMINING PHYSICIANS",
+        "line": 20505,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.065",
+        "title": "REPORTS OF INJURIES",
+        "line": 20520,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.066",
+        "title": "REQUIRED EXAMINATION OF INJURED EMPLOYEE; REFUSAL TO SUBMIT TO EXAMINATION",
+        "line": 20545,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.067",
+        "title": "REFUSAL TO SUBMIT TO MEDICAL TREATMENT",
+        "line": 20582,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.068",
+        "title": "POSTPONEMENT OF HEARING",
+        "line": 20601,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.069",
+        "title": "NOTICE OF APPEAL; NOTICE OF TRIAL COURT JUDGMENT; OFFENSE",
+        "line": 20617,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.070",
+        "title": "VENUE FOR JUDICIAL REVIEW",
+        "line": 20645,
+        "subchapter": "D"
+      },
+      {
+        "number": "503.071",
+        "title": "ATTORNEY GENERAL AS LEGAL REPRESENTATIVE",
+        "line": 20670,
+        "subchapter": "D"
+      }
+    ]
+  },
+  {
+    "number": "504",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE FOR EMPLOYEES OF",
+    "line": 20687,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 20690,
+        "chapter": "504"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE",
+        "line": 20792,
+        "chapter": "504"
+      },
+      {
+        "letter": "C",
+        "title": "BENEFITS AND OFFSETS",
+        "line": 21041,
+        "chapter": "504"
+      },
+      {
+        "letter": "D",
+        "title": "ADMINISTRATION",
+        "line": 21344,
+        "chapter": "504"
+      }
+    ],
+    "sections": [
+      {
+        "number": "504.001",
+        "title": "DEFINITIONS",
+        "line": 20695,
+        "subchapter": "A"
+      },
+      {
+        "number": "504.002",
+        "title": "APPLICATION OF GENERAL WORKERS' COMPENSATION LAWS; LIMIT ON ACTIONS AND DAMAGES",
+        "line": 20721,
+        "subchapter": "A"
+      },
+      {
+        "number": "504.003",
+        "title": "ELECTION OF REMEDIES",
+        "line": 20783,
+        "subchapter": "A"
+      },
+      {
+        "number": "504.011",
+        "title": "METHOD OF PROVIDING COVERAGE",
+        "line": 20794,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.012",
+        "title": "OPTIONAL COVERAGES",
+        "line": 20806,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.013",
+        "title": "COVERAGE FOR TRUSTEES AND STAFF OF SELF-",
+        "line": 20836,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.014",
+        "title": "EXCLUSIONS",
+        "line": 20849,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.015",
+        "title": "MUNICIPAL UTILITIES",
+        "line": 20886,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.016",
+        "title": "JOINT INSURANCE FUND",
+        "line": 20916,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.017",
+        "title": "FEDERAL AND STATE FUNDED TRANSPORTATION",
+        "line": 20943,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.018",
+        "title": "NOTICE TO DIVISION AND EMPLOYEES; EFFECT ON COMMON-LAW OR STATUTORY LIABILITY",
+        "line": 20967,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.019",
+        "title": "COVERAGE FOR POST-TRAUMATIC STRESS DISORDER FOR CERTAIN FIRST RESPONDERS",
+        "line": 20992,
+        "subchapter": "B"
+      },
+      {
+        "number": "504.051",
+        "title": "OFFSET AGAINST PAYMENTS FOR INCAPACITY",
+        "line": 21043,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.052",
+        "title": "SICK LEAVE BENEFITS",
+        "line": 21075,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.053",
+        "title": "ELECTION",
+        "line": 21098,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.054",
+        "title": "CONTESTED CASE HEARING ON AND JUDICIAL REVIEW OF INDEPENDENT REVIEW",
+        "line": 21198,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.055",
+        "title": "EXPEDITED PROVISION OF MEDICAL BENEFITS FOR CERTAIN INJURIES SUSTAINED BY FIRST RESPONDER IN COURSE AND",
+        "line": 21230,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.056",
+        "title": "INTENT OF EXPEDITED PROVISION OF MEDICAL BENEFITS FOR CERTAIN INJURIES SUSTAINED BY FIRST RESPONDER IN",
+        "line": 21289,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.057",
+        "title": "EXPEDITED PROVISION OF MEDICAL BENEFITS FOR CERTAIN INJURIES SUSTAINED BY CERTAIN DEATH INVESTIGATION",
+        "line": 21304,
+        "subchapter": "C"
+      },
+      {
+        "number": "504.071",
+        "title": "RULES; FORMS",
+        "line": 21346,
+        "subchapter": "D"
+      },
+      {
+        "number": "504.072",
+        "title": "APPROPRIATIONS FOR DISBURSEMENTS; ACCOUNT; REPORT",
+        "line": 21355,
+        "subchapter": "D"
+      },
+      {
+        "number": "504.073",
+        "title": "REPRESENTATION IN LEGAL PROCEEDINGS",
+        "line": 21371,
+        "subchapter": "D"
+      },
+      {
+        "number": "504.074",
+        "title": "SELF-INSURANCE ACCOUNT FOR DEATH BENEFITS AND LIFETIME INCOME BENEFITS",
+        "line": 21396,
+        "subchapter": "D"
+      }
+    ]
+  },
+  {
+    "number": "505",
+    "title": "WORKERS' COMPENSATION INSURANCE COVERAGE FOR EMPLOYEES OF TEXAS",
+    "line": 21455,
+    "subchapters": [
+      {
+        "letter": "A",
+        "title": "GENERAL PROVISIONS",
+        "line": 21458,
+        "chapter": "505"
+      },
+      {
+        "letter": "B",
+        "title": "COVERAGE",
+        "line": 21516,
+        "chapter": "505"
+      },
+      {
+        "letter": "C",
+        "title": "ADMINISTRATION",
+        "line": 21566,
+        "chapter": "505"
+      }
+    ],
+    "sections": [
+      {
+        "number": "505.001",
+        "title": "DEFINITIONS",
+        "line": 21460,
+        "subchapter": "A"
+      },
+      {
+        "number": "505.002",
+        "title": "APPLICATION OF GENERAL WORKERS' COMPENSATION LAWS; LIMIT ON ACTIONS AND DAMAGES",
+        "line": 21480,
+        "subchapter": "A"
+      },
+      {
+        "number": "505.011",
+        "title": "WORKERS' COMPENSATION COVERAGE FOR",
+        "line": 21518,
+        "subchapter": "B"
+      },
+      {
+        "number": "505.012",
+        "title": "AUTHORITY TO SELF-INSURE",
+        "line": 21526,
+        "subchapter": "B"
+      },
+      {
+        "number": "505.013",
+        "title": "INDIVIDUALS EMPLOYED BY SUBCONTRACTORS",
+        "line": 21535,
+        "subchapter": "B"
+      },
+      {
+        "number": "505.051",
+        "title": "ADMINISTRATION; RULES; FORMS",
+        "line": 21568,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.052",
+        "title": "PERCENTAGE OF PAYROLL SET ASIDE FOR WORKERS' COMPENSATION EXPENSES; ACCOUNT; REPORTS",
+        "line": 21584,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.053",
+        "title": "CERTIFIED COPIES OF DIVISION DOCUMENTS",
+        "line": 21605,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.054",
+        "title": "PREEMPLOYMENT PHYSICAL; EXAMINING PHYSICIANS",
+        "line": 21630,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.055",
+        "title": "REPORTS OF INJURIES",
+        "line": 21673,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.056",
+        "title": "REQUIRED EXAMINATION OF INJURED EMPLOYEE; REFUSAL TO SUBMIT TO EXAMINATION",
+        "line": 21700,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.057",
+        "title": "REFUSAL TO SUBMIT TO MEDICAL TREATMENT",
+        "line": 21731,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.058",
+        "title": "POSTPONEMENT OF HEARING",
+        "line": 21754,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.059",
+        "title": "NOTICE OF APPEAL; NOTICE OF TRIAL COURT JUDGMENT; OFFENSE",
+        "line": 21768,
+        "subchapter": "C"
+      },
+      {
+        "number": "505.060",
+        "title": "EFFECT OF SICK LEAVE; ANNUAL LEAVE",
+        "line": 21801,
+        "subchapter": "C"
+      }
+    ]
+  },
+  {
+    "number": "506",
+    "title": "MISCELLANEOUS PROVISIONS APPLICABLE TO GOVERNMENT EMPLOYEES",
+    "line": 21832,
+    "subchapters": [],
+    "sections": [
+      {
+        "number": "506.001",
+        "title": "LATE PAYMENT OF JUDGMENT BY THE STATE",
+        "line": 21834,
+        "subchapter": null
+      },
+      {
+        "number": "506.002",
+        "title": "REIMBURSEMENT FROM NON-TREASURY FUNDS",
+        "line": 21853,
+        "subchapter": null
+      },
+      {
+        "number": "506.003",
+        "title": "PROVISIONS APPLICABLE TO MEMBERS OF TEXAS TASK FORCE 1, INTRASTATE FIRE MUTUAL AID SYSTEM TEAM, OR",
+        "line": 21898,
+        "subchapter": null
+      }
+    ]
+  }
+]

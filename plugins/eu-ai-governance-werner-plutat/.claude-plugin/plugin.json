@@ -1,0 +1,27 @@
+{
+  "name": "eu-ai-governance",
+  "displayName": "Lexbeam EU AI Governance",
+  "version": "1.2.1",
+  "icon": "./assets/logo.png",
+  "description": "Source-grounded EU AI Act governance for European legal, compliance, privacy, security, and AI governance teams: classification, DPIA and FRIA workflows, vendor review, policy review, and evidence packs.",
+  "author": {
+    "name": "Lexbeam Software",
+    "url": "https://lexbeam.com"
+  },
+  "homepage": "https://lexbeam-software.github.io/eu-ai-governance-plugin/",
+  "privacyPolicyUrl": "https://github.com/lexbeam-software/eu-ai-act-mcp/blob/main/PRIVACY.md",
+  "documentationUrl": "https://github.com/lexbeam-software/eu-ai-governance-plugin#readme",
+  "termsOfServiceUrl": "https://github.com/lexbeam-software/eu-ai-governance-plugin/blob/main/LEGAL-DISCLAIMER.md",
+  "repository": "https://github.com/lexbeam-software/eu-ai-governance-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "eu-ai-act",
+    "ai-governance",
+    "compliance",
+    "dpia",
+    "fria",
+    "ai-risk-classification",
+    "evidence-pack",
+    "dach"
+  ]
+}

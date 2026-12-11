@@ -1,0 +1,452 @@
+[
+  {
+    "rule": "101",
+    "title": "Title, Scope, and Applicability of the Rules; Definitions",
+    "line": 115,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "102",
+    "title": "Purpose",
+    "line": 202,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "103",
+    "title": "Rulings on Evidence",
+    "line": 213,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "104",
+    "title": "Preliminary Questions",
+    "line": 253,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "105",
+    "title": "Evidence That Is Not Admissible Against Other Parties or for Other Purposes",
+    "line": 284,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "106",
+    "title": "Remainder of or Related Writings or Recorded Statements",
+    "line": 305,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "107",
+    "title": "Rule of Optional Completeness",
+    "line": 312,
+    "article": "ARTICLE I - GENERAL PROVISIONS"
+  },
+  {
+    "rule": "201",
+    "title": "Judicial Notice of Adjudicative Facts",
+    "line": 333,
+    "article": "ARTICLE II - JUDICIAL NOTICE"
+  },
+  {
+    "rule": "202",
+    "title": "Judicial Notice of Other States\u2019 Law",
+    "line": 365,
+    "article": "ARTICLE II - JUDICIAL NOTICE"
+  },
+  {
+    "rule": "203",
+    "title": "Determining Foreign Law",
+    "line": 406,
+    "article": "ARTICLE II - JUDICIAL NOTICE"
+  },
+  {
+    "rule": "204",
+    "title": "Judicial Notice of Texas Municipal and County Ordinances, Texas Register",
+    "line": 433,
+    "article": "ARTICLE II - JUDICIAL NOTICE"
+  },
+  {
+    "rule": "401",
+    "title": "Test for Relevant Evidence",
+    "line": 473,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "402",
+    "title": "General Admissibility of Relevant Evidence",
+    "line": 483,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "403",
+    "title": "Excluding Relevant Evidence for Prejudice, Confusion, or Other Reasons",
+    "line": 498,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "404",
+    "title": "Character Evidence; Crimes or Other Acts",
+    "line": 505,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "405",
+    "title": "Methods of Proving Character",
+    "line": 559,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "406",
+    "title": "Habit; Routine Practice",
+    "line": 578,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "407",
+    "title": "Subsequent Remedial Measures; Notification of Defect",
+    "line": 586,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "408",
+    "title": "Compromise Offers and Negotiations",
+    "line": 615,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "409",
+    "title": "Offers to Pay Medical and Similar Expenses",
+    "line": 653,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "410",
+    "title": "Pleas, Plea Discussions, and Related Statements",
+    "line": 659,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "411",
+    "title": "Liability Insurance",
+    "line": 699,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "412",
+    "title": "Evidence of Previous Sexual Conduct in Criminal Cases",
+    "line": 707,
+    "article": "ARTICLE IV - RELEVANCE AND ITS LIMITS"
+  },
+  {
+    "rule": "501",
+    "title": "Privileges in General",
+    "line": 785,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "502",
+    "title": "Required Reports Privileged By Statute",
+    "line": 801,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "503",
+    "title": "Lawyer\u2013Client Privilege",
+    "line": 816,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "504",
+    "title": "Spousal Privileges",
+    "line": 936,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "505",
+    "title": "Privilege For Communications to a Clergy Member",
+    "line": 1043,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "506",
+    "title": "Political Vote Privilege",
+    "line": 1074,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "507",
+    "title": "Trade Secrets Privilege",
+    "line": 1083,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "508",
+    "title": "Informer\u2019s Identity Privilege",
+    "line": 1097,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "509",
+    "title": "Physician\u2013Patient Privilege",
+    "line": 1188,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "510",
+    "title": "Mental Health Information Privilege in Civil Cases",
+    "line": 1367,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "511",
+    "title": "Waiver by Voluntary Disclosure",
+    "line": 1511,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "512",
+    "title": "Privileged Matter Disclosed Under Compulsion or Without Opportunity to",
+    "line": 1577,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "513",
+    "title": "Comment On or Inference From a Privilege Claim; Instruction",
+    "line": 1587,
+    "article": "ARTICLE V - PRIVILEGES"
+  },
+  {
+    "rule": "601",
+    "title": "Competency to Testify in General; \u201cDead Man\u2019s Rule\u201d",
+    "line": 1615,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "602",
+    "title": "Need for Personal Knowledge",
+    "line": 1681,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "603",
+    "title": "Oath or Affirmation to Testify Truthfully",
+    "line": 1689,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "604",
+    "title": "Interpreter",
+    "line": 1694,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "605",
+    "title": "Judge\u2019s Competency as a Witness",
+    "line": 1699,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "606",
+    "title": "Juror\u2019s Competency as a Witness",
+    "line": 1705,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "607",
+    "title": "Who May Impeach a Witness",
+    "line": 1731,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "608",
+    "title": "A Witness\u2019s Character for Truthfulness or Untruthfulness",
+    "line": 1736,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "609",
+    "title": "Impeachment by Evidence of a Criminal Conviction",
+    "line": 1749,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "610",
+    "title": "Religious Beliefs or Opinions",
+    "line": 1802,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "611",
+    "title": "Mode and Order of Examining Witnesses and Presenting Evidence",
+    "line": 1812,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "612",
+    "title": "Writing Used to Refresh a Witness\u2019s Memory",
+    "line": 1838,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "613",
+    "title": "Witness\u2019s Prior Statement and Bias or Interest",
+    "line": 1864,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "614",
+    "title": "Excluding Witnesses",
+    "line": 1935,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "615",
+    "title": "Producing a Witness\u2019s Statement in Criminal Cases",
+    "line": 1955,
+    "article": "ARTICLE VI - WITNESSES"
+  },
+  {
+    "rule": "701",
+    "title": "Opinion Testimony by Lay Witnesses",
+    "line": 2037,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "702",
+    "title": "Testimony by Expert Witnesses",
+    "line": 2055,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "703",
+    "title": "Bases of an Expert\u2019s Opinion Testimony",
+    "line": 2063,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "704",
+    "title": "Opinion on an Ultimate Issue",
+    "line": 2078,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "705",
+    "title": "Disclosing the Underlying Facts or Data and Examining an Expert About",
+    "line": 2083,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "706",
+    "title": "Audit in Civil Cases",
+    "line": 2121,
+    "article": "ARTICLE VII - OPINIONS AND EXPERT TESTIMONY"
+  },
+  {
+    "rule": "801",
+    "title": "Definitions That Apply to This Article; Exclusions from Hearsay",
+    "line": 2132,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "802",
+    "title": "The Rule Against Hearsay",
+    "line": 2226,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "803",
+    "title": "Exceptions to the Rule Against Hearsay\u2014Regardless of Whether the",
+    "line": 2238,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "804",
+    "title": "Exceptions to the Rule Against Hearsay\u2014When the Declarant Is Unavailable",
+    "line": 2471,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "805",
+    "title": "Hearsay Within Hearsay",
+    "line": 2544,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "806",
+    "title": "Attacking and Supporting the Declarant\u2019s Credibility",
+    "line": 2550,
+    "article": "ARTICLE VIII - HEARSAY"
+  },
+  {
+    "rule": "901",
+    "title": "Authenticating or Identifying Evidence",
+    "line": 2566,
+    "article": "ARTICLE IX - AUTHENTICATION AND IDENTIFICATION"
+  },
+  {
+    "rule": "902",
+    "title": "Evidence That Is Self-Authenticating",
+    "line": 2630,
+    "article": "ARTICLE IX - AUTHENTICATION AND IDENTIFICATION"
+  },
+  {
+    "rule": "903",
+    "title": "Subscribing Witness\u2019s Testimony",
+    "line": 2790,
+    "article": "ARTICLE IX - AUTHENTICATION AND IDENTIFICATION"
+  },
+  {
+    "rule": "1001",
+    "title": "Definitions That Apply to This Article",
+    "line": 2800,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1002",
+    "title": "Requirement of the Original",
+    "line": 2821,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1003",
+    "title": "Admissibility of Duplicates",
+    "line": 2827,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1004",
+    "title": "Admissibility of Other Evidence of Content",
+    "line": 2834,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1005",
+    "title": "Copies of Public Records to Prove Content",
+    "line": 2852,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1006",
+    "title": "Summaries to Prove Content",
+    "line": 2862,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1007",
+    "title": "Testimony or Statement of a Party to Prove Content",
+    "line": 2871,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1008",
+    "title": "Functions of the Court and Jury",
+    "line": 2881,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  },
+  {
+    "rule": "1009",
+    "title": "Translating a Foreign Language Document",
+    "line": 2895,
+    "article": "ARTICLE X - CONTENTS OF WRITINGS, RECORDINGS, AND PHOTOGRAPHS"
+  }
+]

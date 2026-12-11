@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "LibreJustice": {
+      "type": "http",
+      "url": "https://librejustice.fr/mcp"
+    },
+    "OpenLegi": {
+      "type": "http",
+      "url": "https://mcp.openlegi.fr/legifrance/mcp"
+    },
+    "Moonlit": {
+      "type": "http",
+      "url": "https://mcp.moonlit.ai/mcp"
+    }
+  }
+}

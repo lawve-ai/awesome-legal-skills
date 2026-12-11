@@ -1,0 +1,72 @@
+{
+  "skill_name": "written-discovery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft our responses to the defendant's first requests for production in an Eastern District of Texas case.",
+      "expected_output": "Responses with specific objections, a Rule 34(b)(2)(C) statement where documents are withheld, and one response verb per request.",
+      "files": [],
+      "expectations": [
+        "Avoids boilerplate general objections",
+        "States whether documents are being withheld on the basis of each objection",
+        "Uses one clear response verb per request"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Prepare our interrogatory answers for service.",
+      "expected_output": "Answers with counsel's signature block for objections and a separate verification page for the client.",
+      "files": [],
+      "expectations": [
+        "Separates counsel-signed objections from client-verified answers",
+        "Includes a verification page for the client's oath",
+        "Uses placeholders for the signature block"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The defendant's responses are deficient. What do I do before filing a motion to compel?",
+      "expected_output": "A sequence: deficiency letter, then the local-rule personal conference, then any judge-specific pre-motion step.",
+      "files": [],
+      "expectations": [
+        "Starts with a deficiency letter",
+        "Requires a personal conference under the local rule before any motion",
+        "Checks the presiding judge's order for any extra pre-motion step"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "Draft our responses to the defendant's first requests for production in an Eastern District of Texas case.",
+      "should_trigger": true
+    },
+    {
+      "query": "Prepare our interrogatory answers for service.",
+      "should_trigger": true
+    },
+    {
+      "query": "The defendant's responses are deficient. What do I do before filing a motion to compel?",
+      "should_trigger": true
+    },
+    {
+      "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+      "should_trigger": false,
+      "belongs_to": "legal-research"
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Read the Texas Supreme Court's opinion in USAA Texas Lloyds Co. v. Menchaca and give me its five rules with quoted support.",
+      "should_trigger": false,
+      "belongs_to": "midpage"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

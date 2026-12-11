@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arretiste-judiciaire",
+  "version": "3.1.1",
+  "description": "Jurisprudence et textes de l'ordre judiciaire (civil et pénal). Serveurs MCP Judilibre et Légifrance, compétences raisonnement-juridique (méthode du jugement civil), chronologie-jurisprudentielle (évolution de la jurisprudence, droit à une date, versions des textes) et detection-divergences (divergences entre chambres de la Cour de cassation, résistance et divergences des cours d'appel).",
+  "author": {
+    "name": "Amaury Fouret"
+  },
+  "homepage": "https://github.com/mauryaland/arretiste-judiciaire",
+  "repository": "https://github.com/mauryaland/arretiste-judiciaire",
+  "license": "MIT",
+  "keywords": [
+    "droit-francais",
+    "jurisprudence",
+    "cour-de-cassation",
+    "judilibre",
+    "legifrance",
+    "mcp",
+    "skills"
+  ],
+  "extensions": {
+    "com.anthropic.claude-code": {
+      "displayName": "Arrêtiste judiciaire"
+    }
+  }
+}

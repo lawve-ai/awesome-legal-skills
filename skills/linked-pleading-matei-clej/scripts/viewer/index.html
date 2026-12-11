@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linked Pleading</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="bar">
+  <div class="title" id="doc-title">Linked Pleading</div>
+  <div class="nav">
+    <button id="prev" title="Previous passage (←)">◀ Prev</button>
+    <span id="prop-counter" class="counter">– / –</span>
+    <button id="next" title="Next passage (→)">Next ▶</button>
+    <button id="record-toggle" title="Show / hide the bundle pane (one-pane reading)">📄 Bundle</button>
+    <button id="auth-toggle" class="hidden" title="Show / hide the authorities pane">⚖ Authorities</button>
+  </div>
+  <div id="anchor-chips" class="chips"></div>
+  <div id="report" class="report"></div>
+</header>
+<main>
+  <section id="left" class="pane">
+    <div id="pleading"></div>
+  </section>
+  <div id="divider"></div>
+  <section id="right" class="pane">
+    <div id="pdf-toolbar">
+      <span class="pane-label">Record</span>
+      <button id="page-prev" title="Previous page">▲</button>
+      <span id="pdf-counter" class="counter">page – / –</span>
+      <button id="page-next" title="Next page">▼</button>
+      <span class="spacer"></span>
+      <button id="zoom-out">−</button>
+      <button id="zoom-in">+</button>
+      <button id="fit">Fit</button>
+    </div>
+    <div id="pdf-scroll">
+      <div id="pdf-stage">
+        <canvas id="pdf-canvas"></canvas>
+        <div id="pdf-overlay"></div>
+      </div>
+    </div>
+  </section>
+  <div id="divider2" class="hidden"></div>
+  <section id="auth" class="pane hidden">
+    <div id="auth-toolbar">
+      <span class="pane-label auth-label">⚖ Authorities</span>
+      <button id="auth-page-prev" title="Previous page">▲</button>
+      <span id="auth-counter" class="counter">page – / –</span>
+      <button id="auth-page-next" title="Next page">▼</button>
+      <span class="spacer"></span>
+      <button id="auth-zoom-out">−</button>
+      <button id="auth-zoom-in">+</button>
+      <button id="auth-fit">Fit</button>
+    </div>
+    <div id="auth-scroll">
+      <div id="auth-stage">
+        <canvas id="auth-canvas"></canvas>
+        <div id="auth-overlay"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Host bootstrap: local mode fetches sibling files. make_viewer.py replaces
+     this block for the self-contained build. -->
+<script type="module">
+  import "./vendor/pdf.min.mjs";           // sets globalThis.pdfjsLib
+  const abs = (p) => new URL(p, document.baseURI).href;
+  window.LP = {
+    pdfWorkerSrc: abs("vendor/pdf.worker.min.mjs"),
+    pdfOptions: { wasmUrl: abs("vendor/wasm/") },   // JBIG2 / JPEG 2000 / ICC decoders
+    getData: async () => (await fetch("pleading.json")).json(),
+    getPdf:  async () => "bundle.pdf",   // url string
+    getAuthPdf: async () => null,        // url string or null (no authorities bundle)
+  };
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

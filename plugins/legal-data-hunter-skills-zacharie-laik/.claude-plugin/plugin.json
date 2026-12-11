@@ -1,0 +1,20 @@
+{
+  "name": "legal-data-hunter-skills",
+  "displayName": "Legal Data Hunter Skills",
+  "version": "1.0.0",
+  "description": "Worldwide open-source legal database: 86M+ laws, judgments and doctrine from 230+ jurisdictions, each linked to its official source. Built for lawyers, by lawyers.",
+  "author": {
+    "name": "Legal Data Hunter",
+    "url": "https://legaldatahunter.com"
+  },
+  "homepage": "https://legaldatahunter.com",
+  "repository": "https://github.com/legaldatahunter/skills",
+  "license": "MIT",
+  "keywords": [
+    "legal-research",
+    "citations",
+    "case-law",
+    "legislation",
+    "mcp"
+  ]
+}

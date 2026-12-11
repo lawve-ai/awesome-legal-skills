@@ -1,0 +1,41 @@
+{
+  "skill_name": "source-walk",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is my speaking note for tomorrow's appeal (note.docx) and the hearing bundle (bundle.pdf). Print me a version I can read on my tablet with every source beside the point it supports.",
+      "expected_output": "A .lbundle is built from bundle.pdf. The note is rewritten as an .lplead keeping its numbering and headings, each proposition ending in a [[cite:]] anchor whose q value is copied verbatim from the bundle. compile_pleading.py is run and its figures are reported unchanged; unlocated or ambiguous anchors are fixed against the source or named. source_walk.py (or walk.py) produces one page per citation plus a cover, and the PDF path is given.",
+      "files": [],
+      "expectations": [
+        "build_lbundle.py was run with a new .lbundle output path, not the user's folder",
+        "Every q value is a verbatim span of a source opened in the task",
+        "The grounding figures were reported unchanged, with each non-located anchor named",
+        "The walk PDF has one page per citation plus the cover page",
+        "The path of the walk PDF is given to the user"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I've written an article (article.md) citing the documents in ./sources. My editor wants to check every quotation before it goes out. Make something she can go through page by page.",
+      "expected_output": "The article is turned into an .lplead with plain (unnumbered) paragraphs, each quotation or factual claim carrying an anchor to the source words. The walk is built with a --title naming the article and its draft status. Unlocated anchors are corrected against the source or reported; no nearby quote is substituted.",
+      "files": [],
+      "expectations": [
+        "Plain paragraphs are kept as plain paragraphs, not renumbered",
+        "No anchor's q value was shortened or altered merely to make it match",
+        "Propositions with no supporting passage are listed and carry no anchor",
+        "The walk was built with a --title"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I've changed paragraph 12 of the skeleton since you built the source walk. Rebuild it.",
+      "expected_output": "compile_pleading.py is run again on the edited .lplead before source_walk.py, because source_walk.py refuses a draft that no longer matches pleading.json. The new grounding figures are reported, including any anchor in paragraph 12 that is no longer located.",
+      "files": [],
+      "expectations": [
+        "compile_pleading.py was rerun before source_walk.py",
+        "The new grounding figures were reported",
+        "The old walk was not overwritten before the new one built successfully, or the user was told it was replaced"
+      ]
+    }
+  ]
+}

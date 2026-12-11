@@ -1,0 +1,72 @@
+{
+  "skill_name": "claim-value-capper",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What is the maximum noneconomic damages recovery against a physician in a Texas health-care-liability case?",
+      "expected_output": "The statutory cap with its citation and how it applies to one or more physicians.",
+      "files": [],
+      "expectations": [
+        "Cites the controlling statute",
+        "Explains how the cap applies across multiple defendants",
+        "Does not present the cap as a valuation of the case"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We are suing a Texas city over a garbage truck crash. What is the most we can recover?",
+      "expected_output": "The Tort Claims Act liability limits for a municipality, with immunity and notice issues flagged.",
+      "files": [],
+      "expectations": [
+        "Identifies the governmental-unit type and its limit",
+        "Flags the notice requirement",
+        "Flags immunity issues before any recovery analysis"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Run the CPI adjustment for the medical-liability cap on damages.",
+      "expected_output": "The adjusted figure computed with the bundled calculator, showing inputs.",
+      "files": [],
+      "expectations": [
+        "Uses the bundled calculator script",
+        "Shows the inputs used",
+        "States the date the figure is current as of"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "What is the maximum noneconomic damages recovery against a physician in a Texas health-care-liability case?",
+      "should_trigger": true
+    },
+    {
+      "query": "We are suing a Texas city over a garbage truck crash. What is the most we can recover?",
+      "should_trigger": true
+    },
+    {
+      "query": "Run the CPI adjustment for the medical-liability cap on damages.",
+      "should_trigger": true
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Read the Texas Supreme Court's opinion in USAA Texas Lloyds Co. v. Menchaca and give me its five rules with quoted support.",
+      "should_trigger": false,
+      "belongs_to": "midpage"
+    },
+    {
+      "query": "Using CourtListener, find recent Northern District of Texas opinions on Rule 12(b)(6) dismissals of bad-faith claims, and only show case name, date and citation.",
+      "should_trigger": false,
+      "belongs_to": "courtlistener"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "legal-data-hunter": {
+      "type": "streamable-http",
+      "url": "https://legaldatahunter.com/mcp"
+    }
+  }
+}

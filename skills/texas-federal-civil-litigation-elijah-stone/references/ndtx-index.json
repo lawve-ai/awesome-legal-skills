@@ -1,0 +1,402 @@
+[
+  {
+    "rule": "1.1",
+    "title": "Definitions",
+    "line": 317
+  },
+  {
+    "rule": "3.1",
+    "title": "Filing Complaint by Electronic Means",
+    "line": 358
+  },
+  {
+    "rule": "3.2",
+    "title": "Filing Complaint on Paper",
+    "line": 376
+  },
+  {
+    "rule": "3.3",
+    "title": "Filing Complaint in Related Case; Notice of Related Case",
+    "line": 399
+  },
+  {
+    "rule": "4.1",
+    "title": "Proof of Service or of Waiver of Service",
+    "line": 439
+  },
+  {
+    "rule": "4.2",
+    "title": "Marshal\u2019s Fees. [REPEALED]",
+    "line": 445
+  },
+  {
+    "rule": "5.1",
+    "title": "Filing and Serving Pleadings, Motions, or Other Papers",
+    "line": 448
+  },
+  {
+    "rule": "5.2",
+    "title": "Filing Discovery Materials",
+    "line": 487
+  },
+  {
+    "rule": "5.3",
+    "title": "Prisoner\u2019s Civil Rights Complaints",
+    "line": 502
+  },
+  {
+    "rule": "5.4",
+    "title": "Post-Conviction Relief",
+    "line": 509
+  },
+  {
+    "rule": "6.1",
+    "title": "Time Deemed Filed",
+    "line": 519
+  },
+  {
+    "rule": "7.1",
+    "title": "Motion Practice",
+    "line": 527
+  },
+  {
+    "rule": "7.2",
+    "title": "Briefs",
+    "line": 651
+  },
+  {
+    "rule": "7.3",
+    "title": "Confirmation of Informal Leave of Court",
+    "line": 706
+  },
+  {
+    "rule": "7.4",
+    "title": "Certificate of Interested Persons",
+    "line": 713
+  },
+  {
+    "rule": "7.5",
+    "title": "Page Limits in Death Penalty Habeas Cases",
+    "line": 727
+  },
+  {
+    "rule": "9.1",
+    "title": "Social Security and Black Lung Cases. [REPEALED]",
+    "line": 745
+  },
+  {
+    "rule": "10.1",
+    "title": "Required Form",
+    "line": 748
+  },
+  {
+    "rule": "11.1",
+    "title": "Electronic Signature",
+    "line": 769
+  },
+  {
+    "rule": "12.1",
+    "title": "Motion for More Definite Statement. [REPEALED]",
+    "line": 797
+  },
+  {
+    "rule": "15.1",
+    "title": "Motions to Amend",
+    "line": 800
+  },
+  {
+    "rule": "16.1",
+    "title": "Exemptions from Pretrial Scheduling and Management",
+    "line": 817
+  },
+  {
+    "rule": "16.2",
+    "title": "Authority of Magistrate Judges as to Scheduling Orders",
+    "line": 851
+  },
+  {
+    "rule": "16.3",
+    "title": "Settlement",
+    "line": 857
+  },
+  {
+    "rule": "16.4",
+    "title": "Pretrial Order",
+    "line": 868
+  },
+  {
+    "rule": "23.1",
+    "title": "Complaint",
+    "line": 896
+  },
+  {
+    "rule": "23.2",
+    "title": "Motion for Certification; Briefs",
+    "line": 902
+  },
+  {
+    "rule": "23.3",
+    "title": "Class Notice Responses",
+    "line": 944
+  },
+  {
+    "rule": "26.1",
+    "title": "Initial Disclosures Not Required. [REPEALED]",
+    "line": 963
+  },
+  {
+    "rule": "26.2",
+    "title": "Exchanging Exhibits, Exhibit Lists, and Witness Lists; Designating Deposition",
+    "line": 966
+  },
+  {
+    "rule": "40.1",
+    "title": "Motions for Continuance",
+    "line": 985
+  },
+  {
+    "rule": "41.1",
+    "title": "Order of Dismissal. [REPEALED]",
+    "line": 997
+  },
+  {
+    "rule": "42.1",
+    "title": "Motions to Consolidate",
+    "line": 1000
+  },
+  {
+    "rule": "47.1",
+    "title": "Contact with Jurors",
+    "line": 1009
+  },
+  {
+    "rule": "51.1",
+    "title": "Requested Jury Charge. [REPEALED]",
+    "line": 1016
+  },
+  {
+    "rule": "52.1",
+    "title": "Proposed Findings in Nonjury Cases",
+    "line": 1019
+  },
+  {
+    "rule": "53.1",
+    "title": "Briefing Practice for Objections and Motions Concerning Orders, Reports,",
+    "line": 1027
+  },
+  {
+    "rule": "54.1",
+    "title": "Time for Filing Bill of Costs",
+    "line": 1061
+  },
+  {
+    "rule": "55.1",
+    "title": "Failure to Obtain Default Judgment",
+    "line": 1070
+  },
+  {
+    "rule": "55.2",
+    "title": "Default Judgments by the United States. [REPEALED]",
+    "line": 1077
+  },
+  {
+    "rule": "55.3",
+    "title": "Request for Entry of Default by Clerk",
+    "line": 1080
+  },
+  {
+    "rule": "56.1",
+    "title": "Motion Practice Not Modified Generally",
+    "line": 1087
+  },
+  {
+    "rule": "56.2",
+    "title": "Limits on Time for Filing and Number of Motions",
+    "line": 1093
+  },
+  {
+    "rule": "56.3",
+    "title": "Content of Motion",
+    "line": 1105
+  },
+  {
+    "rule": "56.4",
+    "title": "Content of Response",
+    "line": 1126
+  },
+  {
+    "rule": "56.5",
+    "title": "Requirement of Brief; Briefing Requirements",
+    "line": 1145
+  },
+  {
+    "rule": "56.6",
+    "title": "Requirement of Appendix; Appendix Requirements",
+    "line": 1170
+  },
+  {
+    "rule": "56.7",
+    "title": "Limit on Supplemental Materials",
+    "line": 1195
+  },
+  {
+    "rule": "58.1",
+    "title": "Proposed Judgments",
+    "line": 1202
+  },
+  {
+    "rule": "62.1",
+    "title": "Supersedeas Bond. [REPEALED]",
+    "line": 1207
+  },
+  {
+    "rule": "62.2",
+    "title": "Stay of Inter-District Transfer Order",
+    "line": 1213
+  },
+  {
+    "rule": "67.1",
+    "title": "Deposit of Money in Court Registry. [REPEALED]",
+    "line": 1220
+  },
+  {
+    "rule": "72.1",
+    "title": "Briefing Practice Concerning Objections to Magistrate Judge Orders in",
+    "line": 1231
+  },
+  {
+    "rule": "72.2",
+    "title": "Briefing Practice Concerning Objections to Magistrate                             Judge",
+    "line": 1257
+  },
+  {
+    "rule": "77.1",
+    "title": "Notice of Orders and Judgments",
+    "line": 1290
+  },
+  {
+    "rule": "79.1",
+    "title": "Case Files",
+    "line": 1325
+  },
+  {
+    "rule": "79.2",
+    "title": "Disposition of Exhibits",
+    "line": 1347
+  },
+  {
+    "rule": "79.3",
+    "title": "Sealed Documents",
+    "line": 1360
+  },
+  {
+    "rule": "79.4",
+    "title": "Disposition of Sealed Documents",
+    "line": 1384
+  },
+  {
+    "rule": "80.1",
+    "title": "Court Reporter\u2019s Fees. [REPEALED]",
+    "line": 1393
+  },
+  {
+    "rule": "81.1",
+    "title": "Required Form of Documents to be Filed Upon Removal",
+    "line": 1396
+  },
+  {
+    "rule": "81.2",
+    "title": "Certificate of Interested Persons",
+    "line": 1438
+  },
+  {
+    "rule": "83.1",
+    "title": "Application of Rules by a Presiding Judge",
+    "line": 1445
+  },
+  {
+    "rule": "83.2",
+    "title": "Miscellaneous and Special Orders",
+    "line": 1451
+  },
+  {
+    "rule": "83.3",
+    "title": "Assignment of Cases",
+    "line": 1457
+  },
+  {
+    "rule": "83.4",
+    "title": "Conduct of Attorneys at Trial or Hearing",
+    "line": 1463
+  },
+  {
+    "rule": "83.5",
+    "title": "Clerk\u2019s Fees. [REPEALED]",
+    "line": 1493
+  },
+  {
+    "rule": "83.6",
+    "title": "Applications to Proceed In Forma Pauperis",
+    "line": 1496
+  },
+  {
+    "rule": "83.7",
+    "title": "Admission of Attorneys",
+    "line": 1502
+  },
+  {
+    "rule": "83.8",
+    "title": "Loss of Membership and Discipline of Attorneys",
+    "line": 1536
+  },
+  {
+    "rule": "83.9",
+    "title": "Attorneys Not Admitted to Practice Before this Court",
+    "line": 1641
+  },
+  {
+    "rule": "83.10",
+    "title": "Requirement of Local Counsel",
+    "line": 1657
+  },
+  {
+    "rule": "83.11",
+    "title": "Exemption from Admission to Practice, and from Requirement of Local",
+    "line": 1674
+  },
+  {
+    "rule": "83.12",
+    "title": "Withdrawal or Substitution of Attorney",
+    "line": 1685
+  },
+  {
+    "rule": "83.13",
+    "title": "Change of Contact Information or Name",
+    "line": 1719
+  },
+  {
+    "rule": "83.14",
+    "title": "Parties Proceeding Pro Se",
+    "line": 1732
+  },
+  {
+    "rule": "83.15",
+    "title": "Attorney as a Witness. [REPEALED]",
+    "line": 1738
+  },
+  {
+    "rule": "83.16",
+    "title": "Dress and Conduct",
+    "line": 1747
+  },
+  {
+    "rule": "83.17",
+    "title": "Weapons Forbidden",
+    "line": 1754
+  },
+  {
+    "rule": "83.18",
+    "title": "Photographs, Broadcasting, Recording, and Television Forbidden",
+    "line": 1762
+  }
+]

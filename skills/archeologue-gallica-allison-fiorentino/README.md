@@ -1,63 +1,61 @@
-# archeologue-gallica
+# L'archéologue Gallica
 
-Archéologie des sources juridiques anciennes dans les fonds numérisés de la
-Bibliothèque nationale de France (Gallica).
+**Version 2026-12-07** · Allison Fiorentino, Maître de Conférences HDR en droit privé, Université de Rouen Normandie (CUREJ, UR 4703) · Licence AGPL-3.0
 
-## Ce que fait le skill
+Skill Claude de recherche dans les fonds juridiques anciens numérisés par la BNF (API publiques de Gallica, sans clé) : débats parlementaires du JO depuis 1871, doctrine d'origine (Sirey, Dalloz, RTD civ., thèses et traités du XIXe et du début du XXe siècle), jurisprudence ancienne (Bulletins civil et criminel, Recueil Lebon, Gazette des tribunaux), JO Lois et décrets 1881-2015.
 
-- **Débats parlementaires** : JO Débats, Chambre des députés (1881-1940) et
-  Sénat (1880-1940), Annales de l'Assemblée nationale (1871-1876) — la genèse
-  des lois de la IIIe République, séance par séance.
-- **Textes officiels** : JO Lois et décrets (1881-2015), tables annuelles,
-  Bulletin des lois pour le XIXe siècle antérieur.
-- **Jurisprudence ancienne** : Bulletin civil (1793-1913), Bulletin criminel
-  (1805-1953), Recueil Lebon (1848-1954), Gazette des tribunaux (depuis 1775).
-- **Doctrine d'origine** : recueils Sirey et Dalloz, Journal du palais, Revue
-  critique de législation, RTD civ. ancienne, Bulletin de l'Inspection du
-  travail, thèses et traités du domaine public.
+Chaque résultat est localisé à la page imprimée, avec l'extrait océrisé et un lien pérenne (ark) vers le fac-similé.
 
-Chaque résultat est localisé à la page, avec extrait océrisé et lien pérenne
-(identifiant ark) vers le fac-similé, pour vérification.
+## Exemples de demandes
 
-## Contenu du paquet
+- « Retrouve les débats de la loi de 1884 sur les syndicats professionnels. »
+- « Que disait la doctrine sur l'abus de droit vers 1900 ? »
+- « Trouve la note de Josserand sous tel arrêt. »
+- « Quand l'expression "contrat de travail" apparaît-elle dans le Sirey ? »
 
-    archeologue-gallica/
-    ├── SKILL.md                    instructions et workflows
-    ├── README.md                   ce fichier
-    ├── references/
-    │   └── periodiques.md          catalogue des fonds juridiques (ark de titre)
-    └── scripts/
-        └── gallica_client.py       client des API Gallica
+## Contenu
 
-## Installation
+| Fichier | Rôle |
+|---|---|
+| `SKILL.md` | Instructions pour Claude : workflows, règles de citation, conduite en cas d'erreur |
+| `scripts/gallica_client.py` | Client Gallica en Python (bibliothèque standard seulement, sortie JSON) |
+| `scripts/gallica_navigateur.js` | Le même client, à exécuter dans le navigateur quand Gallica bloque le script |
+| `references/periodiques.md` | Catalogue des périodiques juridiques déjà identifiés dans Gallica |
+| `references/mode-navigateur.md` | Procédure du mode navigateur, pas à pas |
 
-1. Importer le dossier `archeologue-gallica/` comme compétence dans le client
-   (Claude : Paramètres → Capacités → Compétences).
-2. Autoriser deux domaines réseau supplémentaires :
-   - `gallica.bnf.fr`
-   - `api.bnf.fr`
-3. Aucune clé d'API, aucun compte, aucune dépendance à installer : le script
-   n'utilise que la bibliothèque standard de Python 3
-   (`argparse`, `json`, `re`, `sys`, `time`, `unicodedata`, `urllib`).
+## Installation et réglages
 
-## Limites à connaître
+1. Importer l'archive .zip dans Claude, depuis la page des skills des paramètres.
+2. Autoriser les domaines `gallica.bnf.fr` et `api.bnf.fr` dans Paramètres > Capacités (sur une offre Équipe ou Entreprise, c'est l'administrateur qui le fait).
+3. **Recommandé :** utiliser l'application Claude pour ordinateur (qui comporte un navigateur intégré) ou activer l'extension Claude in Chrome. C'est désormais indispensable dans de nombreux cas, voir ci-dessous.
 
-- **Couverture numérisée ≠ couverture cataloguée.** La Gazette des tribunaux,
-  par exemple, saute de 1865 à 1951. Le skill vérifie les années réellement
-  disponibles avant d'affirmer qu'une source existe ou non. Une absence dans
-  Gallica signifie « non numérisé », jamais « n'existe pas ».
-- **L'OCR des imprimés anciens comporte des coquilles.** Toute citation
-  littérale destinée à un écrit doit être contrôlée sur l'image du document,
-  que le skill fournit systématiquement par son lien ark.
-- **Les fonds récents restent sous droits** (RTD civ. d'après-guerre, Dalloz
-  contemporain…) : le skill renvoie vers les bases sous licence, il ne
-  contourne aucune restriction.
+## Si vous obtenez une erreur 403 (Cloudflare)
 
-## Sources
+Gallica est protégé par Cloudflare, qui refuse de plus en plus souvent les requêtes venant des serveurs sur lesquels Claude exécute le script, **même quand les domaines sont bien autorisés**. Le message d'erreur mentionne alors Cloudflare.
 
-Fonds numérisés par la Bibliothèque nationale de France et diffusés via
-Gallica (https://gallica.bnf.fr), au moyen d'API publiques, ouvertes et
-stables. Les documents anciens exploités relèvent du domaine public.
+Depuis la version 2026-12-07, le skill s'en charge seul : il reconnaît ce blocage et poursuit la recherche dans votre navigateur (navigateur intégré de l'application Claude pour ordinateur, ou Claude in Chrome), que Cloudflare laisse passer. Si aucun navigateur n'est disponible, Claude vous indique quoi ouvrir. Vous pouvez aussi le demander vous-même : « réessaie avec le navigateur intégré ».
 
-Ce skill n'est qu'une surcouche d'interrogation : le travail de numérisation,
-d'océrisation et de catalogage est celui des équipes de la BNF.
+Le skill ne cherche jamais à déjouer Cloudflare depuis le serveur, et ne répond jamais lui-même à une vérification « humaine » : si l'une d'elles s'affiche, c'est à vous de la valider.
+
+## Limites
+
+- **Débit.** Gallica renvoie une erreur 429 quand les requêtes s'enchaînent trop vite. Le skill espace ses requêtes et patiente seul ; si le blocage persiste, il faut attendre deux ou trois minutes.
+- **OCR.** Le texte océrisé des documents anciens contient des coquilles : toute citation doit être vérifiée sur l'image du fac-similé, dont le skill donne le lien.
+- **Couverture.** Tout n'est pas numérisé (par exemple, Gallica n'offre que deux années de la RTD civ., 1902 et 1944). Une absence dans Gallica signifie « non numérisé », pas « inexistant ».
+- **Droits.** Les documents anciens sont dans le domaine public ; le skill signale les documents en accès restreint et ne contourne aucune restriction.
+
+## Historique des versions
+
+### 2026-12-07
+- **Mode navigateur** : quand Gallica bloque le serveur (403 Cloudflare), la recherche se poursuit dans le navigateur de l'utilisateur, avec les mêmes commandes et le même format de réponse (`scripts/gallica_navigateur.js`, `references/mode-navigateur.md`).
+- **Diagnostic des erreurs** : le script distingue le blocage Cloudflare, le domaine non autorisé et la limite de débit, et donne pour chacun la bonne marche à suivre. Il ne relance plus inutilement en cas de blocage Cloudflare.
+- **Nouvelle commande `diagnostic`** : une seule requête pour savoir si Gallica répond.
+- **Limite de débit** : requêtes espacées d'au moins 1,5 seconde, attente automatique après une erreur 429.
+- **Recherche d'expression exacte** : l'option `--exact` cherche désormais les mots adjacents. Auparavant, elle trouvait tous les mots dans n'importe quel ordre (par exemple 34 511 résultats pour « abus du droit » au lieu de 445).
+
+### 2026-08-19
+- Première publication.
+
+## Avertissement
+
+Ce skill est un outil de recherche documentaire. Ses résultats sont un point de départ et doivent être vérifiés sur les sources avant toute utilisation.

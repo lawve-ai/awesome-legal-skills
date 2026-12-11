@@ -1,0 +1,24 @@
+# ES-LEGAL-LITIGATION-AUDIT V1.0.0 — candidata de distribución
+27 de noviembre de 2026.
+
+## Licencia y contribuciones
+La responsable de la adaptación española, titular de la cuenta que incorpora esta habilidad a Lawve, ha autorizado ofrecer las aportaciones nuevas bajo la licencia Apache-2.0, en la medida en que pueda conceder los derechos correspondientes. Véase LICENSE. Desarrollo metodológico con asistencia de IA. No se reivindica titularidad exclusiva sobre textos generados por IA, ideas, métodos jurídicos, normas públicas ni obras de terceros. Las licencias originales y sus avisos subsisten; no se relicencian unilateralmente obras ajenas. La licencia no implica gratuidad obligatoria de copias, garantía de resultado, patrocinio ni autorización para tratar datos personales o ejercer profesiones reguladas.
+
+## Procedencia y atribuciones
+- Andrew Bird, Chronology Builder, versión declarada 2026-06-12. https://lawve.ai/@andrew-bird/skill/chronology-builder — MIT en la ficha de Lawve y metadatos de SKILL.md, Apache-2.0 en el README del mismo directorio. Ambos textos de licencia se incluyen por cautela; no se resuelve unilateralmente la discrepancia. En esta adaptación se conserva el enfoque de cronología vinculada a fuentes, contradicciones y restricciones de acceso, con nueva estructura y reglas españolas; no se incluye su documento demostrativo ni se traslada CPR 31.22.
+- Larissa Meredith-Flister, Judicial First Impression, versión declarada 2026-04-15, Apache-2.0. https://lawve.ai/@larissa-meredith-flister/skill/judicial-first-impression — adaptación del enfoque de primera lectura judicial con límites explícitos de simulación, separación del expediente y segunda revisión procesal española.
+- Larissa Meredith-Flister, Opposing Counsel Review, versión declarada 2026-04-26, Apache-2.0. https://lawve.ai/@larissa-meredith-flister/skill/opposing-counsel-review — adaptación del análisis adversarial, con contraste de presupuestos, prueba, hipótesis y efectos, sin atribuciones infundadas de intención.
+
+Aportaciones nuevas: itinerarios jurídicos españoles, verificación temporal, cobertura por materia, controles G1–G7, separación de estados fácticos, plazos relativos, cuantías e imputación, rectificación documentada, segunda revisión, plantilla y casos sintéticos. No se afirma respaldo de los autores, Lawve ni instituciones jurídicas.
+
+## Límites de la verificación de procedencia
+Se han comprobado el 27-11-2026 las fichas, encabezados y README de los tres recursos accesibles en el catálogo Lawve. En sus árboles accesibles no aparecen archivos LICENSE/NOTICE separados ni se han localizado avisos de copyright explícitos en esos textos. No se ha podido recuperar el archivo de licencia del repositorio de Chronology Builder enlazado en su README. No se inventan titulares, fechas de copyright ni avisos ausentes. Los textos estándar de las licencias de origen se conservan en assets/licencias/Apache-2.0.txt y assets/licencias/MIT.txt. La atribución disponible no sustituye un aviso original si este existe. Confirmar la discrepancia y recuperar o confirmar los avisos originales aplicables antes de declarar cumplidas las condiciones de redistribución pública. La presente candidata puede revisarse de forma privada; la autorización de las aportaciones nuevas no subsana por sí sola los derechos de terceros.
+
+## Historial de modificaciones
+- Adaptación privada de V0.9.2 integrada, SHA-256 c25f75e28561ed1b37fd7deed6d9adc024c0e215ec78b8ee5d6c6895317bf4f6: eliminación de código, orquestador y dependencias; integración de las cinco fases internas.
+- RC1 y RC2: reorganización estructural y casos sintéticos de evaluación; auditorías Lawve 83 % y 97 % de conformidad, seguridad PASS.
+- RC3: eliminación de enlaces cruzados entre referencias; seguridad PASS y conformidad 100 % comunicadas por la plataforma y el usuario. Prueba funcional interna con despido y diferencias salariales; no evaluación independiente.
+- V1.0.0 candidata de distribución: autorización de Apache-2.0 para las aportaciones nuevas, actualización de procedencia y avisos; sin cambios en la metodología operativa, plantilla ni casos de evaluación.
+
+## Seguridad y responsabilidad
+Contiene únicamente texto y datos sintéticos; ningún código ejecutable, credencial, expediente de cliente ni llamada API. No constituye asesoramiento jurídico, certificación de seguridad ni aprobación de escritos. Toda conclusión queda sujeta a comprobación de hechos, fuentes vigentes y supervisión profesional.

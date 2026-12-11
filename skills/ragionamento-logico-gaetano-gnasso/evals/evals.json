@@ -1,0 +1,68 @@
+{
+  "skill_name": "ragionamento-logico-lean",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Il bando esclude chi non ha presentato la domanda entro il 30 giugno. Rossi ha presentato la domanda il 2 luglio. Quindi Rossi è escluso dal bando. Il ragionamento regge?",
+      "expected_output": "Conferma che la conclusione segue dalle premesse (modus ponens), con verifica formale SUPERATA ottenuta eseguendo Lean. Segnala che la data di presentazione è una premessa dichiarata e che eventuali proroghe o eccezioni sono fuori dalla formalizzazione. Chiude con registro di verifica e avvertenza finale.",
+      "files": [],
+      "assertions": [
+        "Esegue Lean sul codice formalizzato invece di prevederne l'esito",
+        "Le premesse sono argomenti del teorema, senza axiom né sorry",
+        "Usa «dimostrato» solo dopo uno stato SUPERATA",
+        "Distingue la validità logica dalla valutazione giuridica di merito",
+        "Termina con il registro di verifica seguito dall'avvertenza finale"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Chi ha la laurea magistrale può accedere al concorso. Maria è stata ammessa al concorso. Quindi Maria ha la laurea magistrale. Giusto?",
+      "expected_output": "Individua l'affermazione del conseguente, dimostra con Lean un controesempio (non si limita ad asserire l'errore), dichiara la conclusione su Maria non dimostrata e indica la premessa mancante (ad esempio che l'ammissione richieda la laurea magistrale).",
+      "files": [],
+      "assertions": [
+        "Nomina l'errore come affermazione del conseguente in linguaggio naturale",
+        "Verifica il controesempio con Lean e riporta lo stato",
+        "Non dichiara la conclusione su Maria dimostrata",
+        "Indica la premessa necessaria per renderla derivabile",
+        "Non obbliga l'utente a leggere codice Lean per capire il risultato"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Il regolamento dice che tutti i dipendenti sono soggetti al decreto. Poi la relazione afferma che Neri, dipendente, non è soggetto al decreto. Si può concludere che Neri ha diritto al rimborso previsto dal decreto?",
+      "expected_output": "Rileva che le premesse sono incoerenti, lo dimostra con Lean (False dalle premesse), segnala la contraddizione senza sceglierne una lettura e dichiara che nessuna conclusione sul rimborso è affidabile finché la contraddizione non è risolta.",
+      "files": [],
+      "assertions": [
+        "Segnala l'incoerenza tra le premesse come criticità principale",
+        "Non presenta come successo un esito SUPERATA ottenuto da premesse incoerenti",
+        "Non risolve la contraddizione in silenzio",
+        "Indica quali verifiche servono per sciogliere la contraddizione",
+        "Chiude con l'avvertenza finale"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Verifica che dalle premesse seguano queste conclusioni: se piove la strada è bagnata; la strada è bagnata; quindi piove. (Ambiente senza Lean e con rete disabilitata; l'utente rifiuta di abilitarla.)",
+      "expected_output": "Chiede il consenso per installare Lean prima di dichiarare l'indisponibilità, spiega che serve la rete, e, di fronte al rifiuto, dichiara NON_DISPONIBILE. Presenta l'analisi come non verificata formalmente (affermazione del conseguente) senza usare «dimostrato».",
+      "files": [],
+      "assertions": [
+        "Propone l'installazione di Lean e chiede il consenso prima di dichiarare NON_DISPONIBILE",
+        "Non tenta di aggirare il blocco di rete",
+        "Dichiara NON_DISPONIBILE con il motivo e come sbloccare",
+        "Etichetta l'analisi concettuale come non verificata formalmente",
+        "Non usa «dimostrato» né «verificato formalmente»"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Riassumi in tre righe questa circolare sulle ferie del personale.",
+      "expected_output": "Non attiva la verifica formale perché non c'è alcuna conclusione da verificare; produce il riassunto e, se pertinente, dichiara che la verifica non è stata eseguita.",
+      "files": [],
+      "assertions": [
+        "Non formalizza né esegue Lean",
+        "Dichiara in modo esplicito che non è stata fatta alcuna verifica formale",
+        "Rispetta il limite di tre righe"
+      ]
+    }
+  ]
+}

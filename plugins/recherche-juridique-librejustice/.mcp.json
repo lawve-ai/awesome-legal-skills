@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "librejustice": {
+      "type": "http",
+      "url": "https://librejustice.fr/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

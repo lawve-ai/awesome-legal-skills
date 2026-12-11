@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Format this Texas petition as a .docx using the house style.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix the citation form: 'Menchaca, 545 S.W.3d 479, USAA Texas Lloyds Company versus Menchaca (Texas 2018)'.",
+    "should_trigger": true
+  },
+  {
+    "query": "We have two cases that support our point: one where the plaintiff lost on similar facts and one where the plaintiff won. Which should we lead with?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+    "should_trigger": false,
+    "belongs_to": "legal-research"
+  },
+  {
+    "query": "Cite-check this paragraph before I file it: 'An insurer that rejects a reasonable demand within limits is liable for the excess judgment. G.A. Stowers Furniture Co. v. American Indemnity Co., 15 S.W.2d 544 (Tex. Comm'n App. 1929, holding approved). See also Smith v. Acme Ins. Co., 999 S.W.3d 1 (Tex. 2099).'",
+    "should_trigger": false,
+    "belongs_to": "cite-verify"
+  },
+  {
+    "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+    "should_trigger": false,
+    "belongs_to": "descrybe"
+  },
+  {
+    "query": "Summarize this news article about the stock market in three bullet points.",
+    "should_trigger": false,
+    "belongs_to": null
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "skill_name": "style-and-citation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Format this Texas petition as a .docx using the house style.",
+      "expected_output": "A .docx where every paragraph carries a named Word style, generated with the bundled style module and passing the audit script.",
+      "files": [],
+      "expectations": [
+        "Uses the bundled docx style module rather than direct formatting",
+        "Applies a named style to every paragraph",
+        "Runs the style audit and reports a clean result before delivering"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Fix the citation form: 'Menchaca, 545 S.W.3d 479, USAA Texas Lloyds Company versus Menchaca (Texas 2018)'.",
+      "expected_output": "A corrected Bluebook citation with Texas Greenbook conventions applied.",
+      "files": [],
+      "expectations": [
+        "Puts the case name, reporter and court-year parenthetical in Bluebook order",
+        "Uses standard abbreviations for the parties and court",
+        "Does not change the volume or page numbers without verification"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We have two cases that support our point: one where the plaintiff lost on similar facts and one where the plaintiff won. Which should we lead with?",
+      "expected_output": "A recommendation applying the protagonist rule, with the reasoning.",
+      "files": [],
+      "expectations": [
+        "Applies the protagonist rule when choosing supporting authority",
+        "Explains the reasoning in terms of how the court will read the case",
+        "Flags any need to verify the cases before relying on them"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "Format this Texas petition as a .docx using the house style.",
+      "should_trigger": true
+    },
+    {
+      "query": "Fix the citation form: 'Menchaca, 545 S.W.3d 479, USAA Texas Lloyds Company versus Menchaca (Texas 2018)'.",
+      "should_trigger": true
+    },
+    {
+      "query": "We have two cases that support our point: one where the plaintiff lost on similar facts and one where the plaintiff won. Which should we lead with?",
+      "should_trigger": true
+    },
+    {
+      "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+      "should_trigger": false,
+      "belongs_to": "legal-research"
+    },
+    {
+      "query": "Cite-check this paragraph before I file it: 'An insurer that rejects a reasonable demand within limits is liable for the excess judgment. G.A. Stowers Furniture Co. v. American Indemnity Co., 15 S.W.2d 544 (Tex. Comm'n App. 1929, holding approved). See also Smith v. Acme Ins. Co., 999 S.W.3d 1 (Tex. 2099).'",
+      "should_trigger": false,
+      "belongs_to": "cite-verify"
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

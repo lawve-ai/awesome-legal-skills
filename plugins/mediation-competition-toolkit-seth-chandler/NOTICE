@@ -1,0 +1,45 @@
+Mediation Competition Toolkit
+Copyright 2026 Seth J. Chandler (https://legaled.ai)
+
+Licensed under the Apache License, Version 2.0. A copy of the License is
+included in the file LICENSE and is also available at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+---
+
+CONTENTS AND ORIGIN
+
+This plugin bundles two original skills by Seth J. Chandler:
+
+- skills/mediation-problem-generator
+- skills/mediation-problem-validator
+
+The generator creates and iteratively validates original commercial mediation
+competition problems. The validator independently audits completed public and
+confidential packets. Each skill retains its own SKILL.md, resources, licence,
+notice, limitations, and Lawve-compatible metadata.
+
+The plugin manifest and README add only the combined installation, discovery,
+and workflow layer. This plugin is not affiliated with or endorsed by Lawve,
+OpenAI, any mediation competition, or any dispute-resolution institution.
+
+---
+
+BUNDLED CODE
+
+The plugin adds no executable code of its own. The generator skill contains
+three Python 3 scripts using only the standard library. They make no network
+calls, spawn no subprocesses, handle no credentials, and evaluate no dynamic
+code. Their exact read/write behavior is disclosed in the generator skill's
+NOTICE. The validator skill contains no executable code.
+
+---
+
+DISCLAIMER
+
+This toolkit produces and evaluates educational simulations. It does not
+provide legal advice, determine governing law, opine on enforceability, or
+predict an actual dispute. Users remain responsible for source completeness,
+jurisdiction-specific verification, human review, and protecting confidential
+and author-only materials.

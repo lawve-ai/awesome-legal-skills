@@ -4,10 +4,10 @@ When the referential lacks a text (or its currency must be verified), these are 
 
 ## The reflex chain (nationality / filiation / family file)
 
-1. **Is there a France-[country] bilateral convention?** JaFBase first, then the MEAE treaty base; the opposable text is the décret de publication (Légifrance, and often this corpus under INTL).
+1. **Is there a bilateral convention between the forum state and the country?** The treaties in force of Switzerland (RS 0) and the Netherlands are in this corpus under INTL. Before a French court, JaFBase first, then the MEAE treaty base; the opposable text is the décret de publication (Légifrance, and often this corpus under INTL).
 2. **The foreign substantive law**: national official journal online, Droit-Afrique, Refworld, NATLEX, always pinning the version date.
-3. **Lock the proof**: certificat de coutume if needed, knowing the judge must anyway seek the foreign law's content (see foreign-law.md).
-4. **Civil-status acts**: article 47 réflexes + légalisation or apostille + underlying foreign judgment when the act executes one.
+3. **Lock the proof**: a certificat de coutume or an expert opinion if needed, read against the forum's rule on establishing foreign law (see foreign-law.md).
+4. **Civil-status acts**: the forum's rule on their probative force (article 47 of the Code civil in France) + légalisation or apostille + underlying foreign judgment when the act executes one.
 
 ## Reference sources
 

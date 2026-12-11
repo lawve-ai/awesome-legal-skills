@@ -1,0 +1,109 @@
+{
+  "name": "librejustice",
+  "version": "2.0.0",
+  "description": "Free and open source, LibreJustice gives your agent ~5.9 million court decisions, ~6.3 million legal articles in force, and 24 official journals, from European (France, Switzerland, Belgium, Luxembourg, the Netherlands, Monaco) and African (Senegal, Benin, Côte d'Ivoire, Morocco, Madagascar, Djibouti…) countries, Canada, the European Union and OHADA. Decisions are linked article by article to the texts they cite. The plugin carries eight MCP tools over OAuth and one research skill.",
+  "author": {
+    "name": "LibreJustice"
+  },
+  "homepage": "https://librejustice.fr",
+  "keywords": [
+    "case-law",
+    "legal-research",
+    "legislation",
+    "official-journals",
+    "justice",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LibreJustice",
+    "shortDescription": "Legal research: cases and laws",
+    "longDescription": "LibreJustice is a legal research tool: it searches court decisions and legal texts, and reads the law as it stood on a given date. It covers European (France, Switzerland, Belgium, Luxembourg, the Netherlands, Monaco) and African (Senegal, Benin, Côte d'Ivoire, Morocco, Madagascar, Djibouti…) countries, Canada, the European Union and OHADA, along with European Court of Human Rights judgments and treaties. Users search decisions by topic, filter them by court, outcome, date and cited provisions, open the full text and see the later decisions citing it. They read a code or law article at any date and retrieve its version history. They can also search official journals and public notices: ministry bulletins, prefectures' administrative acts, public tenders, company notices (BODACC), the deeds companies file at the register (RNE) and association notices (JOAFE). They can look up a French company, public body or association by name, former name or SIREN, with its officers, accounts and the decisions naming it.",
+    "developerName": "LibreJustice",
+    "category": "Education & Research",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://librejustice.fr",
+    "supportURL": "https://librejustice.fr/legal-notice",
+    "privacyPolicyURL": "https://librejustice.fr/privacy",
+    "termsOfServiceURL": "https://librejustice.fr/terms",
+    "defaultPrompt": [
+      "Trouve des décisions du tribunal administratif de Paris annulant une OQTF pour atteinte à l'intérêt supérieur de l'enfant.",
+      "Finde Urteile des Bundesgerichts zur fristlosen Entlassung wegen privater Internetnutzung am Arbeitsplatz.",
+      "How much compensation for length of service does British Columbia's Employment Standards Act owe after five years?"
+    ],
+    "brandColor": "#892122",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search case law for a legal issue in natural language. Reproducible: the assertion is on the response shape, not on which specific decisions come back (the corpus is updated continuously).",
+              "prompt": "Trouve des décisions de la Cour de cassation sur la discrimination syndicale et la charge de la preuve.",
+              "tools_triggered": "search_decisions, get_decision",
+              "expected_behavior": "Returns a ranked shortlist of relevant French court decisions, each identified by court, date and/or docket number, typically with a link to the full text. The exact decisions and the level of detail shown may vary as the corpus grows; a non-empty, relevant shortlist is the expected result."
+            },
+            {
+              "description": "Retrieve a statutory article as in force on a historical date (law-at-date). Deterministic: statutory text at a fixed past date does not change.",
+              "prompt": "Que disait l'article 1240 du code civil au 1er janvier 2018 ?",
+              "tools_triggered": "get_norm",
+              "expected_behavior": "Quotes article 1240 of the Code civil as in force on 2018-01-01 (its post-2016-reform wording). Validity dates, status or version history may accompany the answer but are not required."
+            },
+            {
+              "description": "Find statutory articles on a topic. Reproducible: the assertion is on the response shape, not on which article ranks first, since the referential mixes codes with administrative texts.",
+              "prompt": "Quels articles du code de procédure civile traitent des frais irrépétibles et des dépens ?",
+              "tools_triggered": "search_norms, get_norm",
+              "expected_behavior": "Returns a shortlist of statutory articles relevant to irrecoverable costs and legal expenses (e.g. « Article 700 du Code de procédure civile »). The exact selection and ranking may vary as the referential grows; a relevant shortlist is the expected result."
+            },
+            {
+              "description": "Search open public tenders in one département, then read one. Reproducible: the assertion is on the response shape, since open tenders change every day.",
+              "prompt": "Quels marchés publics de travaux sont ouverts dans le Rhône ? Ouvre le premier.",
+              "tools_triggered": "search_notices, get_notice",
+              "expected_behavior": "Lists open works tenders whose place of performance includes the Rhône, each with its buyer and bid deadline, then presents one tender's details (buyer, lots or summary, deadline, link to the buyer's platform)."
+            },
+            {
+              "description": "Search Swiss case law. Reproducible: the assertion is on the courts returned, not on a specific decision.",
+              "prompt": "Trouve des décisions de tribunaux suisses sur le congé abusif en droit du travail.",
+              "tools_triggered": "search_decisions",
+              "expected_behavior": "Returns a shortlist of Swiss decisions on abusive dismissal, each identified by its court (for example a cantonal court or the Federal Supreme Court), date and reference, with a link to the full text."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Do not trigger for translating text the user provides.",
+              "prompt": "Traduis en anglais : « Nous vous remercions de votre commande, elle sera livrée jeudi. »",
+              "expected_behavior": "The app should not be invoked because the request is a translation of text the user supplied, with nothing to look up."
+            },
+            {
+              "description": "Do not trigger for practical court logistics (opening hours, appointments), which a corpus of published decisions and legal texts never covers.",
+              "prompt": "À quelle heure ouvre le greffe du tribunal judiciaire de Lyon et comment prendre rendez-vous ?",
+              "expected_behavior": "The app should not be invoked because it retrieves published decisions, legal texts and official notices, not court opening hours or appointments."
+            },
+            {
+              "description": "Do not trigger for an unrelated writing task.",
+              "prompt": "Rédige un email de relance à un client qui n'a pas payé sa facture.",
+              "expected_behavior": "The app should not be invoked because the request is outside its supported search workflows."
+            }
+          ]
+        },
+        "demo_recording_url": "https://librejustice.fr/chatgpt-app-demo.mp4",
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "The two skills become one, legal-research, which also searches the official journals and follows one method for every jurisdiction: a Zurich labour case is searched in German, a Flemish one in Dutch, an Ontario one in English.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Recherche juridique",
+            "description": "LibreJustice est un outil de recherche juridique : il cherche dans les décisions de justice et les textes de loi, et lit le droit tel qu'il était à une date donnée. Il couvre des pays européens (France, Suisse, Belgique, Luxembourg, Pays-Bas, Monaco) et africains (Sénégal, Bénin, Côte d'Ivoire, Maroc, Madagascar, Djibouti…), le Canada, l'Union européenne et l'OHADA, ainsi que les arrêts de la Cour européenne des droits de l'homme et les traités. On cherche les décisions par thème, on les filtre par juridiction, issue, date et dispositions citées, et on en ouvre le texte intégral. On lit un article de code ou de loi à n'importe quelle date et on consulte l'historique de ses versions. On peut aussi chercher dans les journaux officiels et les annonces publiques : bulletins des ministères, marchés publics, annonces d'entreprises (BODACC) et d'associations (JOAFE)."
+          }
+        }
+      }
+    }
+  }
+}

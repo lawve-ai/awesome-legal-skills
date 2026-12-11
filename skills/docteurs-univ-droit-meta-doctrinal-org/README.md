@@ -1,0 +1,3 @@
+# Overview
+
+Recherche de fiches individuelles dans l'annuaire "Docteurs en droit" du Portail Universitaire du Droit (univ-droit.fr/annuaire-des-docteurs-en-droit). Utiliser ce skill dès que l'utilisateur demande de chercher, vérifier ou retrouver un docteur en droit (titulaire d'un doctorat, non enseignant-chercheur en poste) sur univ-droit.fr, que ce soit pour trouver le sujet et la date de sa thèse, son directeur de thèse, son établissement, sa bibliographie, ou pour vérifier l'orthographe d'un nom, même si l'URL exacte de la fiche n'est pas connue à l'avance.

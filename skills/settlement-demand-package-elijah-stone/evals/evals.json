@@ -1,0 +1,73 @@
+{
+  "skill_name": "settlement-demand-package",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft a policy-limits Stowers demand for a car-crash client with severe injuries. The at-fault driver has a $30,000 policy.",
+      "expected_output": "A demand meeting all three Stowers elements, with an unconditional full release of the insured, a defensible deadline and an exhibit package.",
+      "files": [],
+      "expectations": [
+        "Offers a full and unconditional release of the insured",
+        "Demands an amount within policy limits",
+        "Sets a reasonable acceptance window",
+        "Flags any other claimants who could make the limits inadequate"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Send a Chapter 542A pre-suit notice for a hail-damage claim the carrier underpaid.",
+      "expected_output": "A notice with the required statutory contents and the 61-day clock calculated.",
+      "files": [],
+      "expectations": [
+        "Includes each element the statute requires in the notice",
+        "Calculates the 61-day notice period",
+        "Addresses the attorney's-fees component"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The adjuster says our demand was defective because it required them to pay the hospital lien. Were they right?",
+      "expected_output": "An analysis of whether the condition made the demand conditional, with the governing authority verified.",
+      "files": [],
+      "expectations": [
+        "Analyzes whether the lien term made the release conditional",
+        "Cites authority on Stowers demand conditions",
+        "Recommends verifying the cited authority before relying on it"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "Draft a policy-limits Stowers demand for a car-crash client with severe injuries. The at-fault driver has a $30,000 policy.",
+      "should_trigger": true
+    },
+    {
+      "query": "Send a Chapter 542A pre-suit notice for a hail-damage claim the carrier underpaid.",
+      "should_trigger": true
+    },
+    {
+      "query": "The adjuster says our demand was defective because it required them to pay the hospital lien. Were they right?",
+      "should_trigger": true
+    },
+    {
+      "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+      "should_trigger": false,
+      "belongs_to": "legal-research"
+    },
+    {
+      "query": "Cite-check this paragraph before I file it: 'An insurer that rejects a reasonable demand within limits is liable for the excess judgment. G.A. Stowers Furniture Co. v. American Indemnity Co., 15 S.W.2d 544 (Tex. Comm'n App. 1929, holding approved). See also Smith v. Acme Ins. Co., 999 S.W.3d 1 (Tex. 2099).'",
+      "should_trigger": false,
+      "belongs_to": "cite-verify"
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

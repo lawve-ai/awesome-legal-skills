@@ -1,1 +1,5 @@
 Use when a calculator, financial model, investor memo, due diligence report, risk review, dashboard, or client-facing explanation needs clear distinctions between accounting and finance concepts such as cash flow vs profit, EBIT vs EBITDA, CapEx vs OpEx, debt vs equity, market value vs book value, ROI vs ROE, assets vs liabilities, and accounting vs finance.
+
+## What this skill does and why it is useful
+
+This skill supplies a conceptual review layer for financial models, reports and explanations. Clarify what each figure represents before comparing it: operating performance is not automatically distributable cash, and company revenue is not necessarily a third-party amount collected. Define units, periods and adjusted metrics, identify relevant model lines and request necessary reconciliations. Instrument classification depends on terms and the applicable framework. The procedure supports precise questions and targeted specialist review; it does not establish valuation, solvency, available funds or accounting, tax or legal correctness.

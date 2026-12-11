@@ -1,0 +1,149 @@
+# Privilege & Sensitivity Signal Bank — generic layer
+# Companion theory: references/privilege-review.md §4 (screen), §8 (redaction)
+#
+# This bank is the GENERIC half of the screen. The matter-specific half —
+# assets/matter-config.yaml (counsel names, domains, phone numbers, prior counsel,
+# funders) — is ALWAYS worth more. A phone number outperforms every term in this file.
+#
+# Matching: `terms` are whole-word, case-insensitive; `*` = suffix wildcard.
+#           `phrases` match across whitespace runs, case-insensitive.
+#           `regex` are raw Python patterns (case-insensitive unless inline-flagged).
+# Every hit is a LEAD requiring human review — in both directions. A hit is not a
+# withhold; a clean scan is not a clearance.
+
+version: "1.0"
+
+privilege:
+  # Participant-level matching happens against matter-config.yaml, not here.
+  # These body-text signals catch: quoted advice, descriptions of counsel
+  # communications (waiver analysis!), and pre-retention counsel-seeking.
+  counsel_reference:
+    weight: 8
+    terms: [attorney, attorneys, lawyer, lawyers, counsel, paralegal, "atty"]
+    phrases:
+      - my lawyer
+      - my attorney
+      - our lawyer
+      - the law firm
+      - law office
+      - legal advice
+      - legal counsel
+      - talk to a lawyer
+      - talked to a lawyer
+      - talking to a lawyer
+      - get a lawyer
+      - got a lawyer
+      - hired a lawyer
+      - hire an attorney
+      - free consultation
+      - my legal team
+  privilege_markers:
+    weight: 10
+    phrases:
+      - attorney-client
+      - attorney client privilege
+      - privileged and confidential
+      - work product
+      - prepared at the request of counsel
+      - prepared for my attorney
+      - do not forward
+  legal_process:
+    weight: 5
+    terms: [demand, settlement, mediation, deposition, subpoena, affidavit, retainer]
+    phrases:
+      - demand letter
+      - settlement offer
+      - my case
+      - the case
+      - the lawsuit
+      - engagement letter
+      - contingency fee
+  funding:
+    weight: 8
+    phrases:
+      - litigation funding
+      - lawsuit loan
+      - pre-settlement funding
+      - legal funding
+      - case advance
+
+sensitive:
+  # Routing categories for the Stage 5 attorney pass and redaction/designation
+  # decisions. NOT withhold signals — see references/privilege-review.md §9.
+  medical_mental_health:
+    phrases:
+      - mental health
+      - therapist
+      - psychiatrist
+      - counseling
+      - antidepressant
+      - anxiety
+      - depression
+      - suicid*
+      - rehab
+      - substance abuse
+      - overdose
+  prior_condition:
+    # candidate impeachment / pre-existing-condition content — attorney must see
+    phrases:
+      - before the accident
+      - already hurt
+      - old injury
+      - prior injury
+      - previous accident
+      - same knee
+      - same back
+      - flare up
+      - pre-existing
+  candor_risk:
+    # the client speaking candidly about the case's weaknesses — knowledge pass
+    phrases:
+      - my fault
+      - partly my fault
+      - should have been
+      - wasn't looking
+      - wasn't wearing
+      - exaggerat*
+      - not that bad
+      - feeling fine
+      - back to normal
+      - faking
+  intimate_financial:
+    phrases:
+      - bank account
+      - routing number
+      - social security
+      - tax return
+      - bankruptcy
+      - child support
+      - custody
+
+pii_regex:
+  # Redaction-candidate detection → sensitive-queue with category tags.
+  # Categories align with coding.csv redact_pii values and TRCP 21c / FRCP 5.2.
+  ssn:
+    pattern: '\b\d{3}-\d{2}-\d{4}\b'
+    category: ssn
+  ssn_bare:
+    pattern: '\b(?:SSN|social security(?: number| no\.?)?)\D{0,4}(\d{9})\b'
+    category: ssn
+  account_number:
+    pattern: '\b(?:acct|account)\s*(?:#|no\.?|number)?\s*[:\-]?\s*\d{6,17}\b'
+    category: acct
+  credit_card:
+    pattern: '\b(?:\d[ -]*?){13,16}\b'
+    category: acct
+    note: high false-positive rate; sample before trusting
+  dob:
+    pattern: '\b(?:DOB|date of birth)\D{0,4}\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b'
+    category: dob
+  drivers_license_tx:
+    pattern: '\b(?:DL|driver.?s license)\s*(?:#|no\.?)?\s*[:\-]?\s*\d{7,8}\b'
+    category: ssn   # 21c groups government-ID numbers together
+
+screening_rules:
+  participant_hit_priority: 1     # counsel actually on the thread — top of the queue
+  body_hit_priority: 2            # counsel referenced in content — waiver/lead analysis
+  family_propagation: true        # any hit flags the whole family for review together
+  third_party_flag: true          # participant hit + non-privileged third party present
+                                  #   → flag "waiver analysis," never auto-privilege

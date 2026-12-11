@@ -1,27 +1,29 @@
 # Recherche de normes
 
-**La bonne version du bon texte, à la date qui compte.**
+**Cette compétence trouve la bonne version du bon texte, à la date qui compte.**
 
-Il faut la disposition exacte, dans sa version en vigueur à la date juridiquement pertinente, liée et citée mot à mot. Une paraphrase de mémoire n'est pas un livrable : les modèles se trompent de numéro d'article autant qu'ils manquent les modifications.
+L'assistant doit citer la disposition exacte, dans sa version en vigueur à la date juridiquement pertinente, mot pour mot et avec un lien. Une paraphrase de mémoire ne suffit pas, car les modèles se trompent de numéro d'article et manquent les modifications.
 
-## Trois règles qu'elle tient à votre place
+## Trois règles qu'elle applique pour vous
 
-- **Aucune disposition citée de mémoire.** Chaque article est récupéré, cité mot à mot et lié à sa page.
-- **La date passe avant le texte.** Elle identifie d'abord la date qui compte, celle de la décision attaquée, des faits ou du contrat, sert la version valide à cette date et dit laquelle elle cite, avec sa fenêtre de validité. La version en vigueur aujourd'hui est la mauvaise pour la plupart des contentieux.
-- **Les textes sont nommés par leur nom officiel.** « CEDH » échoue là où « Convention de sauvegarde des droits de l'homme et des libertés fondamentales » aboutit.
+- **Elle ne cite aucune disposition de mémoire.** Chaque article est récupéré, cité mot pour mot et lié à sa page.
+- **Elle établit la date avant de chercher le texte.** Elle identifie d'abord la date qui compte : celle de la décision attaquée, des faits ou du contrat. Puis elle cite la version en vigueur à cette date, avec ses dates de validité, et précise laquelle c'est. Dans la plupart des litiges, la version d'aujourd'hui n'est pas la bonne.
+- **Elle nomme les textes par leur nom officiel, sous leur pays.** « CEDH » échoue là où « Convention de sauvegarde des droits de l'homme et des libertés fondamentales » aboutit. Un code civil ou un code du travail existe dans plusieurs pays : elle dit lequel elle lit.
 
-## Ce qu'une recodification coûte, et comment elle l'évite
+## Les articles renumérotés
 
-Un article renuméroté vit sous deux clés, avec deux chronologies distinctes : [L. 313-11](https://librejustice.fr/texte/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/l313-11) du CESEDA jusqu'à son abrogation, [L. 423-23](https://librejustice.fr/texte/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/l423-23) depuis le 26 août 2021. Une recherche sur le seul numéro courant manque toutes les décisions rendues sous l'ancien. Elle travaille les deux numéros, récupère les deux chronologies, et lance la recherche de jurisprudence sous les deux clés.
+Un article renuméroté vit sous deux clés, avec deux chronologies : [L. 313-11](https://librejustice.fr/norm/fr/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/l313-11) du CESEDA jusqu'à son abrogation, puis [L. 423-23](https://librejustice.fr/norm/fr/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/l423-23) depuis le 26 août 2021. Une recherche sur le seul numéro actuel manque toutes les décisions rendues sous l'ancien. La compétence travaille donc les deux numéros, récupère les deux chronologies et lance la recherche de jurisprudence sous les deux clés.
 
-Un « non trouvé » avec une date ne veut pas dire que la règle n'a jamais existé : il veut dire qu'aucune version n'était en vigueur à cette date. Elle rejoue sans date pour lire la chronologie complète avant de conclure.
+Un « non trouvé » avec une date signifie qu'aucune version n'était en vigueur à cette date. La compétence relance alors la recherche sans date et lit la chronologie complète avant de conclure.
 
 ## Couverture
 
-Codes et lois français consolidés et versionnés, Journal officiel intégral, droit de l'Union, traités et accords bilatéraux consolidés avenant par avenant, conventions collectives, BOFiP, circulaires, et les codes de 59 pays étrangers pour les contentieux où le juge français applique la loi étrangère. ~2,1 millions d'articles en vigueur et ~1,8 million de versions historiques sur [librejustice.fr](https://librejustice.fr), corpus resynchronisé quotidiennement.
+La compétence couvre les textes consolidés et versionnés de chaque juridiction que réunit LibreJustice : les codes et lois français avec le Journal officiel, les bulletins des ministères, les conventions collectives, le BOFiP, les circulaires et les fiches pratiques de Service-Public ; le droit fédéral et cantonal suisse ; le droit belge, néerlandais, luxembourgeois, canadien et québécois ; les textes et journaux de pays africains (Tunisie, Djibouti, Mali, Algérie, Madagascar, Maroc…) ; le droit de l'Union et les traités, consolidés avenant par avenant. S'y ajoutent les codes de 58 pays (famille, état des personnes, civil…), beaucoup en traduction française, pour les contentieux où un juge applique la loi d'un autre pays : asile, nationalité, famille internationale.
+
+Elle interroge chaque texte dans la langue où il est servi : le néerlandais pour une loi des Pays-Bas, le français pour un code traduit. Sur [librejustice.fr](https://librejustice.fr), cela représente ~6,3 millions d'articles en vigueur. Le corpus est resynchronisé quotidiennement.
 
 ## Prérequis
 
-Le [connecteur LibreJustice](https://lawve.ai/@librejustice/connector/librejustice), gratuit. Sur ChatGPT, l'[application LibreJustice](https://chatgpt.com/plugins/plugin_asdk_app_6a053194fe5c81918e1a3b98ab1f4d63) la porte avec les deux compétences, donc rien de plus à installer. Ailleurs, la compétence détecte son absence et guide la connexion, pas à pas par client dans [le guide d'installation](https://librejustice.fr/mcp-guide).
+Elle s'installe sous le nom `legal-research` et s'utilise avec le [connecteur LibreJustice](https://lawve.ai/@librejustice/connector/librejustice), dont elle explique l'installation s'il manque. Le connecteur est gratuit. Sur ChatGPT, l'[application LibreJustice](https://chatgpt.com/plugins/plugin_asdk_app_6a053194fe5c81918e1a3b98ab1f4d63) contient déjà le connecteur et la compétence. Ailleurs, le [guide d'installation](https://librejustice.fr/mcp-guide) décrit la connexion pas à pas pour chaque client.
 
-Sa jumelle [recherche-jurisprudence](https://lawve.ai/@librejustice/skill/recherche-jurisprudence) fait le même travail sur la jurisprudence.
+Elle cherche aussi la jurisprudence et les journaux officiels. La fiche [recherche-jurisprudence](https://lawve.ai/@librejustice/skill/recherche-jurisprudence) installe la même compétence.

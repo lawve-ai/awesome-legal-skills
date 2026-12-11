@@ -1,0 +1,31 @@
+MODELO DE INFORME JURÍDICO — ESPAÑA
+
+Alcance y límites
+Fecha de corte; jurisdicción; fase; parte; módulos; fuentes leídas/no leídas; verificaciones realizadas/pendientes.
+
+Inventario
+ID | documento | fecha/versión | páginas | restricciones | estado
+
+Cronología (si procede)
+ID | fecha hecho | fecha documento | notificación | efectos | evento | estado | fuente | pretensión | conflicto
+
+Lectura judicial (si procede)
+Siete bloques y contraste separado.
+
+Auditoría adversarial (si procede)
+ID | pretensión | objeción | clase epistémica | evidencia a favor/en contra | norma y estado de verificación | gravedad | confianza | impacto | subsanación
+
+Controles específicos por materia
+Itinerario | control | evidencia | fuente jurídica aplicable | estado | incidencia. Incluir controles no aplicables con justificación breve.
+
+Plazos y cuantías
+Regla temporal, datos, fuente, operación, resultado provisional, comprobaciones pendientes. Aplicar las tablas de la referencia 07.
+
+Plan de cierre
+Incidencia | acción | prioridad | evidencia requerida | responsable | estado.
+
+Gates
+G1–G7: superado / pendiente / no aplicable / bloqueado; evidencia y motivo.
+
+Dictamen
+NO EVALUABLE / PENDIENTE DE SUBSANACIÓN / LISTO PARA REVISIÓN PROFESIONAL (sin incidencias críticas detectadas en el alcance). G7 siempre BLOQUEADO para aprobación autónoma. No utilizar APTO PARA PRESENTAR.

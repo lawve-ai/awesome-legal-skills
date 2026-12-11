@@ -22,6 +22,13 @@
       "strict": false
     },
     {
+      "name": "ai-governance-legal-anthropic",
+      "source": "./plugins/ai-governance-legal-anthropic",
+      "description": "Triages proposed AI use cases against your registry, runs impact assessments across the regimes in scope, reviews vendor AI terms for training-on-data and liability gaps, and keeps your AI policy current with practice.",
+      "category": "AI Governance",
+      "strict": false
+    },
+    {
       "name": "ai-governance-reviewer-carl-ditzler",
       "source": "./",
       "description": "Conduct AI governance, legal-risk, privacy, compliance, procurement, or vendor-risk reviews of internal AI use cases, AI product features, LLM workflows, or third-party AI vendors. The skill runs a structured intake process, identifies required documentation and missing evidence, maps the use case to AI governance frameworks and applicable legal domains, and produces a governance review with scorecards, findings, owners, remediation actions, and follow-up questions.",
@@ -32,6 +39,14 @@
       "license": "Apache-2.0",
       "category": "AI Governance",
       "skills": ["./skills/ai-governance-reviewer-carl-ditzler"],
+      "strict": false
+    },
+    {
+      "name": "ai-ready-playbook-check-wordsmith-ai",
+      "source": "./",
+      "description": "AI-Ready Playbook Check tests whether your negotiation playbook is clear, consistent and complete enough for an AI contract review tool to apply without misreading it. It does not rewrite your playbook. It diagnoses it and tells you what to change, in order of importance.",
+      "category": "AI Governance",
+      "skills": ["./skills/ai-ready-playbook-check-wordsmith-ai"],
       "strict": false
     },
     {
@@ -163,6 +178,13 @@
       "strict": false
     },
     {
+      "name": "eu-ai-governance-werner-plutat",
+      "source": "./plugins/eu-ai-governance-werner-plutat",
+      "description": "Source-grounded EU AI Act governance for in-house legal, compliance, privacy, security and AI governance teams in Europe: classification, DPIA and FRIA workflows, vendor and policy review, and evidence packs, with fact-specific DACH escalation. Works on its own or next to Anthropic’s knowledge-work plugins.",
+      "category": "AI Governance",
+      "strict": false
+    },
+    {
       "name": "fundamental-rights-impact-assessment-eu-ai-act-art-27-werner-plutat",
       "source": "./",
       "description": "Assess whether a Fundamental Rights Impact Assessment (FRIA) is required under Article 27 EU AI Act, and structure or draft that assessment for a specific high-risk AI deployment. Covers deployer scope gating (public bodies and private entities providing public services), affected group mapping, Charter rights analysis, proportionality, safeguards evaluation, residual risk, DPIA/FRIA interaction, notification under Article 27(3), and DACH-specific considerations. Use when asked about FRIA obligations, Article 27 scope, fundamental rights and AI, or deployer assessment duties.",
@@ -219,6 +241,13 @@
       "strict": false
     },
     {
+      "name": "tekoalysaantely-aku-nikkola",
+      "source": "./plugins/tekoalysaantely-aku-nikkola",
+      "description": "EU:n tekoälyasetuksen (asetus (EU) 2024/1689, AI Act) noudattaminen suomalaisessa kontekstissa: tekoälyjärjestelmän riskiluokittelu, velvoitteet roolin ja riskiluokan mukaan sekä määräajat, seuraamukset, GPAI-kynnys ja perusoikeusvaikutusten arviointi (FRIA). Nojaa avoimeen, deterministiseen EU AI Act -MCP:hen.",
+      "category": "AI Governance",
+      "strict": false
+    },
+    {
       "name": "adjudicative-ai-impartiality-challenge-adrian-lerer",
       "source": "./",
       "description": "Public-safe preliminary screen for challenges to the impartiality of an AI evaluator, LLM-as-a-judge, decision-support agent, or adjudicative system based on prior outputs, suspected bias, unstable reasoning, or self-reinforcing memory. Use when asked whether an AI should be recused, disqualified, replaced, audited, or escalated. Does not decide real cases or claim that human judicial-recusal doctrine automatically applies.",
@@ -258,6 +287,14 @@
       "description": "Screens AI Skills, MCP servers, plugins, and agent tools before installation or activation using provenance, static inspection, least privilege, version pinning, and PASS/REVIEW/BLOCK decisions. Use when a user asks whether an agent capability is safe, wants to install a Skill or MCP, reviews a marketplace or GitHub artifact, or reassesses a changed capability. Do not use as an antivirus guarantee, a runtime sandbox, or a substitute for professional incident response.",
       "category": "AI Oversight",
       "skills": ["./skills/capability-admission-check-adrian-lerer"],
+      "strict": false
+    },
+    {
+      "name": "court-filing-ai-check-larissa-meredith-flister",
+      "source": "./",
+      "description": "Audits court and tribunal documents in England and Wales before filing, checking cited authorities, quotations, pinpoints and evidence-dependent facts against available sources. Flags potential AI-integrity risks and produces a Filing Hygiene Report for a responsible lawyer to review and sign off. Does not conduct legal research or suggest replacement authorities.",
+      "category": "AI Oversight",
+      "skills": ["./skills/court-filing-ai-check-larissa-meredith-flister"],
       "strict": false
     },
     {
@@ -355,6 +392,14 @@
       "strict": false
     },
     {
+      "name": "ragionamento-logico-gaetano-gnasso",
+      "source": "./",
+      "description": "La skill Ragionamento logico e formalizzazione Lean 4 (ragionamento-logico-lean) è un progetto sviluppato dall'Ing. Gaetano Gnasso per migliorare il rigore logico, la coerenza argomentativa e l'affidabilità delle analisi prodotte dai sistemi di intelligenza artificiale. La skill è ottimizzata per Claude. Serve ad analizzare problemi, documenti, argomentazioni e ragionamenti scritti in linguaggio naturale, compresi i testi giuridici. Applica i principi della logica formale e usa Lean 4, un linguaggio di programmazione e dimostratore interattivo di teoremi, per formalizzare le dimostrazioni e verificarle al computer. Si attiva automaticamente quando l'utente chiede di controllare un ragionamento, di capire se una conclusione segue dalle premesse, di trovare fallacie, contraddizioni o passaggi mancanti, o di valutare la coerenza di un testo. Non serve nominare la logica o Lean. L'obiettivo è rendere accessibili strumenti avanzati di verifica logica anche a chi non conosce la programmazione o la logica matematica",
+      "category": "AI Oversight",
+      "skills": ["./skills/ragionamento-logico-gaetano-gnasso"],
+      "strict": false
+    },
+    {
       "name": "red-team-verifier-patrick-munro",
       "source": "./",
       "description": "Adversarial verification for AI-generated legal content with systematic fact-checking, source validation, and quality control. Use when verifying legal documents, fact-checking regulatory content, performing red team review, or quality assurance before distribution to clients or stakeholders.",
@@ -410,6 +455,22 @@
       "strict": false
     },
     {
+      "name": "cp-checklist-draft-mikeoss",
+      "source": "./",
+      "description": "Reviews an uploaded credit agreement or financing document and drafts a comprehensive Conditions Precedent checklist, organized by category with clause references and blank status fields. Produces an exportable Word document in landscape orientation for lawyers and transaction teams.",
+      "category": "Banking Finance",
+      "skills": ["./skills/cp-checklist-draft-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "credit-agreement-review-mikeoss",
+      "source": "./",
+      "description": "Reviews uploaded credit agreements for borrowers or lenders, producing a concise, table-based assessment of material legal, commercial, operational, and drafting risks with recommended changes. Asks which party the user represents if that is unclear.",
+      "category": "Banking Finance",
+      "skills": ["./skills/credit-agreement-review-mikeoss"],
+      "strict": false
+    },
+    {
       "name": "dora-tanaji-hemant-naik",
       "source": "./",
       "description": "Expert DORA (Regulation (EU) 2022/2554 — Digital Operational Resilience Act) compliance advisor for EU financial entities. Use this skill whenever a user asks about DORA compliance, ICT risk management frameworks, ICT incident classification or reporting, threat-led penetration testing (TLPT), ICT third-party risk management, Register of Information, contractual provisions with ICT providers, ICT concentration risk, oversight of critical ICT third-party service providers (CTPPs), or any DORA RTS/ITS obligation.",
@@ -444,6 +505,36 @@
       "strict": false
     },
     {
+      "name": "guarantee-agreement-review-mikeoss",
+      "source": "./",
+      "description": "Reviews uploaded guarantee, guaranty, or guarantee-and-indemnity agreements for the party represented by the user. Produces a concise, table-based legal review identifying material risks and recommended changes, and asks which party the user represents if that is unclear.",
+      "category": "Banking Finance",
+      "skills": ["./skills/guarantee-agreement-review-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "insolvenssi-aku-nikkola",
+      "source": "./plugins/insolvenssi-aku-nikkola",
+      "description": "Suomen insolvenssioikeus: maksukyvyttömyystilanteen arviointi ja menettelyn valinta (konkurssi, yrityssaneeraus, velkajärjestely), konkurssimenettely velkojan ja velallisen näkökulmasta sekä saatavien perintä, vanhentuminen ja ulosotto.",
+      "category": "Banking Finance",
+      "strict": false
+    },
+    {
+      "name": "pankki-ja-rahoitus-aku-nikkola",
+      "source": "./plugins/pankki-ja-rahoitus-aku-nikkola",
+      "description": "Suomen pankki- ja rahoitusoikeus: rahoitussopimukset ja vakuudet (velkakirjalaki 622/1947, takauslaki 361/1999), rahanpesun ja terrorismin rahoittamisen estäminen (444/2017) sekä arvopaperimarkkinasääntely ja listayhtiön velvoitteet (AML 746/2012, MAR).",
+      "category": "Banking Finance",
+      "strict": false
+    },
+    {
+      "name": "texas-insurance-coverage-bad-faith-elijah-stone",
+      "source": "./",
+      "description": "Analyzes Texas first-party insurance claims and bad-faith exposure: reads the policy and endorsements, maps covered and excluded causes, runs the claim timeline against the Chapter 541 and 542 deadlines, and handles 542A notice, appraisal, claim-file discovery, removal and remand. Use for a denied or underpaid property, hail, wind, water, fire or business-interruption claim, or any claim against an insurer or adjuster. Does not draft the demand itself; use settlement-demand-package for that.",
+      "category": "Banking Finance",
+      "skills": ["./skills/texas-insurance-coverage-bad-faith-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "arbitration-clause-design-and-review-hafez-virjee",
       "source": "./",
       "description": "Draft, review and stress-test arbitration clauses in commercial contracts, with guidance on seat, institution, rules, confidentiality, governing law and commercial fit. In more detail, this workflow helps users identify drafting issues, assess whether an arbitration clause is workable and commercially aligned with the transaction, generate clean revised wording, and produce concise explanations or negotiation points. It is designed for in-house counsel, lawyers and commercial teams, and uses public arbitration resources including model clauses, GAP materials and institutional cost/duration sources where relevant.",
@@ -452,6 +543,13 @@
       },
       "category": "Commercial Law",
       "skills": ["./skills/arbitration-clause-design-and-review-hafez-virjee"],
+      "strict": false
+    },
+    {
+      "name": "commercial-legal-anthropic",
+      "source": "./plugins/commercial-legal-anthropic",
+      "description": "Reviews vendor agreements, NDAs, and SaaS subscriptions against your sales-side or purchasing-side playbook, tracks renewals and cancel-by deadlines before they're missed, routes escalations to the right approver, and translates reviews into summaries business stakeholders will actually read.",
+      "category": "Commercial Law",
       "strict": false
     },
     {
@@ -489,6 +587,30 @@
       "strict": false
     },
     {
+      "name": "contract-summary-wordsmith-ai",
+      "source": "./",
+      "description": "Produces a one-page summary of any contract that sets out what each party must do, gets, and is exposed to, with every point tied to a clause reference and the terms worth a second look flagged.",
+      "category": "Commercial Law",
+      "skills": ["./skills/contract-summary-wordsmith-ai"],
+      "strict": false
+    },
+    {
+      "name": "design-partner-draft-victor-wang",
+      "source": "./",
+      "description": "Creates provider-side Design Partner Agreements from a bundled DOCX template for product companies running ongoing early-access co-design programs with recurring partner feedback and provider development or support. Guides intake, scope classification, risk and data decisions, and deterministic template editing; flags when a pilot or joint-development agreement is more appropriate.",
+      "category": "Commercial Law",
+      "skills": ["./skills/design-partner-draft-victor-wang"],
+      "strict": false
+    },
+    {
+      "name": "design-partner-review-victor-wang",
+      "source": "./",
+      "description": "Reviews supplied design-partner and early-access co-design agreements for commercial and legal risks, including program and feature commitments, fees, conversion, confidentiality, data security, IP, publicity, warranties, liability, and indemnity. For users negotiating, issuing, or assessing design-partner paper. Distinguishes co-design programs from pilots and production subscriptions; does not draft a new agreement or apply design-partner assumptions to a pure evaluation.",
+      "category": "Commercial Law",
+      "skills": ["./skills/design-partner-review-victor-wang"],
+      "strict": false
+    },
+    {
       "name": "icelandic-contract-review-magnus-smarason",
       "source": "./",
       "description": "Use this skill when asked to review, analyze, or draft a contract governed by Icelandic law. Triggers on requests involving Icelandic commercial agreements, consumer contracts, sales agreements, service contracts, or any contract where Icelandic mandatory rules may apply.",
@@ -502,11 +624,50 @@
       "strict": false
     },
     {
+      "name": "issues-list-draft-mikeoss",
+      "source": "./",
+      "description": "Reviews an uploaded agreement from the perspective of the user’s represented party and identifies material open or contentious points for negotiation. If the represented party is unclear, it asks for clarification. Produces a prioritized issues list as a landscape Word document with columns for issue, current position, and proposed change.",
+      "category": "Commercial Law",
+      "skills": ["./skills/issues-list-draft-mikeoss"],
+      "strict": false
+    },
+    {
       "name": "ktzr-polskie-umowy-gospodarcze-adam-piotrowski",
       "source": "./",
       "description": "Skill do analizy i tworzenia umów według polskiego prawa, ze szczególnym uwzględnieniem umów B2B, IP i IT (body leasing, NDA, wdrożenia, SaaS, przeniesienie praw autorskich, ugody). Powstał w Kancelarii Radców Prawnych Żurawska Piotrowski i Wspólnicy (ktzr.pl). Używaj zawsze gdy użytkownik prosi o przeanalizowanie polskiej umowy, audyt ryzyk umownych, wygenerowanie nowej umowy w stylu KTZR, dodanie/edycję klauzuli, sprawdzenie spójności umowy lub gdy wkleja/załącza polski dokument umowny do oceny. Stosuj również gdy pojawia się pojęcie \"Złote Reguły KTZR\", \"essentialia negotii\", \"baza klauzul KTZR\" lub gdy użytkownik wspomina o kancelarii KTZR / swojej kancelarii.",
       "category": "Commercial Law",
       "skills": ["./skills/ktzr-polskie-umowy-gospodarcze-adam-piotrowski"],
+      "strict": false
+    },
+    {
+      "name": "kuluttajaoikeus-aku-nikkola",
+      "source": "./plugins/kuluttajaoikeus-aku-nikkola",
+      "description": "Suomen kuluttajaoikeus (kuluttajansuojalaki 38/1978): kuluttajan oikeudet tavaran ja palvelun virhetilanteissa, koti- ja etämyynnin peruuttamisoikeus ja tiedonantovelvollisuudet, sopimaton markkinointi sekä kuluttajariitojen ratkaisu (kuluttajariitalautakunta 8/2007 ja KKV 661/2012) ja kuluttajasaatavan hyvä perintätapa (513/1999).",
+      "category": "Commercial Law",
+      "strict": false
+    },
+    {
+      "name": "msa-draft-victor-wang",
+      "source": "./",
+      "description": "Helps commercial counsel draft or customize a provider-side MSA or customer agreement for SaaS and SaaS-plus-services deals using the bundled DOCX template. Guides intake and deal decisions, prepares an attorney-review-ready draft when document editing is available, or provides an exact-anchor edit plan. Not for reviewing or negotiating counterparty paper.",
+      "category": "Commercial Law",
+      "skills": ["./skills/msa-draft-victor-wang"],
+      "strict": false
+    },
+    {
+      "name": "msa-review-victor-wang",
+      "source": "./",
+      "description": "Reviews supplied MSAs, customer agreements, SaaS-plus-services contracts, and redlines for commercial, IP, data, AI/ML, security, services, indemnity, and liability risks. Produces prioritized findings with proposed language, fallbacks, and cross-document checks; can prepare a structured edit plan when a DOCX editor is unavailable. Does not draft a new MSA from its bundled template.",
+      "category": "Commercial Law",
+      "skills": ["./skills/msa-review-victor-wang"],
+      "strict": false
+    },
+    {
+      "name": "nda-review-mikeoss",
+      "source": "./",
+      "description": "Reviews uploaded non-disclosure agreements from the perspective of the user’s represented party. If that party is not identified, asks for clarification; then returns a concise, table-based review of material risks, drafting issues, and recommended changes.",
+      "category": "Commercial Law",
+      "skills": ["./skills/nda-review-mikeoss"],
       "strict": false
     },
     {
@@ -536,6 +697,14 @@
       "strict": false
     },
     {
+      "name": "negotiation-to-close-lite-adrian-lerer",
+      "source": "./",
+      "description": "Helps legal professionals and authorized users prepare negotiation issue maps and options, track proposals and explicitly recorded agreements with source evidence, and organize unresolved conditions and follow-up actions. Produces drafts for professional review; does not contact parties or determine legal validity.",
+      "category": "Commercial Law",
+      "skills": ["./skills/negotiation-to-close-lite-adrian-lerer"],
+      "strict": false
+    },
+    {
       "name": "playbook-reviewer-anthropic",
       "source": "./",
       "description": "Review contracts against your organization's negotiation playbook, flagging deviations and generating redline suggestions. Use when reviewing vendor contracts, customer agreements, or any commercial agreement where you need clause-by-clause analysis against standard positions.",
@@ -546,6 +715,13 @@
       "license": "Apache-2.0",
       "category": "Commercial Law",
       "skills": ["./skills/playbook-reviewer-anthropic"],
+      "strict": false
+    },
+    {
+      "name": "sopimukset-aku-nikkola",
+      "source": "./plugins/sopimukset-aku-nikkola",
+      "description": "Sopimusten laatiminen ja tarkistus Suomen oikeuden mukaan: sopimuksen rakenne ja kommentoitu lausekekirjasto, sopimusoikeuden perusteet sekä lausekekohtainen riskiarvio (VIHREÄ/KELTAINEN/PUNAINEN) kohtuullistamis- ja pakottavan lain lippuineen.",
+      "category": "Commercial Law",
       "strict": false
     },
     {
@@ -601,6 +777,13 @@
       "strict": false
     },
     {
+      "name": "kilpailuoikeus-aku-nikkola",
+      "source": "./plugins/kilpailuoikeus-aku-nikkola",
+      "description": "Suomen ja EU:n kilpailuoikeus: kielletyt kilpailunrajoitukset ja määräävän aseman väärinkäyttö (kilpailulaki 948/2011, SEUT 101 ja 102 artikla), yrityskauppavalvonta sekä kilpailu-compliance ja KKV:n tarkastuksiin varautuminen.",
+      "category": "Compliance",
+      "strict": false
+    },
+    {
       "name": "legal-risk-assessment-moonshot-ai",
       "source": "./",
       "description": "Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating contract risk, assessing deal exposure, classifying issues by severity, or determining whether a matter needs senior counsel or outside legal review.",
@@ -648,6 +831,13 @@
       "strict": false
     },
     {
+      "name": "product-legal-anthropic",
+      "source": "./plugins/product-legal-anthropic",
+      "description": "Reviews product launches against your risk calibration, answers 'is this a problem?' questions in minutes, checks marketing copy for claims that need substantiation, and flags upcoming launches that need legal eyes before anyone asks.",
+      "category": "Compliance",
+      "strict": false
+    },
+    {
       "name": "regulatory-deal-card-generator-patrick-munro",
       "source": "./",
       "description": "Generates standalone interactive HTML \"deal cards\" that translate complex regulations into negotiation-ready reference tools, systematically distinguishing mandatory obligations from negotiable implementation choices. Use when the user needs an interactive regulatory guide for (1) contract negotiation support, (2) client education or internal training, (3) regulatory briefings for commercial stakeholders, or (4) structured comparison between required and flexible compliance paths. Primary focus on EU digital regulation (Data Act, AI Act, CRA, DORA, NIS2, GDPR) but the structural pattern transfers to any regulation where separating hard obligations from implementation choice is the point. Supports bilingual output where the jurisdiction calls for it.",
@@ -658,6 +848,13 @@
       "license": "AGPL-3.0",
       "category": "Compliance",
       "skills": ["./skills/regulatory-deal-card-generator-patrick-munro"],
+      "strict": false
+    },
+    {
+      "name": "regulatory-legal-anthropic",
+      "source": "./plugins/regulatory-legal-anthropic",
+      "description": "Watches regulatory feeds, diffs new rules against your policy library, tracks comment deadlines and open gaps, and writes the digest your team reads Monday morning.",
+      "category": "Compliance",
       "strict": false
     },
     {
@@ -697,6 +894,21 @@
       "license": "AGPL-3.0",
       "category": "Corporate Law",
       "skills": ["./skills/assignation-refere-communication-associe-selim-brihi"],
+      "strict": false
+    },
+    {
+      "name": "corporate-approvals-review-mikeoss",
+      "source": "./",
+      "description": "Reviews transaction documents, corporate approvals, authority materials, and company records for completeness and consistency. For legal and corporate teams assessing company capacity, required approvals, signing authority, reserved matters, and related filing steps; identifies missing records, risks, and recommended actions.",
+      "category": "Corporate Law",
+      "skills": ["./skills/corporate-approvals-review-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "corporate-legal-anthropic",
+      "source": "./plugins/corporate-legal-anthropic",
+      "description": "Runs M&A diligence at scale with cited tabular review, builds disclosure schedules and closing checklists, drafts board consents and minutes in house format, and tracks entity compliance deadlines across jurisdictions.",
+      "category": "Corporate Law",
       "strict": false
     },
     {
@@ -765,11 +977,40 @@
       "strict": false
     },
     {
+      "name": "shareholder-agreement-review-mikeoss",
+      "source": "./",
+      "description": "Reviews an uploaded shareholder agreement from the perspective of the party represented by the user. If that party is unclear, it asks for clarification before producing a table-based review of material risks, drafting issues, and recommended changes.",
+      "category": "Corporate Law",
+      "skills": ["./skills/shareholder-agreement-review-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "yhtiooikeus-aku-nikkola",
+      "source": "./plugins/yhtiooikeus-aku-nikkola",
+      "description": "Suomen yhtiöoikeus (osakeyhtiölaki 624/2006): perustaminen ja hallinto, johdon vastuu, varojenjako, osakassopimukset ja yritysjärjestelyt.",
+      "category": "Corporate Law",
+      "strict": false
+    },
+    {
       "name": "extradition-case-law-search-matei-clej",
       "source": "./",
       "description": "Searches the domestic courts of 122 jurisdictions — 153 databases, 49 automated — for extradition and arrest-warrant surrender decisions, each in its own language and vocabulary. Answers the question no commercial database does: how are OTHER executing states treating this requesting state, or this ground? Searching by requesting state localises its name per jurisdiction (AE becomes 'Emiratele Arabe Unite' in Romania, 'Emirati Arabi Uniti' in Italy), so the sweep finds what those courts actually wrote. Every hit passes a relevance gate; every search leaves a dated report, so the research is reconstructable months later. Use when asked what foreign courts have said about surrender to a given state, whether any European court has refused extradition on prison conditions, assurances or Article 3, for comparative extradition research, or to build a foreign-authority section of an extradition argument. Not for domestic case law of the user's own jurisdiction, and never a substitute for reading the judgment.",
       "category": "Criminal Law",
       "skills": ["./skills/extradition-case-law-search-matei-clej"],
+      "strict": false
+    },
+    {
+      "name": "rikosoikeus-aku-nikkola",
+      "source": "./plugins/rikosoikeus-aku-nikkola",
+      "description": "Suomen aineellinen rikosoikeus (rikoslaki 39/1889) avustajan, asianomistajan ja compliancen näkökulmasta: rikosvastuun yleiset edellytykset (laillisuusperiaate, tahallisuus ja tuottamus, osallisuus, yritys, vastuuvapausperusteet), keskeiset rikostyypit tunnusmerkistöineen sekä rangaistuksen määrääminen, menettämisseuraamus ja vanhentuminen. Täydentää rikosprosessi-plugaria. Ei avusteta rikoksen tekemisessä eikä peittelyssä.",
+      "category": "Criminal Law",
+      "strict": false
+    },
+    {
+      "name": "rikosprosessi-aku-nikkola",
+      "source": "./plugins/rikosprosessi-aku-nikkola",
+      "description": "Suomen rikosprosessi ammattilaisille: esitutkinta ja pakkokeinot (805/2011 ja 806/2011), syyte ja puolustus (ROL 689/1997) sekä asianomistajan asema ja yksityisoikeudelliset vaatimukset. Syyttömyysolettaman ja avustajan käytön ehdoilla.",
+      "category": "Criminal Law",
       "strict": false
     },
     {
@@ -1003,6 +1244,22 @@
       "strict": false
     },
     {
+      "name": "dpa-draft-victor-wang",
+      "source": "./",
+      "description": "Helps service providers and vendors prepare a tailored Data Processing Agreement from the bundled DOCX template. Guides structured intake on processing roles, data scope, security, subprocessors, transfers, AI/ML use, deletion, audits, and risk allocation, then creates a drafting plan or clean document when supported. Not for customer-side DPAs or reviewing counterparty paper.",
+      "category": "Data Protection",
+      "skills": ["./skills/dpa-draft-victor-wang"],
+      "strict": false
+    },
+    {
+      "name": "dpa-review-victor-wang",
+      "source": "./",
+      "description": "Reviews supplied Data Processing Agreements, addenda, and redlines for legal-floor, privacy, security, transfer, AI/data-use, liability, and commercial issues. Identifies review assumptions and missing materials, provides prioritized findings and negotiation language, and can prepare deterministic edits to a copy of a supplied DOCX when a redline is requested. Does not draft a new DPA from scratch.",
+      "category": "Data Protection",
+      "skills": ["./skills/dpa-review-victor-wang"],
+      "strict": false
+    },
+    {
       "name": "dpdpa-gdpr-compliance-review-parth-desai",
       "source": "./",
       "description": "Performs structured compliance review, clause redlining, and drafting suggestions for legal documents (privacy policies, data processing agreements, vendor and SaaS contracts) against India's DPDPA 2023 and the EU GDPR. Flags clauses as compliant, at-risk, or non-compliant with reasoning, and proposes ready-to-use model replacement language.",
@@ -1092,6 +1349,14 @@
       "strict": false
     },
     {
+      "name": "kvkk-dsr-validity-mert-can-boyar",
+      "source": "./",
+      "description": "Assesses whether an incoming request to a Turkish data controller is a formally valid *ilgili kişi başvurusu* under KVKK Art. 11 and 13 and the Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ, and produces a Turkish-language memo for compliance teams and in-house counsel. The skill checks form, not merits. It works through a fixed sequence: threshold (natural person, addressed to the controller, an identifiable Art. 11 right, submitted in Turkish per Tebliğ md. 4/2), channel validity (md. 5/1 — written, KEP, e-signature, mobile signature, previously registered e-mail, or purpose-built application), mandatory content (md. 5/2 a–d, with (ç) treated as optional), attachments (md. 5/3, informational only), representation and proof of authority, and application date and deadlines (md. 5/4–5, Art. 13/2 thirty days, Art. 14/1 sixty-day complaint horizon). It returns one of four verdicts — GEÇERLİ, EKSİK – TAMAMLATILABİLİR, GEÇERSİZ, or KVKK m.11 KAPSAMI DIŞINDA — with fixed p",
+      "category": "Data Protection",
+      "skills": ["./skills/kvkk-dsr-validity-mert-can-boyar"],
+      "strict": false
+    },
+    {
       "name": "legitimate-interest-oliver-schmidt-prietz",
       "source": "./",
       "description": "Conducts a structured Legitimate Interest Assessment (LIA) under Art. 6(1)(f) GDPR using the full EDPB three-step test — interest identification, strict necessity analysis, and the balancing test with mitigation. Built on EDPB Guidelines 1/2024, Opinion 28/2024 (AI models), CNIL guidance (June 2025), ICO/DUA Act 2025, key CJEU judgments, and DPA positions from DE/FR/NL/AT/IT/ES/UK. Includes specialised modules for AI/ML, marketing, fraud prevention, children's data, employee monitoring, ePrivacy overlap, and cross-border, plus a dedicated Right to Object (Art. 21) response mode and structured LIA output. Use this skill whenever the user mentions GDPR Art. 6(1)(f), legitimate interest, the LIA or three-step test, EDPB/DPA guidance, AI training data lawfulness, web scraping legality, direct marketing or fraud prevention legal basis, employee monitoring, the right to object, or asks for a balancing test — even if they don't say \"LIA\" explicitly.",
@@ -1142,6 +1407,13 @@
       "strict": false
     },
     {
+      "name": "privacy-legal-anthropic",
+      "source": "./plugins/privacy-legal-anthropic",
+      "description": "Triages processing activities, generates PIAs, reviews DPAs as controller or processor, drafts DSAR responses within statutory timelines, and monitors policy drift against practice.",
+      "category": "Data Protection",
+      "strict": false
+    },
+    {
       "name": "privacy-notice-generator-oliver-schmidt-prietz",
       "source": "./",
       "description": "Draft GDPR-compliant privacy notices as .docx for any EU/EEA jurisdiction and audience. Supports five notice types (Website/App, Applicant, Employee, Business Partner, B2C Customer) across DE, FR, AT, IT, ES, NL, BE, IE, and UK GDPR. Covers Art. 13/14 disclosures, AI Act transparency, cookie policies, multi-language support, DPIA indicators, and post-generation compliance checklists.",
@@ -1189,6 +1461,21 @@
       "strict": false
     },
     {
+      "name": "saudi-pdpl-mohammed-alawaji",
+      "source": "./",
+      "description": "Works with Saudi Arabia's Personal Data Protection Law (PDPL) and its Implementing Regulation, in Arabic or English, in five modes: records of processing (Art. 33 fields, legal basis, processors and transfers); impact assessment (Art. 25 trigger screen, risk register, measures and residual risk); breach triage (harm test, the 72-hour deadline for notifying SDAIA, sector regulators' deadlines, draft notices); transfers outside the Kingdom (Law Art. 29 and the Transfer Regulation, condition by condition); and data subject requests (the right, the deadline, limits and a draft response). Replaces the separate records of processing, breach triage and impact assessment skills. Every output is a draft for review by a qualified person, not legal advice; the skill does not certify compliance. Maintained by Goava (goava.sa), licensed under CC BY 4.0. Independent: not affiliated with or endorsed by SDAIA. Source and updates: https://github.com/GoavaTech/ndi-pdpl-skills",
+      "category": "Data Protection",
+      "skills": ["./skills/saudi-pdpl-mohammed-alawaji"],
+      "strict": false
+    },
+    {
+      "name": "tietosuoja-aku-nikkola",
+      "source": "./plugins/tietosuoja-aku-nikkola",
+      "description": "Henkilötietojen käsittelyn tietosuoja EU:n tietosuoja-asetuksen (2016/679) ja tietosuojalain (1050/2018) mukaan: käsittelyn arviointi ja DPIA, tietosuojaseloste ja seloste käsittelytoimista sekä rekisteröidyn tietopyyntöihin vastaaminen.",
+      "category": "Data Protection",
+      "strict": false
+    },
+    {
       "name": "transfer-impact-assessment-tia-oliver-schmidt-prietz",
       "source": "./",
       "description": "GDPR Transfer Impact Assessment for Chapter V transfers under the EDPB Recommendations 01/2020 six-step methodology, the CNIL TIA Guide (January 2025), and EDPB essential guarantees. Handles transfer qualification, Art. 45 adequacy fast-tracks, Art. 46 full assessments with country profiles for 12 jurisdictions, and balanced Art. 49 derogation analysis. Outputs a Markdown report, a .docx formal TIA, and a JSON delta for RoPA interchange.",
@@ -1199,6 +1486,22 @@
       "license": "AGPL-3.0",
       "category": "Data Protection",
       "skills": ["./skills/transfer-impact-assessment-tia-oliver-schmidt-prietz"],
+      "strict": false
+    },
+    {
+      "name": "uk-dsar-response-lylian-meira",
+      "source": "./",
+      "description": "A practical guide for UK legal, privacy and HR teams handling subject access requests under the UK GDPR and Data Protection Act 2018, as amended by the Data (Use and Access) Act 2025. Helps calculate deadlines, confirm identity and scope, plan proportionate searches, assess exemptions and redactions, and check a draft response for completeness.",
+      "category": "Data Protection",
+      "skills": ["./skills/uk-dsar-response-lylian-meira"],
+      "strict": false
+    },
+    {
+      "name": "us-state-privacy-navigator-zachary-brenner",
+      "source": "./",
+      "description": "A legal research and workflow resource for attorneys and privacy professionals analyzing US state consumer privacy laws. Supports applicability triage, multi-state gap analysis, consumer-rights request routing, remediation planning, and drafting privacy notices, with state citations and federal-sectoral overlays. Produces analysis and drafts for counsel review, not legal advice.",
+      "category": "Data Protection",
+      "skills": ["./skills/us-state-privacy-navigator-zachary-brenner"],
       "strict": false
     },
     {
@@ -1244,11 +1547,35 @@
       "strict": false
     },
     {
+      "name": "compare-documents-mikeoss",
+      "source": "./",
+      "description": "Compares any number of uploaded legal or business documents in a structured Markdown table, highlighting key similarities, differences, risks, and follow-up points for legal and business reviewers. Includes available clause or page citations and a concise summary of key takeaways.",
+      "category": "Document Tools",
+      "skills": ["./skills/compare-documents-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "defensive-document-review-elijah-stone",
+      "source": "./",
+      "description": "Collects, reviews and produces your own client's documents in response to discovery: legal hold and collection plan, responsiveness coding against each request, privilege review and log, quality control, and a Bates-numbered production. Use when a client must respond to requests for production or needs a privilege log. Does not mine the other side's production for hot documents; use offensive-document-review for that.",
+      "category": "Document Tools",
+      "skills": ["./skills/defensive-document-review-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "docx-operational-integrity-check-adrian-lerer",
       "source": "./",
       "description": "Reviews whether an AI-assisted Word or DOCX workflow preserves the original, tracked changes, comments, numbering, sections, edit identity, document structure, save/verify cycles, and professional review. Use before relying on a DOCX that an AI tool read, edited, redlined, reformatted, or generated. Do not use as a legal review of the document's substance or as proof that every rendering defect was detected.",
       "category": "Document Tools",
       "skills": ["./skills/docx-operational-integrity-check-adrian-lerer"],
+      "strict": false
+    },
+    {
+      "name": "excel-editor-manus",
+      "source": "./",
+      "description": "Professional Excel spreadsheet creation with a focus on aesthetics and data analysis. Use when creating spreadsheets for organizing, analyzing, and presenting structured data in a clear and professional format.",
+      "category": "Document Tools",
+      "skills": ["./skills/excel-editor-manus"],
       "strict": false
     },
     {
@@ -1265,6 +1592,22 @@
       "strict": false
     },
     {
+      "name": "extract-key-terms-mikeoss",
+      "source": "./",
+      "description": "Extracts key legal, commercial, and operational terms from uploaded documents into a concise Markdown table for lawyers, legal teams, and transaction professionals. Includes source locations and notes on ambiguity, missing information, conflicts, and material gaps.",
+      "category": "Document Tools",
+      "skills": ["./skills/extract-key-terms-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "offensive-document-review-elijah-stone",
+      "source": "./",
+      "description": "Helps litigators review an opposing party’s document production by auditing completeness, prioritizing hot and adverse documents, spotting missing evidence, new parties, and emerging claims, and organizing findings for deficiency letters and depositions. Maintains a portable index across production volumes; findings are leads for attorney review, not legal conclusions.",
+      "category": "Document Tools",
+      "skills": ["./skills/offensive-document-review-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "outlook-malik-taiar",
       "source": "./",
       "description": "Read, search, and download emails and attachments from Microsoft Outlook via OAuth2. Use when the user asks to check, read, or fetch emails, search by keyword or sender, download attachments, or chain email content into other skills.",
@@ -1275,6 +1618,22 @@
       "license": "AGPL-3.0",
       "category": "Document Tools",
       "skills": ["./skills/outlook-malik-taiar"],
+      "strict": false
+    },
+    {
+      "name": "pdf-editor-anthropic",
+      "source": "./",
+      "description": "Toolkit for comprehensive PDF manipulation, including extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. Use to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+      "category": "Document Tools",
+      "skills": ["./skills/pdf-editor-anthropic"],
+      "strict": false
+    },
+    {
+      "name": "pdf-editor-moonshot-ai",
+      "source": "./",
+      "description": "Professional PDF solution. Create PDFs using HTML+Paged.js (academic papers, reports, documents). Process existing PDFs using Python (read, extract, merge, split, fill forms). Supports KaTeX math formulas, Mermaid diagrams, three-line tables, citations, and other academic elements. Also use this skill when user explicitly requests LaTeX (.tex) or native LaTeX compilation.",
+      "category": "Document Tools",
+      "skills": ["./skills/pdf-editor-moonshot-ai"],
       "strict": false
     },
     {
@@ -1291,11 +1650,27 @@
       "strict": false
     },
     {
+      "name": "powerpoint-editor-anthropic",
+      "source": "./",
+      "description": "Toolkit for comprehensive presentation creation, editing, and analysis. Use to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
+      "category": "Document Tools",
+      "skills": ["./skills/powerpoint-editor-anthropic"],
+      "strict": false
+    },
+    {
       "name": "tabellion-christophe-quezel-ambrunaz",
       "source": "./",
       "description": "Tabellion transforme l'une de vos trames (contrat, statuts, assignation, conclusions, courrier type…), au format .docx ou .odt, en un formulaire qui s'ouvre dans votre navigateur. Claude analyse la trame, en repère les éléments variables ou calculs et vous soumet chaque choix : clauses optionnelles, rédactions alternatives, listes de parties ou de pièces, accords, montants et dates en lettres, numérotation, calculs dont vous validez la règle. Le formulaire produit ensuite le document complété, dans le format de la trame et sans IA : il fonctionne hors ligne, rien ne quitte votre poste, et la même saisie donne le même acte. Il se partage comme un fichier au sein d'un cabinet. Les données du dossier sont enregistrées dans un fichier .json réutilisable d'un formulaire à l'autre : les associés saisis pour des statuts peuvent alimenter une assignation. Transmettez une trame anonymisée ; Claude Opus est conseillé.",
       "category": "Document Tools",
       "skills": ["./skills/tabellion-christophe-quezel-ambrunaz"],
+      "strict": false
+    },
+    {
+      "name": "word-editor-anthropic",
+      "source": "./",
+      "description": "Toolkit for comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
+      "category": "Document Tools",
+      "skills": ["./skills/word-editor-anthropic"],
       "strict": false
     },
     {
@@ -1346,11 +1721,26 @@
       "strict": false
     },
     {
+      "name": "employment-agreement-review-mikeoss",
+      "source": "./",
+      "description": "Reviews uploaded employment agreements from the perspective of the user’s represented party (employer or employee). Identifies material legal, commercial, operational, and drafting issues, then presents risk-rated findings and recommended changes in a concise table with clause references.",
+      "category": "Employment Law",
+      "skills": ["./skills/employment-agreement-review-mikeoss"],
+      "strict": false
+    },
+    {
       "name": "employment-law-research-yue-deng-wu",
       "source": "./",
       "description": "This Skill creates a research brief for an area of US employment law. The brief can address a specific question or be a multi-state survey. It'll include citations to primary sources (e.g. statutes, rule, government guidance), and reputable secondary sources like client alerts and multi-state surveys from top law firms and articles from legal publications (e.g. National Law Review).",
       "category": "Employment Law",
       "skills": ["./skills/employment-law-research-yue-deng-wu"],
+      "strict": false
+    },
+    {
+      "name": "employment-legal-anthropic",
+      "source": "./plugins/employment-legal-anthropic",
+      "description": "Reviews hires and terminations for jurisdiction-specific risk flags, classifies workers against the controlling state test, tracks leave deadlines before they're missed, runs internal investigations, and drafts policies with state supplements where the law differs.",
+      "category": "Employment Law",
       "strict": false
     },
     {
@@ -1406,6 +1796,21 @@
       "strict": false
     },
     {
+      "name": "texas-workers-compensation-elijah-stone",
+      "source": "./",
+      "description": "Answers Texas workers' compensation questions from the bundled Labor Code Title 5 and Division of Workers' Compensation rules: notice and claim deadlines, benefits, dispute resolution, subscriber and nonsubscriber employers, and the exclusive-remedy bar. Use for any Texas workers' comp or on-the-job injury question, even when the Act is not named. Texas only; does not cover federal programs such as FECA or the Longshore Act.",
+      "category": "Employment Law",
+      "skills": ["./skills/texas-workers-compensation-elijah-stone"],
+      "strict": false
+    },
+    {
+      "name": "tyooikeus-aku-nikkola",
+      "source": "./plugins/tyooikeus-aku-nikkola",
+      "description": "Suomen työoikeus: työsopimuksen laatiminen ja tarkistus (työsopimuslaki 55/2001), työsuhteen päättämisen perusteen ja menettelyn arviointi sekä yhteistoiminta ja muutosneuvottelut (yhteistoimintalaki 1333/2021). Pakottavan lainsäädännön ja työehtosopimusten ehdoilla.",
+      "category": "Employment Law",
+      "strict": false
+    },
+    {
       "name": "unfair-dismissal-screener-andrew-bird",
       "source": "./",
       "description": "Screens a dismissal — proposed or already done — against the unfair dismissal framework for England & Wales, and shows where it is exposed. Structures the qualifying-service question, the automatically-unfair categories (no qualifying period), and a Burchell / Polkey / band-of-reasonable-responses analysis for a solicitor to verify — it does not determine fairness. Surfaces specific procedural risks. Use when the user says 'is this unfair', 'screen this dismissal', 'ordinary unfair dismissal', 'automatic unfair dismissal', or wants a structured fairness review before or after dismissal.",
@@ -1435,6 +1840,13 @@
       "strict": false
     },
     {
+      "name": "ymparisto-ja-kaavoitus-aku-nikkola",
+      "source": "./plugins/ymparisto-ja-kaavoitus-aku-nikkola",
+      "description": "Suomen ympäristö- ja kaavoitusoikeus: ympäristöluvat ja valvonta (YSL 527/2014), kaavoitus ja rakentaminen uuden rakentamislain (751/2023) ja alueidenkäyttölain mukaan sekä ympäristövastuut transaktioissa. Huomioi 2026 aluehallintouudistuksen (Lupa- ja valvontavirasto).",
+      "category": "Environmental Law",
+      "strict": false
+    },
+    {
       "name": "connecticut-divorce-planner-stephane-boghossian",
       "source": "./",
       "description": "Claude skill that turns Claude into a Connecticut-specific divorce planner — nine operating modes from pre-flight intake to post-judgment modification, modeled on Untangle.us's feature surface and grounded in C.G.S. Title 46b, Practice Book Chapter 25, and the 2026-08-01 CCSG schedule. Covers eligibility triage (nonadversarial under § 46b-44a vs standard), financial affidavit (JD-FM-6), child support (JD-FM-220 / CCSG-1 / 1A), alimony (§ 46b-82 fourteen factors), parenting plan (with GAL/AMC escalation under JD-FM-224), settlement agreement (JD-FM-172, TCJA-aware), filing packet (marshal 12-day rule, $360 + $50 fees, JD-FM-75 waiver), and post-judgment motion practice. Hard UPL gate: refuses non-CT, domestic violence (refers CTCADV 1-888-774-2900), hidden assets, courtroom advocacy. Heppner-aware: AI prompts are not privileged. First family-law skill in the Lawvable registry.",
@@ -1461,6 +1873,13 @@
       "strict": false
     },
     {
+      "name": "perhe-ja-perinto-aku-nikkola",
+      "source": "./plugins/perhe-ja-perinto-aku-nikkola",
+      "description": "Suomen perhe- ja perintöoikeus: avioliitto, avioehto ja ositus (avioliittolaki 234/1929), avopuolison asema (26/2011), lapsen huolto, tapaaminen ja elatus (361/1983 ja 704/1975), perintö, testamentti ja perinnönjako (perintökaari 40/1965) sekä edunvalvonta ja edunvalvontavaltuutus (442/1999 ja 648/2007).",
+      "category": "Family Law",
+      "strict": false
+    },
+    {
       "name": "hipaa-compliance-tanaji-hemant-naik",
       "source": "./",
       "description": "Expert HIPAA compliance assistant for healthcare and software contexts. Use this skill whenever the user mentions HIPAA, PHI (Protected Health Information), ePHI, covered entities, business associates, healthcare data privacy, medical records, health information security, BAA (Business Associate Agreements), or any compliance review involving patient data. Also trigger for requests to draft privacy notices, HIPAA policies, consent forms, security risk assessments, or breach notification letters. Use for developers building healthcare software who need technical safeguard guidance (encryption, access controls, audit logs), compliance officers reviewing documents or procedures.",
@@ -1474,6 +1893,42 @@
       "description": "Expertise complète en droit français des étrangers, de l'asile et de la nationalité — entrée et visas, séjour (CESEDA livre IV, AES, étranger malade, regroupement familial, métiers en tension), éloignement et contentieux (OQTF, IRTF, rétention, référés, TA/CAA/CE), asile (OFPRA, CNDA, Dublin, CMA/ADA), nationalité et droits sociaux des étrangers (AME, PUMa, RSA, AAH, ASPA). Interroge en priorité trois connecteurs MCP complémentaires — OpenLegi (textes, jurisprudence administrative), LibreJustice (recherche sémantique tous ordres) et Legal Data Hunter (rétention/JLD, graphe de citations, statut de validité) — puis les sources officielles (Légifrance, ANEF, OFPRA, CNDA) et la doctrine associative (GISTI, Cimade, ADDE, Comede, Anafé). Déclencher dès qu'une question porte sur un étranger en France, même sans vocabulaire juridique — « papier de la préfecture », « récépissé périmé », « la CAF refuse le RSA » — et pour toute consultation, recours, note ou vérification de références dans ces matières.",
       "category": "Immigration Law",
       "skills": ["./skills/droit-etrangers-asile-el-ouertani-faouzi"],
+      "strict": false
+    },
+    {
+      "name": "droit-etrangers-social-el-ouertani-faouzi",
+      "source": "./plugins/droit-etrangers-social-el-ouertani-faouzi",
+      "description": "Assistant juridique français en droit des étrangers et de l'asile, articulé avec le droit social, le droit du travail, les accords bilatéraux et le droit UE. Treize skills (jurisprudence, contentieux du séjour/OQTF, admission exceptionnelle, autorisation de travail, visas/RAPO, accords bilatéraux, droit UE, handicap, anonymisation, Word) et quatre sous-agents pour les tâches volumineuses. Méthode chercher-trouver-lire-vérifier-citer : aucune référence non vérifiée dans la session.",
+      "category": "Immigration Law",
+      "strict": false
+    },
+    {
+      "name": "jurisprudence-recherche-analyse-comparaison-el-ouertani-faouzi",
+      "source": "./",
+      "description": "Outil pour juristes : recherche jurisprudentielle et normative fiable, rigueur de citation totale. Spécialisé en droit des étrangers/asile, avec articulations vers droit du travail, droit social et droit européen de la matière, et capacité de comparaison entre pays — mais entièrement capable, même rigueur, sur toute autre branche du droit français/européen (civil, commercial, administratif, pénal...) : la spécialisation enrichit, elle ne limite pas. Couvre jurisprudence (Cass., CE, CAA, TA, CNDA, Cons. constit., CNIL, CEDH, CJUE), normes (codes français à toute date, droit UE, traités, accords bilatéraux, 59 droits étrangers, BOFiP, conventions collectives), fiche d'arrêt, analyse approfondie, comparaison, analyse contradictoire sur demande. Pour la pleine capacité, installer les MCP associés (LibreJustice, OpenLegi, Moonlit) — voir Prérequis. Actif sur \\\"résume cet arrêt\\\", \\\"que dit l'article X\\\", \\\"compare ces arrêts\\\", \\\"analyse contradictoire\\\", et toute question de droit.",
+      "category": "Immigration Law",
+      "skills": ["./skills/jurisprudence-recherche-analyse-comparaison-el-ouertani-faouzi"],
+      "strict": false
+    },
+    {
+      "name": "ulkomaalaisoikeus-aku-nikkola",
+      "source": "./plugins/ulkomaalaisoikeus-aku-nikkola",
+      "description": "Suomen ulkomaalaisoikeus työnantajan ja avustajan näkökulmasta: työperusteiset oleskeluluvat (ulkomaalaislaki 301/2004), työnantajan velvollisuudet ja seuraamukset sekä EU-kansalaisen, perheenjäsenen ja pysyvän oleskelun kysymykset kansalaisuuteen asti.",
+      "category": "Immigration Law",
+      "strict": false
+    },
+    {
+      "name": "immateriaalioikeus-aku-nikkola",
+      "source": "./plugins/immateriaalioikeus-aku-nikkola",
+      "description": "Suomen immateriaalioikeus: tavaramerkki ja toiminimi (544/2019 ja 128/1979), tekijänoikeus DSM-uudistuksineen (404/1961) ja liikesalaisuudet (595/2018) — rekisteröinti, loukkausarvio, lisensointi ja suojastrategia.",
+      "category": "Intellectual Property",
+      "strict": false
+    },
+    {
+      "name": "ip-legal-anthropic",
+      "source": "./plugins/ip-legal-anthropic",
+      "description": "Runs first-pass trademark clearance and freedom-to-operate triage, screens invention disclosures for initial patentability, drafts and triages cease-and-desist letters and DMCA takedowns (send and respond), checks open source compliance, reviews IP clauses, and tracks registrations and renewal deadlines.",
+      "category": "Intellectual Property",
       "strict": false
     },
     {
@@ -1685,6 +2140,22 @@
       "strict": false
     },
     {
+      "name": "5wh-matei-clej",
+      "source": "./",
+      "description": "A reference gate for pleadings. Every person, event, document, place, decision and characterisation must have its WHO, WHAT, WHEN, WHERE, WHY and HOW clear on the face of the document: stated in that sentence, or introduced in full earlier. A later definition does not cure an earlier use, and nothing may depend on material the reader is expected to have read elsewhere. A bundle reference is a pin, never the content. A standard-library Python locator reads a .docx, .md or .txt paragraph by paragraph and flags unanchored first mentions, capitalised terms used before definition, pronoun openers, \"the said / the above\", relative time with no date, passives with no agent, knowledge with no source, characterisations with no reason or authority, and reliance on outside material. The agent then reads every paragraph and gives every flag a disposition: filled from a named source, a visible [5WH: …] marker for the lawyer, or a false flag with its reason. It never invents a date, actor or place.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/5wh-matei-clej"],
+      "strict": false
+    },
+    {
+      "name": "affidavit-evidence-document-review-fehintoluwa-ogunbowale",
+      "source": "./",
+      "description": "Reviews affidavit evidence prepared in support of a motion on notice and written address under Nigerian law. Checks each paragraph of the affidavit against section 115 of the Evidence Act 2011 (as amended). Flags paragraphs that contain objection, prayer, legal argument, conclusion or other extraneous matter. Explains the consequence of retaining paragraphs that violate Section 115 and suggests other wording. Use this skill whenever the user asks to review, vet, check, proof-read or make watertight an affidavit, counter-affidavit and further affidavit.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/affidavit-evidence-document-review-fehintoluwa-ogunbowale"],
+      "strict": false
+    },
+    {
       "name": "canned-response-generator-anthropic",
       "source": "./",
       "description": "Generate templated responses for common legal inquiries and identify when situations require individualized attention. Use when responding to routine legal questions — data subject requests, vendor inquiries, NDA requests, discovery holds — or when managing response templates.",
@@ -1708,6 +2179,22 @@
       "license": "AGPL-3.0",
       "category": "Legal Drafting",
       "skills": ["./skills/client-explanation-translator-larissa-meredith-flister"],
+      "strict": false
+    },
+    {
+      "name": "deslop-plain-english-legal-writing-eli-fayerman",
+      "source": "./",
+      "description": "Audits and rewrites legal writing, professional documentation, and general text to follow plain English principles. Translates archaic legalese and eliminates verbose \"AI slop\" by enforcing active voice, subject-verb proximity, and concise phrasing (inspired by Bryan Garner, the SEC Plain English Handbook, Federal Guidelines, state mandates, and the ABA Style Sheet) while strictly preserving substantive legal terms of art.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/deslop-plain-english-legal-writing-eli-fayerman"],
+      "strict": false
+    },
+    {
+      "name": "draft-from-template-mikeoss",
+      "source": "./",
+      "description": "Creates a completed copy of an uploaded legal template using the user’s instructions and supporting materials, while preserving the original file and its format, structure, and styling. Designed for legal and transactional drafting; asks for essential missing information or leaves clear placeholders rather than inventing facts.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/draft-from-template-mikeoss"],
       "strict": false
     },
     {
@@ -1745,6 +2232,14 @@
       "strict": false
     },
     {
+      "name": "exemplar-drafting-elijah-stone",
+      "source": "./",
+      "description": "Drafts pleadings and motions from vetted exemplars: finds filings of the same type that actually succeeded, extracts their structure and authorities, tailors the draft to the assigned judge, builds a compliant shell, drafts from the matter's own facts, then audits every fact and citation. Use when asked to draft, outline or plan a complaint, petition, motion, response or brief. Never invents facts and never pays for documents. Does not draft discovery requests; use written-discovery for those.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/exemplar-drafting-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "humaniseur-juridique-gary-haas",
       "source": "./",
       "description": "Les LLM écrivent du juridique qui ressemble à du juridique sans en être. Formules creuses, attributions vagues, hedging systématique, latin décoratif : un praticien repère ces tics en trois lignes. Un juge aussi. Ce skill scanne 17 patterns typiques de l'écriture IA appliquée au droit français (conclusions, consultations, notes, mails, actes) et réécrit chaque passage pour retrouver le ton d'un avocat qui argumente, pas d'un modèle qui rédige. Le résultat : un texte engagé, précis, avec des références sourcées et une position claire. Pas un texte neutre qui \"reste à disposition pour tout complément\".",
@@ -1755,6 +2250,20 @@
       "license": "MIT",
       "category": "Legal Drafting",
       "skills": ["./skills/humaniseur-juridique-gary-haas"],
+      "strict": false
+    },
+    {
+      "name": "lainvalmistelu-aku-nikkola",
+      "source": "./plugins/lainvalmistelu-aku-nikkola",
+      "description": "Säädösvalmistelun apuri: Lainkirjoittajan opas (säädösten rakenne, kieli, viittaaminen, johtolause), hallituksen esitysten laatimisohjeet (HELO), lainvalmistelun prosessiopas ja lakikielen merkit ja taivutusmuodot.",
+      "category": "Legal Drafting",
+      "strict": false
+    },
+    {
+      "name": "lausunnot-aku-nikkola",
+      "source": "./plugins/lausunnot-aku-nikkola",
+      "description": "Lausunnon laatiminen lakiuudistuksiin ja lakiluonnoksiin: lakiehdotuksen analyysi, vaikutusarviointi lausunnonantajan näkökulmasta, muiden lausuntojen tiivistäminen ja perustellun lausunnon kirjoittaminen. Soveltuu kunnille, kuntayhtymille, virastoille, järjestöille ja yrityksille.",
+      "category": "Legal Drafting",
       "strict": false
     },
     {
@@ -1784,6 +2293,22 @@
       "strict": false
     },
     {
+      "name": "legal-in-the-moment-adrian-lerer",
+      "source": "./",
+      "description": "Helps responsible lawyers draft concise, grounded responses for client messages, courtroom objections, negotiations, and WhatsApp. Separates recipient-ready text from counsel’s private support, flags missing verification, and avoids unauthorized commitments. A candidate workflow—not a substitute for legal research, professional review, or approval to send.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/legal-in-the-moment-adrian-lerer"],
+      "strict": false
+    },
+    {
+      "name": "legal-translation-arjun-singh-chouhan",
+      "source": "./",
+      "description": "Creates draft translations of legal documents and text across languages, with attention to legal terminology, document structure, and jurisdictional differences. Designed for bilingual lawyers, qualified legal translators, in-house counsel, and paralegals to review and finalize; not for certified translations or legal advice.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/legal-translation-arjun-singh-chouhan"],
+      "strict": false
+    },
+    {
       "name": "normalisation-juridique-christophe-quezel-ambrunaz",
       "source": "./",
       "description": "La compétence Normalisation juridique FR nettoie un document Word rédigé en français juridique. Elle distingue deux régimes : les corrections déterministes (apostrophes courbes, guillemets français, espaces insécables, insécables des références — art. 1240, n° 21-12.345, 50 % —, ordinaux 1ère → 1re, ligatures œ, la loi dispose et non stipule, anglicismes-calques), appliquées directement ; et les réécritures de jugement (virgule avant « et », ternaires creux, formules emphatiques, harmonisations), posées en révisions Word soumises à votre acceptation. Chaque changement est consigné et restitué en tableau récapitulatif : on revient en arrière mot à mot — « défais 3, 7-10 ». La normalisation des citations reste purement formelle. Fonctionne en Cowork ou sur fichier Word.",
@@ -1810,6 +2335,14 @@
       "strict": false
     },
     {
+      "name": "question-tree-matei-clej",
+      "source": "./",
+      "description": "A question-driven drafting tool for lawyers preparing pleadings, arguments, advice, and substantial letters. Builds and recursively tests a sourced question tree before prose is written, then uses a lawyer-reviewed document plan to draft in answer-first order. Includes draft and tutor modes and a standard-library Python store with integrity checks, staleness tracking, and byte-exact approval.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/question-tree-matei-clej"],
+      "strict": false
+    },
+    {
       "name": "relecteur-christophe-quezel-ambrunaz",
       "source": "./",
       "description": "Optimise Claude pour la relecture des textes en français, qu'ils soient littéraires, techniques, professionnels... Vérification de la grammaire, de l'orthographe, traque des barbarismes, suggestions de modifications stylistiques.",
@@ -1823,6 +2356,22 @@
       "strict": false
     },
     {
+      "name": "settlement-demand-package-elijah-stone",
+      "source": "./",
+      "description": "Drafts Texas pre-suit demands and the evidence package behind them: Stowers policy-limits demands on third-party injury and death claims, and Insurance Code Chapter 542A notices that double as first-party demands, with deadlines, releases, lien disclosure and proof of delivery. Use when a demand, pre-suit notice or settlement package is drafted, priced, sent, or attacked as defective. Does not plead the lawsuit; use texas-civil-litigation for that.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/settlement-demand-package-elijah-stone"],
+      "strict": false
+    },
+    {
+      "name": "style-and-citation-elijah-stone",
+      "source": "./",
+      "description": "Applies a litigation house style to court filings and correspondence: a named Word style on every paragraph (with a pleading template, a .docx generator module and an audit script), Bluebook citation form with Texas Greenbook conventions, and format and length rules for Texas state courts and the Northern and Eastern Districts of Texas. Use when formatting, style-checking or cite-checking a document, generating a .docx, or answering citation-form or page-limit questions. Checks form, not whether a case is good law; use cite-verify for that.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/style-and-citation-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "tabular-review-antoine-louis",
       "source": "./",
       "description": "Guide to analyze multiple documents (PDF, DOCX) against user-defined columns and produce a structured Excel output with citations. Use when the user wants to: (1) Extract specific information from multiple documents into a table, (2) Compare clauses or provisions across contracts, (3) Create a document review matrix with source citations.",
@@ -1833,6 +2382,22 @@
       "license": "AGPL-3.0",
       "category": "Legal Drafting",
       "skills": ["./skills/tabular-review-antoine-louis"],
+      "strict": false
+    },
+    {
+      "name": "texas-federal-civil-litigation-elijah-stone",
+      "source": "./",
+      "description": "Answers civil procedure questions for the Northern and Eastern Districts of Texas from the bundled federal rules, local rules and Fifth Circuit pattern jury instructions, and drafts federal complaints, subpoenas and protective orders, including a .docx complaint generator. Use for FRCP or FRE questions, NDTX or EDTX local rules, removal, scheduling, or federal pleading in Texas. Federal court only; for Texas state court use texas-civil-litigation, and for discovery requests use written-discovery.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/texas-federal-civil-litigation-elijah-stone"],
+      "strict": false
+    },
+    {
+      "name": "written-discovery-elijah-stone",
+      "source": "./",
+      "description": "Drafts and answers written discovery in federal civil cases in the Northern and Eastern Districts of Texas: interrogatories, requests for production and requests for admission, with specific objections, Rule 34 withholding statements, client verifications, deficiency letters, and the local-rule conference before any motion. Use when serving, answering or challenging written discovery. Does not review documents for production; use defensive-document-review or offensive-document-review for that.",
+      "category": "Legal Drafting",
+      "skills": ["./skills/written-discovery-elijah-stone"],
       "strict": false
     },
     {
@@ -1854,6 +2419,22 @@
       "license": "Apache-2.0",
       "category": "Legal Education",
       "skills": ["./skills/case-briefer-seth-chandler"],
+      "strict": false
+    },
+    {
+      "name": "docteurs-univ-droit-meta-doctrinal-org",
+      "source": "./",
+      "description": "Recherche de fiches individuelles dans l'annuaire \"Docteurs en droit\" du Portail Universitaire du Droit (univ-droit.fr/annuaire-des-docteurs-en-droit). Utiliser ce skill dès que l'utilisateur demande de chercher, vérifier ou retrouver un docteur en droit (titulaire d'un doctorat, non enseignant-chercheur en poste) sur univ-droit.fr, que ce soit pour trouver le sujet et la date de sa thèse, son directeur de thèse, son établissement, sa bibliographie, ou pour vérifier l'orthographe d'un nom, même si l'URL exacte de la fiche n'est pas connue à l'avance.",
+      "category": "Legal Education",
+      "skills": ["./skills/docteurs-univ-droit-meta-doctrinal-org"],
+      "strict": false
+    },
+    {
+      "name": "enseignants-chercheurs-univ-droit-meta-doctrinal-org",
+      "source": "./",
+      "description": "Recherche de fiches individuelles dans l'annuaire \"Enseignants-chercheurs\" du Portail Universitaire du Droit (univ-droit.fr/universitaires). Utiliser ce skill dès que l'utilisateur demande de chercher, vérifier ou retrouver un enseignant-chercheur — professeur, professeur junior, maître de conférences, PRAG, directeur/chargé de recherche, professeur associé — sur univ-droit.fr, que ce soit pour trouver sa fonction, son université de rattachement, sa bibliographie, son laboratoire, ou pour vérifier l'orthographe d'un nom, même si l'URL exacte de la fiche n'est pas connue à l'avance.",
+      "category": "Legal Education",
+      "skills": ["./skills/enseignants-chercheurs-univ-droit-meta-doctrinal-org"],
       "strict": false
     },
     {
@@ -1881,6 +2462,13 @@
       "strict": false
     },
     {
+      "name": "law-student-anthropic",
+      "source": "./plugins/law-student-anthropic",
+      "description": "Drills Socratically, briefs cases, builds outlines, runs bar prep sessions tuned to your jurisdiction, grades IRAC practice, and plans the study schedule — without ever writing it for you.",
+      "category": "Legal Education",
+      "strict": false
+    },
+    {
       "name": "legal-ai-simulator-patrick-munro",
       "source": "./",
       "description": "Framework for demonstrating AI capabilities in legal contexts. Provides detailed personas across tenant law, business contracts, startup disputes, employment claims, and consumer protection with progressive complexity scenarios. Use when: (1) Demonstrating AI-powered legal triage or intake systems, (2) Showcasing responsible AI-assisted client interactions, (3) Training staff on appropriate AI use in legal contexts, (4) Creating realistic scenarios for legal tech presentations, (5) Developing educational materials about AI in legal services, or (6) Testing AI-powered legal information systems in controlled environments.",
@@ -1891,6 +2479,13 @@
       "license": "AGPL-3.0",
       "category": "Legal Education",
       "skills": ["./skills/legal-ai-simulator-patrick-munro"],
+      "strict": false
+    },
+    {
+      "name": "legal-clinic-anthropic",
+      "source": "./plugins/legal-clinic-anthropic",
+      "description": "Sets up the clinic, onboards students, runs structured intake, tracks deadlines with malpractice-aware caution, and hands off cases at semester end — built within ABA Formal Op. 512.",
+      "category": "Legal Education",
       "strict": false
     },
     {
@@ -1912,6 +2507,13 @@
       "description": "Assistant académique pour enseignants-chercheurs en droit. Six tâches : (1) recherche juridique approfondie avec accent doctrinal, (2) relecture de documents avec vérification des références, commentaires Word, détection d'indices de plagiat/IA et cohérence argumentative, (3) création de sujets et corrigés d'exercices juridiques universitaires, (4) mise à jour de cours, ouvrages et documents juridiques, (5) création de cours avec support docx et PPTX, (6) préparation de fiches de TD.",
       "category": "Legal Education",
       "skills": ["./skills/mandarinat-christophe-quezel-ambrunaz"],
+      "strict": false
+    },
+    {
+      "name": "mediation-competition-toolkit-seth-chandler",
+      "source": "./plugins/mediation-competition-toolkit-seth-chandler",
+      "description": "Creates and validates original commercial mediation competition problems for legal education and advocacy training. Use the generator to turn a topic or dispute sketch into general information, confidential packets for both sides, an author-only case model, and validation records. Use the validator to audit completed packets for internal consistency, balanced information asymmetry, credible settlement options, numerical coherence, confidentiality boundaries, and competition readiness. The two skills may be used sequentially or independently. Designed for fictional training problems, not legal advice or real client matters.",
+      "category": "Legal Education",
       "strict": false
     },
     {
@@ -1957,6 +2559,14 @@
       "description": "Edit mathematically, empirically, or technically dense papers for readers outside the author’s specialty, including empirical legal scholarship, law-and-economics models, and legal-technology research. Clarifies terminology, antecedents, study design, and claim–statistic relationships while checking equations, numbers, quotations, and citations against the source. Use to clarify exposition or de-jargonize a technical draft; not to rewrite briefs or doctrinal arguments. Produces an edited draft and audit memo. Full integrity checks and original-format rendering require suitable extraction, code execution, and document tools; otherwise provides proposed edits with verification limits disclosed.",
       "category": "Legal Education",
       "skills": ["./skills/reader-first-technical-edit-seth-chandler"],
+      "strict": false
+    },
+    {
+      "name": "recherche-doctrinale-meta-doctrinal-org",
+      "source": "./",
+      "description": "Recherche et vérification de revues et encyclopédies juridiques francophones via le site public meta-doctrinal.org (Annuaire des revues, 300+ titres ; Annuaire des encyclopédies, ~280 titres — JurisClasseurs, Répertoires, Lamy, Mémentos, etc.). Utiliser ce skill dès qu'un utilisateur demande si une revue ou encyclopédie juridique existe, veut retrouver sa fiche, cherche sa direction scientifique, ses auteurs, son éditeur, ses consignes éditoriales, ou veut comparer/lister des titres par éditeur (Dalloz, LexisNexis, Lamy Liaisons, Éditions Législatives, Lextenso, Lexbase, Éditions Francis Lefebvre, Berger-Levrault). Toujours consulter ce skill avant de répondre de mémoire à ce type de question — meta-doctrinal.org est la source de référence à interroger en direct, même si le titre semble connu.",
+      "category": "Legal Education",
+      "skills": ["./skills/recherche-doctrinale-meta-doctrinal-org"],
       "strict": false
     },
     {
@@ -2096,11 +2706,35 @@
       "strict": false
     },
     {
+      "name": "housing-disrepair-triage-lylian-meira",
+      "source": "./",
+      "description": "Structures a first-stage review of housing disrepair and conditions enquiries in England and Wales for claimant-side lawyers, paralegals and advisers. Checks the applicable legal regime, occupation rights, landlord notice, limitation, defects, likely legal basis and court track, then produces a concise triage note with an outcome, urgent flags and questions still to ask.",
+      "category": "Legal Operations",
+      "skills": ["./skills/housing-disrepair-triage-lylian-meira"],
+      "strict": false
+    },
+    {
+      "name": "in-house-legal-intake-lylian-meira",
+      "source": "./",
+      "description": "Helps in-house legal teams triage incoming business requests consistently. Summarizes the ask, classifies it, rates urgency and risk, identifies missing information, and recommends a handling route, without giving legal advice or making the final decision.",
+      "category": "Legal Operations",
+      "skills": ["./skills/in-house-legal-intake-lylian-meira"],
+      "strict": false
+    },
+    {
       "name": "invoice-review-compliance-scott-margetts",
       "source": "./",
       "description": "Reviews outside counsel invoices against billing guidelines, flags non-compliant entries by category, and produces the documents needed to approve, reduce, reject, and communicate those decisions. Covers the full invoice compliance workflow: line-item review through to formal firm escalation. Works with or without an e-billing platform. Where an e-billing system is in place, LEDES format and UTBMS coding are hard gates. Where there is no e-billing system, invoice submission by email is the channel and UTBMS coding is a best-efforts flag.",
       "category": "Legal Operations",
       "skills": ["./skills/invoice-review-compliance-scott-margetts"],
+      "strict": false
+    },
+    {
+      "name": "large-task-wouter-van-den-berg",
+      "source": "./",
+      "description": "A general skill for larger tasks, not just legal work. LLMs can only hold so much context in a session, so large-task asks the right questions upfront, saves a plan, verifies against sources and hands the task to a new session.",
+      "category": "Legal Operations",
+      "skills": ["./skills/large-task-wouter-van-den-berg"],
       "strict": false
     },
     {
@@ -2122,6 +2756,13 @@
       "license": "AGPL-3.0",
       "category": "Legal Operations",
       "skills": ["./skills/legal-guidance-vault-michael-cremata"],
+      "strict": false
+    },
+    {
+      "name": "legal-project-management-scott-margetts",
+      "source": "./plugins/legal-project-management-scott-margetts",
+      "description": "16 skills encoding legal project management methodology — the operational layer covering the full LPM lifecycle from matter setup through execution, financial management, team coordination, and close. Practice-area agnostic. Works on any legal matter type.",
+      "category": "Legal Operations",
       "strict": false
     },
     {
@@ -2172,6 +2813,14 @@
       "strict": false
     },
     {
+      "name": "medical-records-and-chronology-elijah-stone",
+      "source": "./",
+      "description": "Turns medical records into a verified, causation-focused treatment chronology, a billed, adjusted and paid summary under Texas paid-or-incurred rules, and an admissible records package with business-records and section 18.001 affidavits and their deadlines. Use when ordering, summarizing, auditing or proving up medical records or bills in an injury case. Does not evaluate medical-malpractice merits or Chapter 74 expert reports.",
+      "category": "Legal Operations",
+      "skills": ["./skills/medical-records-and-chronology-elijah-stone"],
+      "strict": false
+    },
+    {
       "name": "meeting-briefing-preparator-anthropic",
       "source": "./",
       "description": "Prepare structured briefings for meetings with legal relevance and track resulting action items. Use when preparing for contract negotiations, board meetings, compliance reviews, or any meeting where legal context, background research, or action tracking is needed.",
@@ -2195,6 +2844,13 @@
       "license": "Apache-2.0",
       "category": "Legal Operations",
       "skills": ["./skills/outside-counsel-billing-and-performance-reviewer-carl-ditzler"],
+      "strict": false
+    },
+    {
+      "name": "outside-counsel-management-scott-margetts",
+      "source": "./plugins/outside-counsel-management-scott-margetts",
+      "description": "8 skills encoding how experienced legal operations managers actually manage outside counsel relationships — the operational methodology that usually lives in spreadsheets, email chains, and the heads of people who've done it before.",
+      "category": "Legal Operations",
       "strict": false
     },
     {
@@ -2329,11 +2985,48 @@
       "strict": false
     },
     {
+      "name": "arretiste-judiciaire-amaury-fouret",
+      "source": "./plugins/arretiste-judiciaire-amaury-fouret",
+      "description": "Ressource pour Claude destinée aux juristes travaillant sur le droit français de l’ordre judiciaire (civil et pénal, hors juridiction administrative). Des serveurs MCP donnent accès à Judilibre et Légifrance ; trois compétences aident à raisonner selon la méthode du jugement civil, retracer l’évolution de la jurisprudence et détecter les divergences entre juridictions.",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
       "name": "assistant-juridique-christophe-quezel-ambrunaz",
       "source": "./",
       "description": "Assistant juridique expert couvrant le droit français, européen (UE et CEDH) et étranger via LegalDataHunter, pour professionnels et chercheurs. Couvre dix tâches : cadrage, recherche juridique, consultation, rédaction d'actes, analyse de pièces, contre-argumentaire, analyse de contrats, veille juridique, vérification de références et harmonisation bibliographique. Règle stricte d'anti-hallucination (Chercher → Trouver → Citer) avec vérification temporelle de chaque texte normatif via OpenLegi. Utilisez cette skill chaque fois que l'utilisateur mentionne du droit français ou européen, demande une recherche juridique, une consultation, la rédaction d'un acte, l'analyse d'un contrat ou d'une pièce, une vérification de citation OpenLegi/HAL/CEDH, ou prépare un dossier de plaidoirie — même sans dire explicitement « assistant juridique ».",
       "category": "Legal Research",
       "skills": ["./skills/assistant-juridique-christophe-quezel-ambrunaz"],
+      "strict": false
+    },
+    {
+      "name": "bettercallclaude-federico-cesconi",
+      "source": "./plugins/bettercallclaude-federico-cesconi",
+      "description": "BGE/ATF/DTF precedent research, case strategy, legal drafting, and citation verification across all 26 Swiss cantons with Anwaltsgeheimnis privacy protection.",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
+      "name": "claim-value-capper-elijah-stone",
+      "source": "./",
+      "description": "Finds the legal ceiling on a Texas claim: every statutory damages cap, governmental and federal immunity limit, exemplary-damages cap and fee restriction that bounds recovery, with a calculator for the CPI-indexed medical-liability cap. Use when asked what a case could be worth at most, whether caps apply, or before a demand or valuation. States what is impossible, not what is likely: it does not value the case.",
+      "category": "Legal Research",
+      "skills": ["./skills/claim-value-capper-elijah-stone"],
+      "strict": false
+    },
+    {
+      "name": "cocounsel-thomson",
+      "source": "./plugins/cocounsel-thomson",
+      "description": "CoCounsel Legal delivers comprehensive Westlaw Deep Research reports with inline, linked citations to Westlaw and Practical Law sources.",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
+      "name": "crash-test-legislatif-allison-fiorentino",
+      "source": "./",
+      "description": "Éprouve des textes normatifs (lois, décrets, amendements, accords collectifs ou clauses) à l’aide de scénarios adverses. Pour les juristes, rédacteurs et chercheurs qui veulent repérer et vérifier les failles, collisions de normes, contournements et risques contentieux, puis tester des réécritures dans un rapport structuré.",
+      "category": "Legal Research",
+      "skills": ["./skills/crash-test-legislatif-allison-fiorentino"],
       "strict": false
     },
     {
@@ -2415,6 +3108,13 @@
       "strict": false
     },
     {
+      "name": "juristi-aku-nikkola",
+      "source": "./plugins/juristi-aku-nikkola",
+      "description": "Läpileikkaava perusta suomalaiseen juridiseen työhön: lakikieli, pykäläviittaukset, suomen kieli, oikeustutkimus (Finlex/oik.ai) ja juridisen asiakirjan tarkistus.",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
       "name": "legal-abduction-grzegorz-skuza",
       "source": "./",
       "description": "Legal Abduction is an AI-assisted workflow for organizing case documents into traceable observations, competing explanations, an evidence matrix, gaps, and tests that could distinguish between hypotheses. Use it when you need a structured, source-linked analysis of a bounded legal or investigative question—not a verdict or a prediction about a person. Install the skill in a compatible AI agent, provide an authorized document set and a clearly scoped question, then follow its guided workflow: the agent extracts and proposes; you review and approve evidence before it informs comparisons and reports. The local tools validate references and preserve an integrity trail. Human judgment remains essential. Legal Abduction does not provide legal advice or determine guilt, credibility, or intent.",
@@ -2436,6 +3136,13 @@
       "strict": false
     },
     {
+      "name": "legal-data-hunter-skills-zacharie-laik",
+      "source": "./plugins/legal-data-hunter-skills-zacharie-laik",
+      "description": "Seven open-source agent skills for legal research with Legal Data Hunter, a worldwide open-source legal database of 86M+ laws, judgments and doctrine documents from 230+ jurisdictions, each linked to its official source. Built for lawyers, by lawyers. Includes legal-research, legal-citations, resolve-citation, cross-border-comparison, multi-issue-memo, legal-risk-assessment and install-legal-data-hunter. Every legal claim comes with a verified link to the official source. Install: npx skills add legaldatahunter/skills. Source: https://github.com/legaldatahunter/skills. Connect the MCP: https://legaldatahunter.com/connect",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
       "name": "multi-jurisdictional-research-zacharie-laik",
       "source": "./",
       "description": "Multi-jurisdictional legal research and risk assessment using the Legal Data Hunter MCP (40+ countries, 13M+ documents). Use when the user asks about law across multiple countries, comparative law, cross-border regulatory analysis, or case law/legislation in any European or other covered jurisdiction. Triggers on jurisdictional comparison, cross-border risk, multi-country compliance, GDPR enforcement across member states, or Legal Data Hunter references. Also handles single non-French jurisdiction research. For French-only law, prefer goodlegal-research.",
@@ -2446,6 +3153,14 @@
       "license": "MIT",
       "category": "Legal Research",
       "skills": ["./skills/multi-jurisdictional-research-zacharie-laik"],
+      "strict": false
+    },
+    {
+      "name": "pacer-cmecf-guide-elijah-stone",
+      "source": "./",
+      "description": "Explains PACER and CM/ECF, the federal courts' records and e-filing systems: account types, fees and caps, multifactor authentication, case-number formats, docket reports, filing redaction rules, court lookup data and the PACER API. Use for any question about federal e-filing, PACER fees or accounts, or finding a federal court's CM/ECF site. Does not cover state e-filing systems such as eFileTexas.",
+      "category": "Legal Research",
+      "skills": ["./skills/pacer-cmecf-guide-elijah-stone"],
       "strict": false
     },
     {
@@ -2470,6 +3185,13 @@
       "strict": false
     },
     {
+      "name": "recherche-juridique-librejustice",
+      "source": "./plugins/recherche-juridique-librejustice",
+      "description": "Le plugin LibreJustice est gratuit et open source. Une commande l'installe dans Claude Code ou Codex, avec le connecteur LibreJustice et sa compétence de recherche juridique. Le connecteur cherche dans ~5,9 millions de décisions de pays européens (France, Suisse, Belgique, Pays-Bas, Luxembourg, Monaco) et africains (Sénégal, Maroc, Tunisie, Mali…), du Canada, de la CEDH, de la CJUE et de l'OHADA, dans ~6,3 millions d'articles lisibles à la date choisie, et dans les journaux officiels de plusieurs pays. La compétence oblige l'assistant à lire une décision en entier avant de la citer, mot pour mot et avec un lien, et à vérifier son sort en appel ou en cassation. Pour un texte, l'assistant établit d'abord la date qui compte dans le litige et cite la version en vigueur à cette date. Chaque juridiction est interrogée dans la langue de ses décisions : français, allemand, néerlandais, anglais ou arabe.",
+      "category": "Legal Research",
+      "strict": false
+    },
+    {
       "name": "recherche-jurisprudence-allison-fiorentino",
       "source": "./",
       "description": "Ce skill donne accès à l'API de judilibre. Vous formulez votre demande en français, il interroge la base Judlibre et renvoie les réponses. Attention le skill ne fonctionne que si des domaines supplémentaires sont utilisés et que l'utilisateur a rentré sa propre clé Judlibre. Ce skill et son auteur n'ont aucun lien avec la Cour de cassation ou Judilibre.",
@@ -2485,7 +3207,7 @@
     {
       "name": "recherche-jurisprudence-librejustice",
       "source": "./",
-      "description": "Gratuit et open source, cette compétence fait chercher, vérifier et citer la jurisprudence francophone et européenne à votre assistant, sur les ~3,9 millions de décisions de LibreJustice. Sa règle première : aucune décision n'entre dans la réponse sans avoir été lue en texte intégral, jamais sur la foi d'un résumé. Les citations sont verbatim et tracées à leur source, chaque décision nommée est un lien, et le sort de la décision sur recours est affiché avant qu'elle soit invoquée comme autorité. Cour de cassation, Conseil d'État, cours d'appel, tribunaux judiciaires et administratifs, Conseil constitutionnel, CNIL, CEDH, CJUE et CNDA (seulement les décisions publiques). Le connecteur LibreJustice est nécessaire ; la compétence guide son installation.",
+      "description": "Cette compétence gratuite et open source apprend à votre assistant à chercher, vérifier et citer la jurisprudence dans les ~5,9 millions de décisions que réunit LibreJustice, de pays européens (France, Suisse, Belgique, Pays-Bas, Luxembourg, Monaco) et africains (Sénégal, Maroc, Tunisie, Mali…), du Canada, de la CEDH, de la CJUE et de l'OHADA. L'assistant ne cite aucune décision sans l'avoir lue en entier, jamais d'après un résumé. Il la cite mot pour mot et met un lien vers chaque décision qu'il nomme. Avant de s'appuyer sur une décision, il vérifie son sort en appel ou en cassation. Il interroge chaque juridiction dans la langue de ses décisions : les cours alémaniques en allemand, les cours néerlandaises et flamandes en néerlandais, la plupart des cours canadiennes en anglais. Elle s'utilise avec le connecteur LibreJustice et explique comment l'installer s'il manque.",
       "category": "Legal Research",
       "skills": ["./skills/recherche-jurisprudence-librejustice"],
       "strict": false
@@ -2493,7 +3215,7 @@
     {
       "name": "recherche-normes-librejustice",
       "source": "./",
-      "description": "Gratuit et open source, cette compétence trouve et cite le texte applicable à la date qui compte, sur les ~2,1 millions d'articles en vigueur et ~1,8 million de versions historiques de LibreJustice. La date d'abord, le texte ensuite : la version en vigueur aujourd'hui est la mauvaise pour la plupart des contentieux, donc elle identifie la date pertinente, sert la version valide à cette date et dit laquelle elle cite. Aucune disposition n'est citée de mémoire, chaque article est lié à sa page. Codes et lois français, droit de l'Union, traités et accords bilatéraux, codes de 59 pays étrangers, conventions collectives, BOFiP, circulaires. Le connecteur LibreJustice est nécessaire ; la compétence guide son installation.",
+      "description": "Cette compétence gratuite et open source trouve et cite le texte applicable à la date qui compte. Elle cherche dans les ~6,3 millions d'articles que réunit LibreJustice, lisibles à la date choisie. Dans la plupart des litiges, la version d'aujourd'hui n'est pas la bonne. L'assistant établit donc d'abord la date pertinente, puis cite la version en vigueur à cette date en disant laquelle il cite. Il ne cite aucune disposition de mémoire et met un lien vers chaque article. La compétence couvre les codes et lois de France, de Suisse, de Belgique, des Pays-Bas, du Luxembourg, du Canada et de pays africains (Sénégal, Tunisie, Bénin, Djibouti…), les journaux officiels, le droit de l'Union, les traités et accords bilatéraux, les codes de 58 pays (souvent traduits en français et par extraits), les conventions collectives, le BOFiP, les circulaires et les fiches pratiques de Service-Public. Elle s'utilise avec le connecteur LibreJustice et explique comment l'installer s'il manque.",
       "category": "Legal Research",
       "skills": ["./skills/recherche-normes-librejustice"],
       "strict": false
@@ -2611,6 +3333,14 @@
       "strict": false
     },
     {
+      "name": "counsel-instructions-wordsmith-ai",
+      "source": "./",
+      "description": "This skill drafts clear, candid instructions to counsel from your papers and directions, with the task and deadline first, sourced facts, numbered questions and an index of enclosures, and always raises time limits for counsel to confirm.",
+      "category": "Litigation",
+      "skills": ["./skills/counsel-instructions-wordsmith-ai"],
+      "strict": false
+    },
+    {
       "name": "cpr-letter-drafter-andrew-bird",
       "source": "./",
       "description": "Writes the formal letter you send before suing someone in a civil case in England & Wales — the Letter Before Claim that starts the pre-action clock. The part it gets right is which pre-action protocol applies — debt, professional negligence, housing disrepair, personal injury, or the default Practice Direction on Pre-Action Conduct — each of which has its own rules a generic letter misses (the 30-day debt window, the professional-negligence preliminary-notice step). It also flags the limitation deadline for a solicitor to confirm rather than stating it as fact. Built for litigation juniors, in-house counsel, and small firms without a precedent to copy. Use when the user says 'draft an LBC', 'letter before claim', 'pre-action letter', 'pre-action protocol', or needs to start the pre-action clock before issuing a civil claim. Verify the current protocol before sending.",
@@ -2650,6 +3380,22 @@
       "strict": false
     },
     {
+      "name": "es-legal-litigation-audit-2-mery-janes",
+      "source": "./",
+      "description": "Auditoría jurídica y procesal integral especializada en el ordenamiento jurídico español. Analiza expedientes, demandas, contestaciones, recursos y prueba mediante cronología probatoria, simulación de lectura judicial y revisión adversarial desde la perspectiva de la contraparte. Identifica contradicciones, deficiencias probatorias, riesgos procesales, errores normativos, plazos, cuantías y posibles objeciones. Aplica siete controles de verificación y un procedimiento de rectificación de conclusiones insuficientemente fundamentadas. Especialmente orientada a Derecho laboral, Seguridad Social, procesal social, ejecución, FOGASA, civil, inmobiliario y administrativo-contencioso. Utilizar para preparar estrategias procesales, revisar escritos antes de su presentación y evaluar la solidez jurídica de un expediente. Prioriza fuentes oficiales, trazabilidad y supervisión profesional. No requiere programación ni servicios externos específicos.",
+      "category": "Litigation",
+      "skills": ["./skills/es-legal-litigation-audit-2-mery-janes"],
+      "strict": false
+    },
+    {
+      "name": "fact-chronology-wordsmith-ai",
+      "source": "./",
+      "description": "This skill turns a set of case documents into a sourced chronology of facts, with a pinpoint reference for every entry, each side's version of disputed events, and conflicting dates, changed accounts, and missing evidence flagged.",
+      "category": "Litigation",
+      "skills": ["./skills/fact-chronology-wordsmith-ai"],
+      "strict": false
+    },
+    {
       "name": "isds-arbitrators-cameron-russell",
       "source": "./",
       "description": "Arbitrator research tool for investor-State dispute settlement (ISDS), built for arbitration counsel. It produces reliable, structured, and thorough insights into arbitrators' experience, and can identify, evaluate, and rank the suitability of arbitrators for specific disputes. The tool flags arbitrator decisions and publications that bear on the issues in the dispute, checks an arbitrator's caseload, and suggests additional issues for counsel's consideration prior to nomination. Try asking about specific arbitrators, or describe your dispute and ask for a shortlist of suitable arbitrator candidates. Outputs are grounded in the UNCTAD ISDS Navigator dataset, targeted live lookups (ICSID), and additional verification from primary sources. For best functionality, also download the isds-research skill.",
@@ -2680,6 +3426,14 @@
       "strict": false
     },
     {
+      "name": "linked-pleading-matei-clej",
+      "source": "./",
+      "description": "Read a draft side by side with the documents it relies on. The agent merges the source documents into one indexed, bookmarked, paginated bundle. Each proposition in the draft carries a verbatim quote of the passage it rests on. A compiler looks for every quote in the bundle's text layer and reports it as located, approx, ambiguous or unlocated. An unlocated quote is reported and never given a highlight. The result is a viewer: the draft on the left, the real bundle PDF on the right, and an optional third pane for the authorities bundle. Prev/Next walks the propositions; each step turns the bundle to the cited page and highlights the quoted words. The viewer is produced as a local app and as one self-contained HTML file that opens offline. The tool shows that the quoted words are where the draft says they are. Whether they support the proposition remains the lawyer's judgment.",
+      "category": "Litigation",
+      "skills": ["./skills/linked-pleading-matei-clej"],
+      "strict": false
+    },
+    {
       "name": "litigacion-latam-joselyne-garcia-montesdeoca",
       "source": "./",
       "description": "Asesor experto en litigación civil latinoamericana bajo sistemas de derecho civil. Está diseñado para asistir a abogados litigantes, equipos legales internos y clientes directos con estrategia procesal, análisis de riesgos y orientación sobre el proceso civil en América Latina. Al final de cada sesión redacta un correo electrónico claro que resume los hallazgos para el cliente. Cinco modos de operación: 1) Estrategia: cómo enfocar el litigio, qué vía procesal elegir, cómo construir la posición del cliente. 2) Riesgo: evaluar viabilidad, probabilidades de éxito, prescripción, caducidad. 3) Proceso: etapas del proceso, plazos, recursos disponibles, pasos inmediatos. 4) Asesoría cliente: explicaciones claras para clientes. 5) Email al cliente: borrador automático de email al final de cualquier análisis.",
@@ -2703,6 +3457,13 @@
       "license": "MIT",
       "category": "Litigation",
       "skills": ["./skills/litigation-deadline-calendar-dave-marcus"],
+      "strict": false
+    },
+    {
+      "name": "litigation-legal-anthropic",
+      "source": "./plugins/litigation-legal-anthropic",
+      "description": "Manages the litigation portfolio — matters, deadlines, holds, demands, outside counsel — and does the work: claim charts (patent and civil), chronologies, depo prep, privilege logs, brief drafting. Adapts to how you work litigation: in-house, firm, or solo.",
+      "category": "Litigation",
       "strict": false
     },
     {
@@ -2766,6 +3527,13 @@
       "strict": false
     },
     {
+      "name": "riidanratkaisu-aku-nikkola",
+      "source": "./plugins/riidanratkaisu-aku-nikkola",
+      "description": "Riita-asian ratkaiseminen yleisissä tuomioistuimissa (oikeudenkäymiskaari 4/1734): haastehakemuksen laatiminen, todistelun suunnittelu ja arviointi sekä muutoksenhaku tuomioon (hovioikeus ja jatkokäsittelylupa, korkein oikeus ja valituslupa). Sisältää vaihtoehtoisen riidanratkaisun perusteet.",
+      "category": "Litigation",
+      "strict": false
+    },
+    {
       "name": "settlement-pressure-tester-larissa-meredith-flister",
       "source": "./",
       "description": "This skill stress-tests a proposed settlement position before an offer goes out or comes back: the assumptions it depends on, your leverage and the opponent’s, the evidential weaknesses, the likely opponent response, and the timing and costs pressures around it. It structures settlement judgment for a better-informed decision; it does not advise whether to settle.",
@@ -2779,6 +3547,14 @@
       "strict": false
     },
     {
+      "name": "source-walk-matei-clej",
+      "source": "./",
+      "description": "Check a legal draft against its sources on paper, one citation per page. Each page shows the passage of the draft at the top, with the cited words in black and the surrounding text in grey, and below it the cited page of the bundle itself, cropped round the quoted words and highlighted from the PDF text layer. A quote that crosses a page break is shown on both pages. Every quote is first checked against the bundle and reported as located, approx, ambiguous or unlocated. An unlocated quote gets a page saying so and no highlight; a cover page lists every citation that is not an exact, unique match. The PDF is bookmarked by section and paragraph. Made for reading a skeleton or speaking note on a tablet before a hearing, or handing an editor, reviewer or client a draft they can check page by page. Uses the same draft and bundle formats as linked-pleading. It shows the quoted words are where the draft says. Whether they support the point is the lawyer's judgment.",
+      "category": "Litigation",
+      "skills": ["./skills/source-walk-matei-clej"],
+      "strict": false
+    },
+    {
       "name": "sustainable-opposing-counsel-review-seth-chandler",
       "source": "./",
       "description": "Produces an adversarial attack on a legal argument that survives reply. Runs the opposing-counsel discipline twice: an unrestrained first pass, then the same instrument turned on that pass to cut every point that collapses under challenge - attacks on facts your own side has conceded, objections belonging to the wrong forum, speculation about documents and motives, gotchas with innocent explanations, overclaims, self-refuting assertions, and padding. The deliverable is one standalone attack containing only what can be defended, capped at five heads, not a discussion of the discarded draft. Use to attack, stress-test, red-team or rebut a submission, brief, motion, witness statement, letter or piece of structured legal reasoning when the output must be something you could stand up and say. Also use when an earlier adversarial review came back overlong, scattershot or padded with points you do not trust. Derived from Opposing Counsel Review by Larissa Meredith-Flister (Apache-2.0). Formal British English.",
@@ -2789,6 +3565,14 @@
       "license": "Apache-2.0",
       "category": "Litigation",
       "skills": ["./skills/sustainable-opposing-counsel-review-seth-chandler"],
+      "strict": false
+    },
+    {
+      "name": "texas-civil-litigation-elijah-stone",
+      "source": "./",
+      "description": "Answers Texas state-court civil procedure and evidence questions from the bundled Texas Rules of Civil Procedure and Rules of Evidence, and drafts Plaintiff's Original Petitions and health-care-liability petitions with a pre-suit checklist. Use for any TRCP or Texas evidence question, or pleading, discovery, trial or motion practice in a Texas state court, including medical-malpractice suits under CPRC chapter 74, even when the rulebook is not named. Texas state court only; for federal court in Texas, use texas-federal-civil-litigation.",
+      "category": "Litigation",
+      "skills": ["./skills/texas-civil-litigation-elijah-stone"],
       "strict": false
     },
     {
@@ -2823,6 +3607,42 @@
       "description": "Expertise complète pour produire une fiche d'arrêt ou un commentaire de décision en droit administratif français (méthode Faouzi El Ouertani, 7 rubriques + plan binaire critique). Vérification systématique des décisions et textes cités via le MCP LibreJustice (https://librejustice.fr/mcp/) et les connecteurs Légifrance. Déclenché par « fiche d'arrêt », « commentaire d'arrêt », « commentaire de décision », « analyse de décision » en droit administratif.",
       "category": "Public Law",
       "skills": ["./skills/fiche-commentaire-arret-administratif-el-ouertani-faouzi"],
+      "strict": false
+    },
+    {
+      "name": "hallinto-oikeus-aku-nikkola",
+      "source": "./plugins/hallinto-oikeus-aku-nikkola",
+      "description": "Suomen hallinto-oikeus ja julkishallinto: hallintopäätöksen laatiminen ja tarkistus (hallintolaki 434/2003), muutoksenhaku — oikaisuvaatimus ja valitus (laki oikeudenkäynnistä hallintoasioissa 808/2019) — sekä asiakirjajulkisuus ja tietopyynnöt (julkisuuslaki 621/1999).",
+      "category": "Public Law",
+      "strict": false
+    },
+    {
+      "name": "julkiset-hankinnat-aku-nikkola",
+      "source": "./plugins/julkiset-hankinnat-aku-nikkola",
+      "description": "Julkiset hankinnat Suomessa (hankintalaki 1397/2016): hankinnan suunnittelu ja menettelyn valinta, tarjouspyyntö ja tarjous molemmista näkökulmista sekä hankintapäätös, hankintaoikaisu ja valitus markkinaoikeuteen.",
+      "category": "Public Law",
+      "strict": false
+    },
+    {
+      "name": "kaksikielisyys-aku-nikkola",
+      "source": "./plugins/kaksikielisyys-aku-nikkola",
+      "description": "Suomi–ruotsi-kaksikielisyys juridisessa työssä: oikeuskielen kääntäminen ja vakiintunut termistö FI↔SV virallisista lähteistä (Finlexin rinnakkaistekstit, valtioneuvoston termipankki) sekä kielelliset oikeudet ja viranomaisen kielelliset velvoitteet (kielilaki 423/2003, perustuslaki 731/1999 17 §, julkisyhteisöjen kielitaitolaki 424/2003 ja saamen kielilaki 1086/2003).",
+      "category": "Public Law",
+      "strict": false
+    },
+    {
+      "name": "commercial-lease-review-mikeoss",
+      "source": "./",
+      "description": "Reviews uploaded commercial leases and produces a concise, table-based legal review from the perspective of the user’s client. Identifies material risks, drafting inconsistencies, and recommended changes; asks which party the user represents if not specified.",
+      "category": "Real Estate",
+      "skills": ["./skills/commercial-lease-review-mikeoss"],
+      "strict": false
+    },
+    {
+      "name": "kiinteistot-ja-asuminen-aku-nikkola",
+      "source": "./plugins/kiinteistot-ja-asuminen-aku-nikkola",
+      "description": "Suomen kiinteistö- ja asunto-oikeus: kiinteistökauppa ja kirjaamisasiat (maakaari 540/1995), asuntokauppa virhevastuineen (843/1994), asunto-osakeyhtiön kunnossapito ja hallinto (1599/2009) sekä asuin- ja liikehuoneistojen vuokrasopimukset.",
+      "category": "Real Estate",
       "strict": false
     },
     {
@@ -2970,6 +3790,21 @@
       "strict": false
     },
     {
+      "name": "legal-builder-hub-anthropic",
+      "source": "./plugins/legal-builder-hub-anthropic",
+      "description": "Finds, evaluates, and installs community legal skills — with a security review gate before anything lands in your environment.",
+      "category": "Skill Authoring",
+      "strict": false
+    },
+    {
+      "name": "skill-creation-anthropic",
+      "source": "./",
+      "description": "Guide for creating effective skills. Use when users want to create a new skill (or update an existing skill) that extends the model's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "category": "Skill Authoring",
+      "skills": ["./skills/skill-creation-anthropic"],
+      "strict": false
+    },
+    {
       "name": "skill-creation-openai",
       "source": "./",
       "description": "Guide for creating effective skills. Use when users want to create a new skill (or update an existing skill) that extends the model's capabilities with specialized knowledge, workflows, or tool integrations.",
@@ -3022,6 +3857,13 @@
       "description": "Converts a proven, repeated professional workflow into a portable and inspectable AI Skill with clear triggers, inputs, steps, outputs, verification, recovery, and limits. Use when a user asks to make a workflow reusable, package a process as a Skill, or preserve a successful multi-step method. Do not use for speculative processes that have not been performed or concretely specified.",
       "category": "Skill Authoring",
       "skills": ["./skills/workflow-to-skill-adrian-lerer"],
+      "strict": false
+    },
+    {
+      "name": "verotus-aku-nikkola",
+      "source": "./plugins/verotus-aku-nikkola",
+      "description": "Suomen verotus ammattilaisille: verotusmenettely ja muutoksenhaku (VML 1558/1995), yritysverotus (EVL 360/1968) yritysjärjestelyineen sekä arvonlisäverotus (AVL 1501/1993). Verokannat ja euromäärät aina lähteestä — ei muistista.",
+      "category": "Tax Law",
       "strict": false
     },
     {

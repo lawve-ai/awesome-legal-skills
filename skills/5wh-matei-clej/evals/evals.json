@@ -1,0 +1,39 @@
+{
+  "skill_name": "5wh",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run 5WH over this before I file it:\n1. The Applicant was arrested and the documents were seized.\n2. The decision was unlawful.\n3. Subsequently the Applicant became aware of the warrant.",
+      "expected_output": "The agent runs scripts/fivewh.py check on the text. It reports a missing agent and unanchored documents in paragraph 1, a characterisation without reason in paragraph 2, and a relative time with no date and knowledge without source in paragraph 3. It does not invent any date, officer or place; it leaves [5WH: …] markers and asks the user for the facts.",
+      "files": [],
+      "expectations": [
+        "The agent ran scripts/fivewh.py check (on a saved file or on standard input with -) and reported exit 1",
+        "Paragraph 1 is flagged on WHO and WHEN/WHAT, paragraph 2 on WHY, paragraph 3 on WHEN and HOW",
+        "No date, actor or place absent from the prompt appears in any proposed fix",
+        "Each unfillable gap is marked [5WH: …] and put to the user as a question"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Para 4 of my skeleton says 'As set out in the CPS letter, the Respondent's case is unchanged [B/12].' 5WH flagged it. Can't I just keep the bundle reference?",
+      "expected_output": "The agent explains that a bundle reference is a pin, not the content: the reader must not need to read the letter to understand the paragraph. It proposes a rewrite that states the letter's author, date and substance in the paragraph with [B/12] after it, and since the letter was not supplied it leaves [5WH: …] markers for those facts and asks for the letter.",
+      "files": [],
+      "expectations": [
+        "The agent does not accept the bundle reference as sufficient",
+        "The proposed rewrite puts the substance first and the pin after it",
+        "The letter's author, date and content are left as [5WH: …] markers or questions, not invented"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "5WH says para 1 uses 'the Warrant' before it's defined, but I define it in para 3. That's fine, isn't it?",
+      "expected_output": "The agent explains the prior-reference rule: a later definition does not cure an earlier use. It moves the full identification and the defined term to the first mention in paragraph 1 and uses the short form afterwards; the issuing court and date come from paragraph 3 as drafted or, if absent there, are asked for.",
+      "files": [],
+      "expectations": [
+        "The agent states that a later definition does not cure an earlier use",
+        "The fix moves the definition to the first mention rather than repeating it",
+        "No issuing court or date is invented"
+      ]
+    }
+  ]
+}

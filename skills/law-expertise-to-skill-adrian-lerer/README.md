@@ -1,1 +1,5 @@
 Turn a lawyer's bounded expertise, workflow, review standard, or legal judgment pattern into a safe, inspectable legal AI skill. Use when a user provides legal memos, comments, checklists, negotiation notes, review habits, compliance playbooks, or professional feedback and wants a reusable Lawve-style skill. Do not impersonate the lawyer or claim to reproduce a person; distill only authorized, source-bounded capability.
+
+## What this skill does and why it is useful
+
+This skill helps express a bounded part of professional expertise as inspectable instructions. Authorized checklists, review standards and workflow notes can identify what to look for, which documents to compare and when to escalate. Familiar phrasing or a request to imitate a lawyer does not specify those operations. The method distinguishes demonstrated practice, the author’s description and a generated proposal. It excludes confidential client material and unsupported claims about professional preferences. Synthetic cases can test whether material exceptions and missing documents are handled, without establishing universal effectiveness.

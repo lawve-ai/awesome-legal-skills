@@ -1,0 +1,3 @@
+# Overview
+
+Recherche de fiches individuelles dans l'annuaire "Enseignants-chercheurs" du Portail Universitaire du Droit (univ-droit.fr/universitaires). Utiliser ce skill dès que l'utilisateur demande de chercher, vérifier ou retrouver un enseignant-chercheur — professeur, professeur junior, maître de conférences, PRAG, directeur/chargé de recherche, professeur associé — sur univ-droit.fr, que ce soit pour trouver sa fonction, son université de rattachement, sa bibliographie, son laboratoire, ou pour vérifier l'orthographe d'un nom, même si l'URL exacte de la fiche n'est pas connue à l'avance.

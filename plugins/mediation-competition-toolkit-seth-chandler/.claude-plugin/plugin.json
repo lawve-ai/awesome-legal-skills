@@ -1,0 +1,19 @@
+{
+  "name": "mediation-competition-toolkit",
+  "version": "1.0.0",
+  "description": "Create and independently validate commercial mediation-competition problems and confidential packets.",
+  "author": {
+    "name": "Seth J. Chandler",
+    "url": "https://legaled.ai"
+  },
+  "homepage": "https://legaled.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mediation",
+    "alternative-dispute-resolution",
+    "legal-education",
+    "competition",
+    "simulation",
+    "validation"
+  ]
+}

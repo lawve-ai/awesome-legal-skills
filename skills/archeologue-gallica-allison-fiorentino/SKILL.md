@@ -26,8 +26,19 @@ textes officiels, thèses et traités — avec extraits océrisés, localisation
 
 ## Outillage
 
-Tout passe par `scripts/gallica_client.py` (stdlib pure, sortie JSON,
-relances automatiques). Lire son en-tête pour la syntaxe complète.
+Deux voies d'accès, qui offrent les mêmes commandes et le même JSON :
+
+1. **Le script** `scripts/gallica_client.py` (stdlib pure, sortie JSON,
+   relances automatiques). Lire son en-tête pour la syntaxe complète.
+   Toujours commencer par `python3 scripts/gallica_client.py diagnostic` :
+   une seule requête légère qui dit si Gallica répond depuis le serveur.
+2. **Le mode navigateur** (`scripts/gallica_navigateur.js`), à utiliser dès
+   que le diagnostic ou une commande renvoie `"cause": "cloudflare"`.
+   Procédure complète dans `references/mode-navigateur.md`.
+
+Pour une expression précise (« abus du droit »), utiliser `--exact`
+(opérateur `adj`, mots adjacents) : sans cette option, Gallica cherche tous
+les mots dans n'importe quel ordre et renvoie beaucoup de bruit.
 
 Deux familles d'identifiants ark, à ne jamais confondre :
 - `cb…` = un **titre de périodique** (le JO Débats, le Recueil Sirey…) →
@@ -41,12 +52,23 @@ Le catalogue des périodiques juridiques déjà résolus est dans
 
 ## Réseau
 
-Domaines requis : `gallica.bnf.fr` (et `api.bnf.fr`), déjà prévus dans la
-configuration réseau habituelle de l'utilisateur. Le script envoie un
-User-Agent de navigateur (Gallica renvoie 403 aux robots) et retente
-4 fois en cas d'erreur DNS transitoire du proxy. Si le blocage persiste,
-transmettre le message `fix` du script (ajout du domaine dans
-Paramètres > Capacités > Domaines autorisés).
+Domaines requis pour le script : `gallica.bnf.fr` (et `api.bnf.fr`).
+Deux blocages différents peuvent produire une erreur 403 ; le champ `"cause"`
+de l'erreur JSON dit lequel :
+
+- `"cloudflare"` : Gallica, protégé par Cloudflare, refuse les requêtes
+  venant du serveur où tourne Claude, même quand le domaine est autorisé.
+  Relancer est inutile : **passer en mode navigateur**
+  (`references/mode-navigateur.md`) sans attendre l'accord de l'utilisateur,
+  en lui disant simplement en une ligne qu'on passe par son navigateur.
+- `"proxy"` : l'environnement de Claude bloque le domaine. Transmettre le
+  `fix` (ajout de `gallica.bnf.fr` dans Paramètres > Capacités > Domaines
+  autorisés) ; si l'utilisateur ne peut pas le faire, mode navigateur.
+
+Gallica limite aussi le débit (erreur 429). Le script et le module
+navigateur espacent leurs requêtes (1,5 s) et patientent seuls après un 429 ;
+si `"cause": "limite_debit"` persiste, attendre 2 à 3 minutes avant de
+reprendre, et demander moins de résultats à chaque appel.
 
 ## Workflows types
 
@@ -70,10 +92,15 @@ Exemple : « retrouve les débats de la loi Waldeck-Rousseau de 1884 ».
 
 Exemple : « que disait la doctrine sur l'abus de droit vers 1900 ? »
 
-1. `recherche "abus de droit" --champ titre --type monographie --de 1890
-   --a 1939` → thèses et traités (Josserand 1905, Desserteaux 1906…).
-2. `recherche "abus de droit" --de 1890 --a 1914 --tri date` en plein
-   texte pour la première pénétration de l'expression dans les sources.
+1. `recherche "abus" --champ titre --type monographie --de 1890 --a 1939`
+   → thèses et traités (Josserand 1905, Desserteaux 1906…). Décliner les
+   graphies d'époque : « abus de droit », « abus du droit », « abus des
+   droits ».
+2. `recherche "abus du droit" --exact --de 1890 --a 1914 --tri date` en
+   plein texte pour la première pénétration de l'expression dans les
+   sources (sans `--exact`, des dizaines de milliers de faux positifs).
+   L'expression existe bien avant la théorie, dans un sens courant : trier
+   ce qui relève de la doctrine.
 3. Pour les notes d'arrêt : `feuilleter` sur le Sirey (cb34363188x) ou le
    Dalloz (cb344196192) avec le nom des parties ou l'expression.
 4. Lire via `chercher` puis `texte`.
@@ -119,7 +146,10 @@ aux fonds Légifrance.
 
 ## En cas d'erreur
 
-- JSON `{"error": …, "fix": …}` du script : appliquer le `fix`.
+- JSON `{"error": …, "cause": …, "fix": …}` du script : lire `cause`,
+  appliquer le `fix`. `cloudflare` → mode navigateur
+  (`references/mode-navigateur.md`) ; `proxy` → domaines autorisés ;
+  `limite_debit` → patienter 2 à 3 minutes.
 - `feuilleter` renvoie 0 fascicule : élargir la fenêtre de dates, varier
   l'expression (orthographe d'époque ! « ouvriers » plutôt que
   « salariés », graphies anciennes), ou tenter `recherche` sans arkPress.

@@ -1,0 +1,34 @@
+[
+  {
+    "query": "What is the maximum noneconomic damages recovery against a physician in a Texas health-care-liability case?",
+    "should_trigger": true
+  },
+  {
+    "query": "We are suing a Texas city over a garbage truck crash. What is the most we can recover?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the CPI adjustment for the medical-liability cap on damages.",
+    "should_trigger": true
+  },
+  {
+    "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+    "should_trigger": false,
+    "belongs_to": "descrybe"
+  },
+  {
+    "query": "Read the Texas Supreme Court's opinion in USAA Texas Lloyds Co. v. Menchaca and give me its five rules with quoted support.",
+    "should_trigger": false,
+    "belongs_to": "midpage"
+  },
+  {
+    "query": "Using CourtListener, find recent Northern District of Texas opinions on Rule 12(b)(6) dismissals of bad-faith claims, and only show case name, date and citation.",
+    "should_trigger": false,
+    "belongs_to": "courtlistener"
+  },
+  {
+    "query": "Summarize this news article about the stock market in three bullet points.",
+    "should_trigger": false,
+    "belongs_to": null
+  }
+]

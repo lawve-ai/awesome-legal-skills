@@ -1,1 +1,5 @@
 Use for due diligence, legal-financial risk review, investment or business transaction checklists, and preliminary screening where facts, documents, assumptions, legal uncertainty, debt/equity, assets/liabilities, contracts, tax, regulatory, compliance, technology/product, and financial-model issues must be separated clearly.
+
+## What this skill does and why it is useful
+
+Use this skill to preserve the evidential boundaries of a due diligence review. Separate documentary evidence, management statements, assumptions, inferences and conclusions, and record both available and missing documents. Selected agreements without annexes do not establish review of the whole contract population. Define the transaction, jurisdictions and intended reliance before drawing conclusions. Organize issues and specialist dependencies relevant to that purpose. A favorable finding is limited to its supporting evidence and scope; it is not clearance of the transaction. New documents may require an earlier conclusion to change.

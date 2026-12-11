@@ -1,0 +1,3929 @@
+[
+  {
+    "rule": "1",
+    "title": "OBJECTIVE OF RULES",
+    "line": 614,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "2",
+    "title": "SCOPE OF RULES",
+    "line": 622,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "3",
+    "title": "CONSTRUCTION OF RULES",
+    "line": 633,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "3a",
+    "title": "LOCAL RULES, FORMS, AND STANDING ORDERS",
+    "line": 640,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "4",
+    "title": "COMPUTATION OF TIME",
+    "line": 669,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "5",
+    "title": "ENLARGEMENT OF TIME",
+    "line": 686,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "6",
+    "title": "SUITS COMMENCED ON SUNDAY",
+    "line": 707,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "7",
+    "title": "MAY APPEAR BY ATTORNEY",
+    "line": 714,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "8",
+    "title": "ATTORNEY IN CHARGE",
+    "line": 719,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "9",
+    "title": "NUMBER OF COUNSEL HEARD",
+    "line": 732,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "10",
+    "title": "WITHDRAWAL OF ATTORNEY",
+    "line": 738,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "11",
+    "title": "AGREEMENTS TO BE IN WRITING",
+    "line": 769,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "12",
+    "title": "ATTORNEY TO SHOW AUTHORITY",
+    "line": 781,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "13",
+    "title": "EFFECT OF SIGNING PLEADINGS, MOTIONS AND OTHER PAPERS;",
+    "line": 796,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "14",
+    "title": "AFFIDAVIT BY AGENT",
+    "line": 823,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "14b",
+    "title": "RETURN OR OTHER DISPOSITION OF EXHIBITS",
+    "line": 831,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "14c",
+    "title": "DEPOSIT IN LIEU OF SURETY BOND",
+    "line": 855,
+    "part": "PART I - GENERAL RULES",
+    "section": null
+  },
+  {
+    "rule": "15",
+    "title": "WRITS AND PROCESS",
+    "line": 870,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "16",
+    "title": "SHALL ENDORSE ALL PROCESS",
+    "line": 882,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "17",
+    "title": "OFFICER TO EXECUTE PROCESS",
+    "line": 895,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "18",
+    "title": "WHEN JUDGE DIES DURING TERMS, RESIGNS OR IS DISABLED",
+    "line": 902,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "18a",
+    "title": "RECUSAL AND DISQUALIFICATION OF JUDGES",
+    "line": 921,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "18b",
+    "title": "GROUNDS FOR RECUSAL AND DISQUALIFICATION OF JUDGES",
+    "line": 1101,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "18c",
+    "title": "RECORDING AND BROADCASTING OF COURT PROCEEDINGS",
+    "line": 1223,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "19",
+    "title": "NON-ADJOURNMENT OF TERM",
+    "line": 1244,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "20",
+    "title": "MINUTES READ AND SIGNED",
+    "line": 1253,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "21",
+    "title": "FILING AND SERVING PLEADINGS AND MOTIONS",
+    "line": 1259,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "21a",
+    "title": "METHODS OF SERVICE",
+    "line": 1415,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "21b",
+    "title": "SANCTIONS FOR FAILURE TO SERVE OR DELIVER COPY OF",
+    "line": 1484,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "21c",
+    "title": "PRIVACY PROTECTION FOR FILED DOCUMENTS",
+    "line": 1501,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "21d",
+    "title": "APPEARANCES AT COURT PROCEEDINGS",
+    "line": 1549,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "22",
+    "title": "COMMENCED BY PETITION",
+    "line": 1645,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "23",
+    "title": "SUITS TO BE NUMBERED CONSECUTIVELY",
+    "line": 1651,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "24",
+    "title": "DUTY OF CLERK",
+    "line": 1657,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "25",
+    "title": "CLERK'S FILE DOCKET",
+    "line": 1663,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "26",
+    "title": "CLERK'S COURT DOCKET",
+    "line": 1673,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "27",
+    "title": "ORDER OF CASES",
+    "line": 1680,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "28",
+    "title": "SUITS IN ASSUMED NAME",
+    "line": 1687,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "29",
+    "title": "SUIT ON CLAIM AGAINST DISSOLVED CORPORATION",
+    "line": 1695,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "30",
+    "title": "PARTIES TO SUITS",
+    "line": 1704,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "31",
+    "title": "SURETY NOT TO BE SUED ALONE",
+    "line": 1711,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "32",
+    "title": "MAY HAVE QUESTION OF SURETYSHIP TRIED",
+    "line": 1722,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "33",
+    "title": "SUITS BY OR AGAINST COUNTIES",
+    "line": 1731,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "34",
+    "title": "AGAINST SHERIFF, ETC",
+    "line": 1736,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "35",
+    "title": "ON OFFICIAL BONDS",
+    "line": 1744,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "36",
+    "title": "DIFFERENT OFFICIALS AND BONDSMEN",
+    "line": 1754,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "37",
+    "title": "ADDITIONAL PARTIES",
+    "line": 1764,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "38",
+    "title": "THIRD-PARTY PRACTICE",
+    "line": 1771,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "39",
+    "title": "JOINDER OF PERSONS NEEDED FOR JUST ADJUDICATION",
+    "line": 1807,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "40",
+    "title": "PERMISSIVE JOINDER OF PARTIES",
+    "line": 1845,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "41",
+    "title": "MISJOINDER OR NON-JOINDER OF PARTIES",
+    "line": 1867,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "42",
+    "title": "CLASS ACTIONS",
+    "line": 1877,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "43",
+    "title": "INTERPLEADER",
+    "line": 2132,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "44",
+    "title": "MAY APPEAR BY NEXT FRIEND",
+    "line": 2146,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "45",
+    "title": "DEFINITION AND SYSTEM",
+    "line": 2165,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "46",
+    "title": "PETITION AND ANSWER; EACH ONE INSTRUMENT OF WRITING",
+    "line": 2195,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "47",
+    "title": "CLAIMS FOR RELIEF",
+    "line": 2202,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "48",
+    "title": "ALTERNATIVE CLAIMS FOR RELIEF",
+    "line": 2251,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "49",
+    "title": "WHERE SEVERAL COUNTS",
+    "line": 2261,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "50",
+    "title": "PARAGRAPHS, SEPARATE STATEMENTS",
+    "line": 2268,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "51",
+    "title": "JOINDER OF CLAIMS AND REMEDIES",
+    "line": 2281,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "52",
+    "title": "ALLEGING A CORPORATION",
+    "line": 2299,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "53",
+    "title": "SPECIAL ACT OR LAW",
+    "line": 2306,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "54",
+    "title": "CONDITIONS PRECEDENT",
+    "line": 2313,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "55",
+    "title": "JUDGMENT",
+    "line": 2324,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "56",
+    "title": "SPECIAL DAMAGE",
+    "line": 2331,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "57",
+    "title": "SIGNING OF PLEADINGS",
+    "line": 2337,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "58",
+    "title": "ADOPTION BY REFERENCE",
+    "line": 2352,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "59",
+    "title": "EXHIBITS AND PLEADING",
+    "line": 2359,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "60",
+    "title": "INTERVENOR'S PLEADINGS",
+    "line": 2371,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "61",
+    "title": "TRIAL: INTERVENORS: RULES APPLY TO ALL PARTIES",
+    "line": 2383,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "62",
+    "title": "AMENDMENT DEFINED",
+    "line": 2389,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "63",
+    "title": "AMENDMENTS AND RESPONSIVE PLEADINGS",
+    "line": 2398,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "64",
+    "title": "AMENDED INSTRUMENT",
+    "line": 2418,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "65",
+    "title": "SUBSTITUTED INSTRUMENT TAKES PLACE OF ORIGINAL",
+    "line": 2428,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "66",
+    "title": "TRIAL AMENDMENT",
+    "line": 2437,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "67",
+    "title": "AMENDMENTS TO CONFORM TO ISSUES TRIED WITHOUT",
+    "line": 2448,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "68",
+    "title": "COURT MAY ORDER REPLEADER",
+    "line": 2460,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "69",
+    "title": "SUPPLEMENTAL PETITION OR ANSWER",
+    "line": 2465,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "70",
+    "title": "PLEADING: SURPRISE: COST",
+    "line": 2476,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "71",
+    "title": "MISNOMER OF PLEADING",
+    "line": 2488,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "74",
+    "title": "FILING WITH THE COURT DEFINED",
+    "line": 2503,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "75",
+    "title": "FILED PLEADINGS; WITHDRAWAL",
+    "line": 2510,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "75a",
+    "title": "FILING EXHIBITS: COURT REPORTER TO FILE WITH CLERK",
+    "line": 2518,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "75b",
+    "title": "FILED EXHIBITS: WITHDRAWAL",
+    "line": 2525,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "76",
+    "title": "MAY INSPECT PAPERS",
+    "line": 2544,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "76a",
+    "title": "SEALING COURT RECORDS",
+    "line": 2550,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "77",
+    "title": "LOST RECORDS AND PAPERS",
+    "line": 2668,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "78",
+    "title": "PETITION: ORIGINAL AND SUPPLEMENTAL; INDORSEMENT",
+    "line": 2695,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "79",
+    "title": "THE PETITION",
+    "line": 2705,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "80",
+    "title": "PLAINTIFF'S SUPPLEMENTAL PETITION",
+    "line": 2711,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "81",
+    "title": "DEFENSIVE MATTERS",
+    "line": 2718,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "82",
+    "title": "SPECIAL DEFENSES",
+    "line": 2726,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "83",
+    "title": "ANSWER; ORIGINAL AND SUPPLEMENTAL; INDORSEMENT",
+    "line": 2736,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "84",
+    "title": "ANSWER MAY INCLUDE SEVERAL MATTERS",
+    "line": 2747,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "85",
+    "title": "ORIGINAL ANSWER; CONTENTS",
+    "line": 2755,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "86",
+    "title": "MOTION TO TRANSFER VENUE",
+    "line": 2765,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "87",
+    "title": "DETERMINATION OF MOTION TO TRANSFER",
+    "line": 2801,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "88",
+    "title": "DISCOVERY AND VENUE",
+    "line": 2915,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "89",
+    "title": "TRANSFERRED IF MOTION IS SUSTAINED",
+    "line": 2929,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "90",
+    "title": "WAIVER OF DEFECTS IN PLEADING",
+    "line": 2951,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "91",
+    "title": "SPECIAL EXCEPTIONS",
+    "line": 2961,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "91a",
+    "title": "DISMISSAL OF BASELESS CAUSES OF ACTION",
+    "line": 2968,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "92",
+    "title": "GENERAL DENIAL",
+    "line": 3056,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "93",
+    "title": "CERTAIN PLEAS TO BE VERIFIED",
+    "line": 3072,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "94",
+    "title": "AFFIRMATIVE DEFENSES",
+    "line": 3171,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "95",
+    "title": "PLEAS OF PAYMENT",
+    "line": 3186,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "96",
+    "title": "NO DISCONTINUANCE",
+    "line": 3193,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "97",
+    "title": "COUNTERCLAIM AND CROSS-CLAIM",
+    "line": 3200,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "98",
+    "title": "SUPPLEMENTAL ANSWERS",
+    "line": 3250,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "99",
+    "title": "ISSUANCE AND FORM OF CITATION",
+    "line": 3262,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "103",
+    "title": "WHO MAY SERVE",
+    "line": 3310,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "105",
+    "title": "DUTY OF OFFICER OR PERSON RECEIVING",
+    "line": 3341,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "106",
+    "title": "METHOD OF SERVICE",
+    "line": 3347,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "107",
+    "title": "RETURN OF SERVICE",
+    "line": 3389,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "108",
+    "title": "SERVICE IN ANOTHER STATE",
+    "line": 3483,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "108a",
+    "title": "SERVICE OF PROCESS IN FOREIGN COUNTRIES",
+    "line": 3496,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "109",
+    "title": "CITATION BY PUBLICATION",
+    "line": 3537,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "109a",
+    "title": "OTHER SUBSTITUTED SERVICE",
+    "line": 3552,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "110",
+    "title": "EFFECT OF RULES ON OTHER STATUTES",
+    "line": 3568,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "111",
+    "title": "CITATION BY PUBLICATION IN ACTION AGAINST UNKNOWN",
+    "line": 3579,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "112",
+    "title": "PARTIES TO ACTIONS AGAINST UNKNOWN OWNERS OR",
+    "line": 3591,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "113",
+    "title": "CITATION BY PUBLICATION IN ACTIONS AGAINST UNKNOWN",
+    "line": 3608,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "114",
+    "title": "CITATION BY PUBLICATION; REQUISITES",
+    "line": 3629,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "115",
+    "title": "FORM OF PUBLISHED CITATION IN ACTIONS INVOLVING LAND",
+    "line": 3655,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "116",
+    "title": "SERVICE OF CITATION BY PUBLICATION",
+    "line": 3664,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "117",
+    "title": "RETURN OF CITATION BY PUBLICATION",
+    "line": 3725,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "117a",
+    "title": "CITATION IN SUITS FOR DELINQUENT AD VALOREM TAXES",
+    "line": 3737,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "118",
+    "title": "AMENDMENT",
+    "line": 4018,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "119",
+    "title": "ACCEPTANCE OF SERVICE",
+    "line": 4026,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "119a",
+    "title": "COPY OF DECREE",
+    "line": 4043,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "120",
+    "title": "ENTERING APPEARANCE",
+    "line": 4052,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "120a",
+    "title": "SPECIAL APPEARANCE",
+    "line": 4060,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "121",
+    "title": "ANSWER IS APPEARANCE",
+    "line": 4107,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "122",
+    "title": "CONSTRUCTIVE APPEARANCE",
+    "line": 4113,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "123",
+    "title": "REVERSAL OF JUDGMENT",
+    "line": 4122,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "124",
+    "title": "NO JUDGMENT WITHOUT SERVICE",
+    "line": 4130,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "125",
+    "title": "PARTIES RESPONSIBLE",
+    "line": 4142,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "126",
+    "title": "FEE FOR SERVICE OF PROCESS IN A COUNTY OTHER THAN IN THE",
+    "line": 4150,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "127",
+    "title": "PARTIES LIABLE FOR OTHER COSTS",
+    "line": 4165,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "129",
+    "title": "HOW COSTS COLLECTED",
+    "line": 4175,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "130",
+    "title": "OFFICER TO LEVY",
+    "line": 4185,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "131",
+    "title": "SUCCESSFUL PARTY TO RECOVER",
+    "line": 4195,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "133",
+    "title": "COSTS OF MOTION",
+    "line": 4207,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "136",
+    "title": "DEMAND REDUCED BY PAYMENTS",
+    "line": 4218,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "137",
+    "title": "IN ASSAULT AND BATTERY, ETC",
+    "line": 4224,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "138",
+    "title": "COST OF NEW TRIALS",
+    "line": 4231,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "139",
+    "title": "ON APPEAL AND CERTIORARI",
+    "line": 4237,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "140",
+    "title": "NO FEE FOR COPY",
+    "line": 4253,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "141",
+    "title": "COURT MAY OTHERWISE ADJUDGE COSTS",
+    "line": 4259,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "142",
+    "title": "SECURITY FOR COSTS",
+    "line": 4265,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "143",
+    "title": "RULE FOR COSTS",
+    "line": 4271,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "143a",
+    "title": "COSTS ON APPEAL TO COUNTY COURT",
+    "line": 4280,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "144",
+    "title": "JUDGMENT ON COST BOND",
+    "line": 4292,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "145",
+    "title": "PAYMENT OF COSTS NOT REQUIRED",
+    "line": 4299,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "146",
+    "title": "DEPOSIT FOR COSTS",
+    "line": 4464,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "147",
+    "title": "APPLIES TO ANY PARTY",
+    "line": 4471,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "148",
+    "title": "SECURED BY OTHER BOND",
+    "line": 4477,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "149",
+    "title": "EXECUTION FOR COSTS",
+    "line": 4482,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "150",
+    "title": "DEATH OF PARTY",
+    "line": 4498,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "151",
+    "title": "DEATH OF PLAINTIFF",
+    "line": 4505,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "152",
+    "title": "DEATH OF DEFENDANT",
+    "line": 4517,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "153",
+    "title": "WHEN EXECUTOR, ETC. DIES",
+    "line": 4525,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "154",
+    "title": "REQUISITES OF SCIRE FACIAS",
+    "line": 4534,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "155",
+    "title": "SURVIVING PARTIES",
+    "line": 4540,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "156",
+    "title": "DEATH AFTER VERDICT OR CLOSE OF EVIDENCE",
+    "line": 4551,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "158",
+    "title": "SUIT FOR THE USE OF ANOTHER",
+    "line": 4561,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "159",
+    "title": "SUIT FOR INJURIES RESULTING IN DEATH",
+    "line": 4568,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "160",
+    "title": "DISSOLUTION OF CORPORATION",
+    "line": 4578,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "161",
+    "title": "WHERE SOME DEFENDANTS NOT SERVED",
+    "line": 4585,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "162",
+    "title": "DISMISSAL OR NON-SUIT",
+    "line": 4600,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "163",
+    "title": "DISMISSAL AS TO PARTIES SERVED, ETC",
+    "line": 4622,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "165",
+    "title": "ABANDONMENT",
+    "line": 4632,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "165a",
+    "title": "DISMISSAL FOR WANT OF PROSECUTION",
+    "line": 4638,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "166",
+    "title": "PRE-TRIAL CONFERENCE",
+    "line": 4691,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "166a",
+    "title": "SUMMARY JUDGMENT",
+    "line": 4764,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "167",
+    "title": "OFFER OF SETTLEMENT; AWARD OF LITIGATION COSTS",
+    "line": 4995,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "168",
+    "title": "PERMISSION TO APPEAL",
+    "line": 5198,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "169",
+    "title": "EXPEDITED ACTIONS",
+    "line": 5217,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "171",
+    "title": "MASTER IN CHANCERY",
+    "line": 5347,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "172",
+    "title": "AUDIT",
+    "line": 5378,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "173",
+    "title": "GUARDIAN AD LITEM",
+    "line": 5394,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "174",
+    "title": "CONSOLIDATION; SEPARATE TRIALS",
+    "line": 5537,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "175",
+    "title": "ISSUE OF LAW AND DILATORY PLEAS",
+    "line": 5550,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "176",
+    "title": "SUBPOENAS",
+    "line": 5564,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "180",
+    "title": "REFUSAL TO TESTIFY",
+    "line": 5748,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "181",
+    "title": "PARTY AS WITNESS",
+    "line": 5754,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "183",
+    "title": "INTERPRETERS",
+    "line": 5766,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "185",
+    "title": "SUIT ON ACCOUNT",
+    "line": 5788,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "190",
+    "title": "DISCOVERY LIMITATIONS",
+    "line": 5820,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "191",
+    "title": "MODIFYING DISCOVERY PROCEDURES AND LIMITATIONS;",
+    "line": 6063,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "192",
+    "title": "PERMISSIBLE DISCOVERY: FORMS AND SCOPE; WORK PRODUCT;",
+    "line": 6213,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "193",
+    "title": "WRITTEN DISCOVERY: RESPONSE; OBJECTION; ASSERTION OF",
+    "line": 6518,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "194",
+    "title": "REQUIRED DISCLOSURES IN SUITS NOT GOVERNED BY THE",
+    "line": 6782,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "194a",
+    "title": "REQUESTS FOR DISCLOSURE IN SUITS GOVERNED",
+    "line": 6943,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "195",
+    "title": "DISCOVERY REGARDING TESTIFYING EXPERT WITNESSES IN",
+    "line": 7054,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "196",
+    "title": "REQUESTS FOR PRODUCTION AND INSPECTION TO PARTIES;",
+    "line": 7332,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "197",
+    "title": "INTERROGATORIES TO PARTIES",
+    "line": 7520,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "198",
+    "title": "REQUESTS FOR ADMISSIONS",
+    "line": 7593,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "199",
+    "title": "DEPOSITIONS UPON ORAL EXAMINATION",
+    "line": 7640,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "200",
+    "title": "DEPOSITIONS UPON WRITTEN QUESTIONS",
+    "line": 7870,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "201",
+    "title": "DISCOVERY IN OTHER STATES AND FOREIGN COUNTRIES FOR USE",
+    "line": 7936,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "202",
+    "title": "DEPOSITIONS BEFORE SUIT OR TO INVESTIGATE CLAIMS",
+    "line": 8087,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "203",
+    "title": "SIGNING, CERTIFICATION AND USE OF ORAL AND WRITTEN",
+    "line": 8229,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "204",
+    "title": "PHYSICAL AND MENTAL EXAMINATION",
+    "line": 8372,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "205",
+    "title": "DISCOVERY FROM NON-PARTIES",
+    "line": 8459,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "215",
+    "title": "ABUSE OF DISCOVERY; SANCTIONS",
+    "line": 8539,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "216",
+    "title": "REQUEST FOR JURY TRIAL",
+    "line": 8759,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "217",
+    "title": "OATH OF INABILITY",
+    "line": 8776,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "218",
+    "title": "JURY DOCKET",
+    "line": 8784,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "219",
+    "title": "JURY TRIAL DAY",
+    "line": 8791,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "220",
+    "title": "WITHDRAWING CAUSE FROM JURY DOCKET",
+    "line": 8800,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "221",
+    "title": "CHALLENGE TO THE ARRAY",
+    "line": 8808,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "222",
+    "title": "WHEN CHALLENGE IS SUSTAINED",
+    "line": 8820,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "223",
+    "title": "JURY LIST IN CERTAIN COUNTIES",
+    "line": 8828,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "224",
+    "title": "PREPARING JURY LIST",
+    "line": 8843,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "225",
+    "title": "SUMMONING TALESMAN",
+    "line": 8858,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "226",
+    "title": "OATH TO JURY PANEL",
+    "line": 8867,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "226a",
+    "title": "INSTRUCTIONS TO JURY PANEL AND JURY",
+    "line": 8875,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "227",
+    "title": "CHALLENGE TO JUROR",
+    "line": 9327,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "229",
+    "title": "CHALLENGE FOR CAUSE",
+    "line": 9342,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "230",
+    "title": "CERTAIN QUESTIONS NOT TO BE ASKED",
+    "line": 9350,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "231",
+    "title": "NUMBER REDUCED BY CHALLENGES",
+    "line": 9357,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "232",
+    "title": "MAKING PEREMPTORY CHALLENGES",
+    "line": 9366,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "233",
+    "title": "NUMBER OF PEREMPTORY CHALLENGES",
+    "line": 9374,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "234",
+    "title": "LISTS RETURNED TO THE CLERK",
+    "line": 9397,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "235",
+    "title": "IF JURY IS INCOMPLETE",
+    "line": 9406,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "236",
+    "title": "OATH TO JURY",
+    "line": 9413,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "237",
+    "title": "APPEARANCE DAY",
+    "line": 9425,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "237a",
+    "title": "CASES REMANDED FROM FEDERAL COURT",
+    "line": 9433,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "238",
+    "title": "CALL OF APPEARANCE DOCKET",
+    "line": 9449,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "239",
+    "title": "JUDGMENT BY DEFAULT",
+    "line": 9457,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "239a",
+    "title": "NOTICE OF DEFAULT JUDGMENT",
+    "line": 9465,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "240",
+    "title": "WHERE ONLY SOME ANSWER",
+    "line": 9479,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "241",
+    "title": "ASSESSING DAMAGES ON LIQUIDATED DEMANDS",
+    "line": 9487,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "243",
+    "title": "UNLIQUIDATED DEMANDS",
+    "line": 9498,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "244",
+    "title": "ON SERVICE BY PUBLICATION",
+    "line": 9509,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "245",
+    "title": "ASSIGNMENT OF CASES FOR TRIAL",
+    "line": 9519,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "246",
+    "title": "CLERK TO GIVE NOTICE OF SETTINGS",
+    "line": 9540,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "247",
+    "title": "TRIED WHEN SET",
+    "line": 9549,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "248",
+    "title": "JURY CASES",
+    "line": 9560,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "249",
+    "title": "CALL OF NON-JURY DOCKET",
+    "line": 9571,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "251",
+    "title": "CONTINUANCE",
+    "line": 9584,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "252",
+    "title": "APPLICATION FOR CONTINUANCE",
+    "line": 9591,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "253",
+    "title": "ABSENCE OF COUNSEL AS GROUND FOR CONTINUANCE",
+    "line": 9610,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "254",
+    "title": "ATTENDANCE ON LEGISLATURE",
+    "line": 9618,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "255",
+    "title": "CHANGE OF VENUE BY CONSENT",
+    "line": 9639,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "257",
+    "title": "GRANTED ON MOTION",
+    "line": 9650,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "258",
+    "title": "SHALL BE GRANTED",
+    "line": 9667,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "259",
+    "title": "TO WHAT COUNTY",
+    "line": 9679,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "261",
+    "title": "TRANSCRIPT ON CHANGE",
+    "line": 9702,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "262",
+    "title": "TRIAL BY THE COURT",
+    "line": 9715,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "263",
+    "title": "AGREED CASE",
+    "line": 9721,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "264",
+    "title": "VIDEOTAPE TRIAL",
+    "line": 9729,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "265",
+    "title": "ORDER OF PROCEEDINGS ON TRIAL BY JURY",
+    "line": 9740,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "266",
+    "title": "OPEN AND CLOSE - ADMISSION",
+    "line": 9768,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "267",
+    "title": "WITNESSES PLACED UNDER RULE",
+    "line": 9788,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "268",
+    "title": "MOTION FOR INSTRUCTED VERDICT",
+    "line": 9813,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "269",
+    "title": "ARGUMENT",
+    "line": 9818,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "270",
+    "title": "ADDITIONAL TESTIMONY",
+    "line": 9864,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "271",
+    "title": "CHARGE TO THE JURY",
+    "line": 9875,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "272",
+    "title": "REQUISITES",
+    "line": 9884,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "273",
+    "title": "JURY SUBMISSIONS",
+    "line": 9901,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "274",
+    "title": "OBJECTIONS AND REQUESTS",
+    "line": 9912,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "275",
+    "title": "CHARGE READ BEFORE ARGUMENT",
+    "line": 9924,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "276",
+    "title": "REFUSAL OR MODIFICATION",
+    "line": 9932,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "277",
+    "title": "SUBMISSION TO THE JURY",
+    "line": 9946,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "278",
+    "title": "SUBMISSION OF QUESTIONS, DEFINITIONS, AND INSTRUCTIONS",
+    "line": 9994,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "279",
+    "title": "OMISSIONS FROM THE CHARGE",
+    "line": 10012,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "280",
+    "title": "PRESIDING JUROR OF JURY",
+    "line": 10036,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "281",
+    "title": "PAPERS TAKEN TO JURY ROOM",
+    "line": 10041,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "282",
+    "title": "JURY KEPT TOGETHER",
+    "line": 10051,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "283",
+    "title": "DUTY OF OFFICER ATTENDING JURY",
+    "line": 10059,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "284",
+    "title": "JUDGE TO CAUTION JURY",
+    "line": 10067,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "285",
+    "title": "JURY MAY COMMUNICATE WITH COURT",
+    "line": 10082,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "286",
+    "title": "JURY MY RECEIVE FURTHER INSTRUCTIONS",
+    "line": 10090,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "287",
+    "title": "DISAGREEMENT AS TO EVIDENCE",
+    "line": 10101,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "288",
+    "title": "COURT OPEN FOR JURY",
+    "line": 10113,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "289",
+    "title": "DISCHARGE OF JURY",
+    "line": 10122,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "290",
+    "title": "DEFINITION AND SUBSTANCE",
+    "line": 10139,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "291",
+    "title": "FORM OF VERDICT",
+    "line": 10151,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "292",
+    "title": "VERDICT BY PORTION OF ORIGINAL JURY",
+    "line": 10158,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "293",
+    "title": "WHEN THE JURY AGREE",
+    "line": 10182,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "294",
+    "title": "POLLING THE JURY",
+    "line": 10191,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "295",
+    "title": "CORRECTION OF VERDICT",
+    "line": 10201,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "296",
+    "title": "REQUESTS FOR FINDINGS OF FACTS AND CONCLUSIONS OF LAW",
+    "line": 10223,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "297",
+    "title": "TIME TO SEND FINDINGS OF FACT AND CONCLUSIONS OF LAW",
+    "line": 10238,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "298",
+    "title": "ADDITIONAL OR AMENDED FINDINGS OF FACT AND",
+    "line": 10257,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "299",
+    "title": "OMITTED FINDINGS",
+    "line": 10273,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "300",
+    "title": "COURT TO RENDER JUDGMENT",
+    "line": 10303,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "301",
+    "title": "JUDGMENTS",
+    "line": 10310,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "302",
+    "title": "ON COUNTERCLAIM",
+    "line": 10325,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "303",
+    "title": "ON COUNTERCLAIM FOR COSTS",
+    "line": 10332,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "304",
+    "title": "JUDGMENT UPON RECORD",
+    "line": 10340,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "305",
+    "title": "PROPOSED JUDGMENT",
+    "line": 10347,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "306",
+    "title": "RECITATION OF JUDGMENT",
+    "line": 10363,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "306a",
+    "title": "PERIODS TO RUN FROM SIGNING OF JUDGMENT",
+    "line": 10372,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "306b",
+    "title": "ADVICE OF RIGHT TO APPEAL IN ORDERS CERTIFYING A CHILD",
+    "line": 10433,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "306c",
+    "title": "PREMATURELY FILED DOCUMENTS",
+    "line": 10451,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "307",
+    "title": "EXCEPTIONS, ETC., TRANSCRIPT",
+    "line": 10464,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "308",
+    "title": "COURT SHALL ENFORCE ITS DECREES",
+    "line": 10475,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "308a",
+    "title": "IN SUITS AFFECTING THE PARENT-CHILD RELATIONSHIP",
+    "line": 10484,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "308b",
+    "title": "DETERMINING THE ENFORCEABILITY OF A JUDGMENT OR",
+    "line": 10508,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "309",
+    "title": "IN FORECLOSURE PROCEEDINGS",
+    "line": 10590,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "310",
+    "title": "WRIT OF POSSESSION",
+    "line": 10605,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "311",
+    "title": "ON APPEAL FROM PROBATE COURT",
+    "line": 10616,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "312",
+    "title": "ON APPEAL FROM JUSTICE COURT",
+    "line": 10623,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "313",
+    "title": "AGAINST EXECUTORS, ETC",
+    "line": 10629,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "314",
+    "title": "CONFESSION OF JUDGMENT",
+    "line": 10639,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "315",
+    "title": "REMITTITUR",
+    "line": 10659,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "316",
+    "title": "CORRECTION OF CLERICAL MISTAKES IN JUDGMENT RECORD",
+    "line": 10669,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "320",
+    "title": "MOTION AND ACTION OF COURT THEREON",
+    "line": 10685,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "321",
+    "title": "FORM",
+    "line": 10699,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "322",
+    "title": "GENERALITY TO BE AVOIDED",
+    "line": 10707,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "324",
+    "title": "PREREQUISITES OF APPEAL",
+    "line": 10716,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "326",
+    "title": "NOT MORE THAN TWO",
+    "line": 10758,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "327",
+    "title": "FOR JURY MISCONDUCT",
+    "line": 10764,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "329",
+    "title": "MOTION FOR NEW TRIAL ON JUDGMENT FOLLOWING CITATION",
+    "line": 10787,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "329a",
+    "title": "COUNTY COURT CASES",
+    "line": 10816,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "329b",
+    "title": "TIME FOR FILING MOTIONS",
+    "line": 10827,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "330",
+    "title": "RULES OF PRACTICE AND PROCEDURE IN CERTAIN DISTRICT",
+    "line": 10892,
+    "part": "PART II - RULES OF PRACTICE IN DISTRICT AND COUNTY COURTS",
+    "section": null
+  },
+  {
+    "rule": "352",
+    "title": "THE BUSINESS COURT GENERALLY",
+    "line": 10986,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "353",
+    "title": "FEES FOR BUSINESS COURT ACTIONS",
+    "line": 10996,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "354",
+    "title": "ACTION ORIGINALLY FILED IN THE BUSINESS COURT",
+    "line": 11008,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "355",
+    "title": "ACTION REMOVED TO THE BUSINESS COURT",
+    "line": 11064,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "356",
+    "title": "ACTION TRANSFERRED TO THE BUSINESS COURT",
+    "line": 11144,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "357",
+    "title": "EFFECT OF DISMISSAL OF AN ACTION OR CLAIM",
+    "line": 11177,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "358",
+    "title": "APPEARANCE AT BUSINESS COURT PROCEEDINGS",
+    "line": 11183,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "359",
+    "title": "MAKING A RECORD",
+    "line": 11198,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "360",
+    "title": "WRITTEN OPINIONS IN BUSINESS COURT ACTIONS",
+    "line": 11205,
+    "part": "PART III - RULES OF PRACTICE IN THE BUSINESS COURT",
+    "section": null
+  },
+  {
+    "rule": "500",
+    "title": "GENERAL RULES",
+    "line": 11280,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "501",
+    "title": "CITATION AND SERVICE",
+    "line": 11635,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "502",
+    "title": "INSTITUTION OF SUIT",
+    "line": 11870,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "503",
+    "title": "DEFAULT JUDGMENT; PRE-TRIAL MATTERS; TRIAL",
+    "line": 12129,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "504",
+    "title": "JURY",
+    "line": 12271,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "505",
+    "title": "JUDGMENT; NEW TRIAL",
+    "line": 12343,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "506",
+    "title": "APPEAL",
+    "line": 12432,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "507",
+    "title": "ADMINISTRATIVE RULES FOR JUDGES AND COURT PERSONNEL",
+    "line": 12565,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "508",
+    "title": "DEBT CLAIM CASES",
+    "line": 12628,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "509",
+    "title": "REPAIR AND REMEDY CASES",
+    "line": 12766,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "510",
+    "title": "EVICTION CASES",
+    "line": 13031,
+    "part": "PART V - RULES OF PRACTICE IN JUSTICE COURTS",
+    "section": null
+  },
+  {
+    "rule": "592",
+    "title": "APPLICATION FOR WRIT OF ATTACHMENT AND ORDER",
+    "line": 14333,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "592a",
+    "title": "BOND FOR ATTACHMENT",
+    "line": 14361,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "592b",
+    "title": "FORM OF ATTACHMENT BOND",
+    "line": 14376,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "593",
+    "title": "REQUISITES FOR WRIT",
+    "line": 14392,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "594",
+    "title": "FORM OF WRIT",
+    "line": 14400,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "595",
+    "title": "SEVERAL WRITS",
+    "line": 14417,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "596",
+    "title": "DELIVERY OF WRIT",
+    "line": 14424,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "597",
+    "title": "DUTY OF OFFICER",
+    "line": 14431,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "598",
+    "title": "LEVY, HOW MADE",
+    "line": 14439,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "598a",
+    "title": "SERVICE OF WRIT ON DEFENDANT",
+    "line": 14445,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "599",
+    "title": "DEFENDANT MAY REPLEVY",
+    "line": 14464,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "600",
+    "title": "SALE OF PERISHABLE PROPERTY",
+    "line": 14499,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "601",
+    "title": "TO PROTECT INTERESTS",
+    "line": 14509,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "602",
+    "title": "BOND OF APPLICANT FOR SALE",
+    "line": 14518,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "603",
+    "title": "PROCEDURE FOR SALE",
+    "line": 14528,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "604",
+    "title": "RETURN OF SALE",
+    "line": 14538,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "605",
+    "title": "JUDGE MAY MAKE NECESSARY ORDERS",
+    "line": 14548,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "606",
+    "title": "RETURN OF WRIT",
+    "line": 14555,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "607",
+    "title": "REPORT OF DISPOSITION OF PROPERTY",
+    "line": 14566,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "608",
+    "title": "DISSOLUTION OR MODIFICATION OF WRIT OF ATTACHMENT",
+    "line": 14574,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "609",
+    "title": "AMENDMENT",
+    "line": 14603,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "610",
+    "title": "APPLICATION FOR DISTRESS WARRANT AND ORDER",
+    "line": 14615,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "611",
+    "title": "BOND FOR DISTRESS WARRANT",
+    "line": 14649,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "612",
+    "title": "REQUISITES FOR WARRANT",
+    "line": 14663,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "613",
+    "title": "SERVICE OF WARRANT ON DEFENDANT",
+    "line": 14670,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "614",
+    "title": "DEFENDANT MAY REPLEVY",
+    "line": 14689,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "614a",
+    "title": "DISSOLUTION OR MODIFICATION OF DISTRESS WARRANT",
+    "line": 14725,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "615",
+    "title": "SALE OF PERISHABLE PROPERTY",
+    "line": 14754,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "616",
+    "title": "TO PROTECT INTERESTS",
+    "line": 14764,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "617",
+    "title": "PROCEDURE FOR SALE",
+    "line": 14781,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "618",
+    "title": "RETURN OF SALE",
+    "line": 14791,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "619",
+    "title": "CITATION FOR DEFENDANT",
+    "line": 14800,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "620",
+    "title": "PETITION",
+    "line": 14815,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "621",
+    "title": "ENFORCEMENT OF JUDGMENT",
+    "line": 14823,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "621a",
+    "title": "DISCOVERY AND ENFORCEMENT OF JUDGMENT",
+    "line": 14830,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "622",
+    "title": "EXECUTION",
+    "line": 14848,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "623",
+    "title": "ON DEATH OF EXECUTOR",
+    "line": 14857,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "624",
+    "title": "ON DEATH OF NOMINAL PLAINTIFF",
+    "line": 14868,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "625",
+    "title": "ON MONEY OF DECEASED",
+    "line": 14875,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "626",
+    "title": "ON PROPERTY OF DECEASED",
+    "line": 14881,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "627",
+    "title": "TIME FOR ISSUANCE",
+    "line": 14890,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "628",
+    "title": "EXECUTION WITHIN THIRTY DAYS",
+    "line": 14901,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "629",
+    "title": "REQUISITES OF EXECUTION",
+    "line": 14909,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "630",
+    "title": "EXECUTION ON JUDGMENT FOR MONEY",
+    "line": 14922,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "631",
+    "title": "EXECUTION FOR SALE OF PARTICULAR PROPERTY",
+    "line": 14932,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "632",
+    "title": "EXECUTION FOR DELIVERY OF CERTAIN PROPERTY",
+    "line": 14939,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "633",
+    "title": "EXECUTION FOR POSSESSION OR VALUE OF PERSONAL",
+    "line": 14947,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "634",
+    "title": "EXECUTION SUPERSEDED",
+    "line": 14956,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "635",
+    "title": "STAY OF EXECUTION IN JUSTICE COURT",
+    "line": 14963,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "636",
+    "title": "INDORSEMENTS BY OFFICER",
+    "line": 14981,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "637",
+    "title": "LEVY OF EXECUTION",
+    "line": 14988,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "638",
+    "title": "PROPERTY NOT TO BE DESIGNATED",
+    "line": 15004,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "639",
+    "title": "LEVY",
+    "line": 15010,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "640",
+    "title": "LEVY ON STOCK RUNNING AT LARGE",
+    "line": 15020,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "641",
+    "title": "LEVY ON SHARES OF STOCK",
+    "line": 15030,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "643",
+    "title": "LEVY ON GOODS PLEDGED OR MORTGAGED",
+    "line": 15041,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "644",
+    "title": "MAY GIVE DELIVERY BOND",
+    "line": 15052,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "645",
+    "title": "PROPERTY MAY BE SOLD BY DEFENDANT",
+    "line": 15061,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "646",
+    "title": "FORFEITED DELIVERY BOND",
+    "line": 15067,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "646a",
+    "title": "SALE OF REAL PROPERTY",
+    "line": 15079,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "647",
+    "title": "NOTICE OF SALE OF REAL ESTATE",
+    "line": 15087,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "649",
+    "title": "SALE OF PERSONAL PROPERTY",
+    "line": 15121,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "650",
+    "title": "NOTICE OF SALE OF PERSONAL PROPERTY",
+    "line": 15136,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "651",
+    "title": "WHEN EXECUTION IS NOT SATISFIED",
+    "line": 15143,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "652",
+    "title": "PURCHASER FAILING TO COMPLY",
+    "line": 15151,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "653",
+    "title": "RESALE OF PROPERTY",
+    "line": 15161,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "654",
+    "title": "RETURN OF EXECUTION",
+    "line": 15168,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "655",
+    "title": "RETURN OF EXECUTION BY MAIL",
+    "line": 15178,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "656",
+    "title": "EXECUTION DOCKET",
+    "line": 15185,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "657",
+    "title": "JUDGMENT FINAL FOR GARNISHMENT",
+    "line": 15203,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "658",
+    "title": "APPLICATION FOR WRIT OF GARNISHMENT AND ORDER",
+    "line": 15212,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "658a",
+    "title": "BOND FOR GARNISHMENT",
+    "line": 15238,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "659",
+    "title": "CASE DOCKETED",
+    "line": 15262,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "661",
+    "title": "FORM OF WRIT",
+    "line": 15280,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "662",
+    "title": "DELIVERY OF WRIT",
+    "line": 15308,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "663",
+    "title": "EXECUTION AND RETURN OF WRIT",
+    "line": 15315,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "663a",
+    "title": "SERVICE OF WRIT AND OTHER DOCUMENTS ON DEFENDANT",
+    "line": 15322,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "664",
+    "title": "DEFENDANT MAY REPLEVY",
+    "line": 15395,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "664a",
+    "title": "DISSOLUTION OR MODIFICATION OF WRIT OF GARNISHMENT",
+    "line": 15432,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "665",
+    "title": "ANSWER TO WRIT",
+    "line": 15471,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "666",
+    "title": "GARNISHEE DISCHARGED",
+    "line": 15480,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "667",
+    "title": "JUDGMENT BY DEFAULT",
+    "line": 15491,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "668",
+    "title": "JUDGMENT WHEN GARNISHEE IS INDEBTED",
+    "line": 15502,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "669",
+    "title": "JUDGMENT FOR EFFECTS",
+    "line": 15516,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "670",
+    "title": "REFUSAL TO DELIVER EFFECTS",
+    "line": 15528,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "672",
+    "title": "SALE OF EFFECTS",
+    "line": 15543,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "673",
+    "title": "MAY TRAVERSE ANSWER",
+    "line": 15550,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "674",
+    "title": "TRIAL OF ISSUE",
+    "line": 15558,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "675",
+    "title": "DOCKET AND NOTICE",
+    "line": 15564,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "676",
+    "title": "ISSUE TRIED IN OTHER CASES",
+    "line": 15580,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "677",
+    "title": "COSTS",
+    "line": 15586,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "678",
+    "title": "GARNISHEE DISCHARGED ON PROOF",
+    "line": 15595,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "679",
+    "title": "AMENDMENT",
+    "line": 15604,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "679b",
+    "title": "PERSONAL PROPERTY EXEMPTIONS IN POST-JUDGMENT",
+    "line": 15642,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "680",
+    "title": "TEMPORARY RESTRAINING ORDER",
+    "line": 15718,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "681",
+    "title": "TEMPORARY INJUNCTIONS: NOTICE",
+    "line": 15745,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "682",
+    "title": "SWORN PETITION",
+    "line": 15750,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "683",
+    "title": "FORM AND SCOPE OF INJUNCTION OR RESTRAINING ORDER",
+    "line": 15757,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "684",
+    "title": "APPLICANT'S BOND",
+    "line": 15773,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "685",
+    "title": "FILING AND DOCKETING",
+    "line": 15795,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "686",
+    "title": "CITATION",
+    "line": 15805,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "687",
+    "title": "REQUISITES OF WRIT",
+    "line": 15820,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "688",
+    "title": "CLERK TO ISSUE WRIT",
+    "line": 15846,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "689",
+    "title": "SERVICE AND RETURN",
+    "line": 15860,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "690",
+    "title": "THE ANSWER",
+    "line": 15867,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "691",
+    "title": "BOND ON DISSOLUTION",
+    "line": 15874,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "692",
+    "title": "DISOBEDIENCE",
+    "line": 15888,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "693",
+    "title": "PRINCIPLES OF EQUITY APPLICABLE",
+    "line": 15908,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "693a",
+    "title": "BOND IN DIVORCE CASE",
+    "line": 15914,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "694",
+    "title": "NO MANDAMUS WITHOUT NOTICE",
+    "line": 15923,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "695",
+    "title": "NO RECEIVER OF IMMOVABLE PROPERTY APPOINTED WITHOUT",
+    "line": 15932,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "695a",
+    "title": "BOND, AND BOND IN DIVORCE CASES",
+    "line": 15945,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "696",
+    "title": "APPLICATION FOR WRIT OF SEQUESTRATION AND ORDER",
+    "line": 15960,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "697",
+    "title": "PETITION",
+    "line": 15992,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "698",
+    "title": "BOND FOR SEQUESTRATION",
+    "line": 15998,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "699",
+    "title": "REQUISITES OF WRIT",
+    "line": 16018,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "700",
+    "title": "AMENDMENT",
+    "line": 16032,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "700a",
+    "title": "SERVICE OF WRIT ON DEFENDANT",
+    "line": 16042,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "701",
+    "title": "DEFENDANT MAY REPLEVY",
+    "line": 16063,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "702",
+    "title": "BOND FOR PERSONAL PROPERTY",
+    "line": 16080,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "703",
+    "title": "BOND FOR REAL ESTATE",
+    "line": 16091,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "704",
+    "title": "RETURN OF BOND AND ENTRY OF JUDGMENT",
+    "line": 16098,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "705",
+    "title": "DEFENDANT MAY RETURN SEQUESTERED PROPERTY",
+    "line": 16109,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "706",
+    "title": "DISPOSITION OF THE PROPERTY BY OFFICER",
+    "line": 16126,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "707",
+    "title": "EXECUTION",
+    "line": 16136,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "708",
+    "title": "PLAINTIFF MAY REPLEVY",
+    "line": 16141,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "709",
+    "title": "WHEN BOND FORFEITED",
+    "line": 16169,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "710",
+    "title": "SALE OF PERISHABLE GOODS",
+    "line": 16181,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "711",
+    "title": "ORDER OF SALE FOR",
+    "line": 16193,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "712",
+    "title": "RETURN OF ORDER",
+    "line": 16202,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "712a",
+    "title": "DISSOLUTION OR MODIFICATION OF WRIT OF SEQUESTRATION",
+    "line": 16209,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "713",
+    "title": "SALE ON DEBT NOT DUE",
+    "line": 16239,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "714",
+    "title": "PURCHASER'S BOND",
+    "line": 16247,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "715",
+    "title": "RETURN OF BOND",
+    "line": 16258,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "716",
+    "title": "RECOVERY ON BOND",
+    "line": 16265,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "717",
+    "title": "CLAIMANT MUST MAKE AFFIDAVIT",
+    "line": 16276,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "718",
+    "title": "PROPERTY DELIVERED TO CLAIMANT",
+    "line": 16300,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "719",
+    "title": "BOND",
+    "line": 16323,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "720",
+    "title": "RETURN OF BOND",
+    "line": 16341,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "721",
+    "title": "OUT-COUNTY LEVY",
+    "line": 16353,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "722",
+    "title": "RETURN OF ORIGINAL WRIT",
+    "line": 16363,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "723",
+    "title": "DOCKETING CAUSE",
+    "line": 16372,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "724",
+    "title": "ISSUE MADE UP",
+    "line": 16379,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "725",
+    "title": "JUDGMENT BY DEFAULT",
+    "line": 16389,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "726",
+    "title": "JUDGMENT OF NON-SUIT",
+    "line": 16399,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "727",
+    "title": "PROCEEDINGS",
+    "line": 16404,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "728",
+    "title": "BURDEN OF PROOF",
+    "line": 16410,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "729",
+    "title": "COPY OF WRIT EVIDENCE",
+    "line": 16418,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "730",
+    "title": "FAILURE TO ESTABLISH TITLE",
+    "line": 16426,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "731",
+    "title": "EXECUTION SHALL ISSUE",
+    "line": 16435,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "732",
+    "title": "RETURN OF PROPERTY BY CLAIMANT",
+    "line": 16449,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "733",
+    "title": "CLAIM IS A RELEASE OF DAMAGES",
+    "line": 16456,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "734",
+    "title": "LEVY ON OTHER PROPERTY",
+    "line": 16462,
+    "part": "PART VI - RULES RELATING TO ANCILLARY PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "735",
+    "title": "FORECLOSURES REQUIRING A COURT ORDER",
+    "line": 16473,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "736",
+    "title": "EXPEDITED ORDER PROCEEDING",
+    "line": 16505,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "756",
+    "title": "PETITION",
+    "line": 16809,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "757",
+    "title": "CITATION AND SERVICE",
+    "line": 16823,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "758",
+    "title": "WHERE DEFENDANT IS UNKNOWN OR RESIDENCE IS UNKNOWN",
+    "line": 16830,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "759",
+    "title": "JUDGMENT WHERE DEFENDANT CITED BY PUBLICATION",
+    "line": 16844,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "760",
+    "title": "COURT SHALL DETERMINE, WHAT",
+    "line": 16856,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "761",
+    "title": "APPOINTMENT OF COMMISSIONERS",
+    "line": 16865,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "762",
+    "title": "WRIT OF PARTITION",
+    "line": 16877,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "763",
+    "title": "SERVICE OF WRIT OF PARTITION",
+    "line": 16885,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "764",
+    "title": "MAY APPOINT SURVEYOR",
+    "line": 16892,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "765",
+    "title": "RETURN OF WRIT",
+    "line": 16899,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "766",
+    "title": "SHALL PROCEED TO PARTITION",
+    "line": 16906,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "767",
+    "title": "MAY CAUSE SURVEY",
+    "line": 16912,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "768",
+    "title": "SHALL DIVIDE REAL ESTATE",
+    "line": 16918,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "769",
+    "title": "REPORT OF COMMISSIONERS",
+    "line": 16929,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "770",
+    "title": "PROPERTY INCAPABLE OF DIVISION",
+    "line": 16957,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "771",
+    "title": "OBJECTIONS TO REPORT",
+    "line": 16967,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "772",
+    "title": "PROCEDURE",
+    "line": 16983,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "773",
+    "title": "VALUE ASCERTAINED",
+    "line": 16990,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "774",
+    "title": "DECREE OF COURT EXECUTED",
+    "line": 16996,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "775",
+    "title": "PROPERTY SOLD",
+    "line": 17004,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "776",
+    "title": "CONSTRUCTION",
+    "line": 17016,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "777",
+    "title": "PLEADING AND PRACTICE",
+    "line": 17024,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "778",
+    "title": "COSTS",
+    "line": 17031,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "779",
+    "title": "JOINDER OF PARTIES",
+    "line": 17039,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "780",
+    "title": "CITATION TO ISSUE",
+    "line": 17050,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "781",
+    "title": "PROCEEDING AS IN CIVIL CASES",
+    "line": 17056,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "782",
+    "title": "REMEDY CUMULATIVE",
+    "line": 17066,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "783",
+    "title": "REQUISITES OF PETITION",
+    "line": 17074,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "784",
+    "title": "THE POSSESSOR SHALL BE DEFENDANT",
+    "line": 17100,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "785",
+    "title": "MAY JOIN AS DEFENDANTS, WHEN",
+    "line": 17106,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "786",
+    "title": "WARRANTOR, ETC., MAY BE MADE A PARTY",
+    "line": 17113,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "787",
+    "title": "LANDLORD MAY BECOME DEFENDANT",
+    "line": 17120,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "789",
+    "title": "PROOF UNDER SUCH PLEA",
+    "line": 17135,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "790",
+    "title": "ANSWER TAKEN AS ADMITTING POSSESSION",
+    "line": 17144,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "791",
+    "title": "MAY DEMAND ABSTRACT OF TITLE",
+    "line": 17152,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "792",
+    "title": "TIME TO FILE ABSTRACT",
+    "line": 17159,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "793",
+    "title": "ABSTRACT SHALL STATE, WHAT",
+    "line": 17168,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "794",
+    "title": "AMENDED ABSTRACT",
+    "line": 17186,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "795",
+    "title": "RULES IN OTHER CASES OBSERVED",
+    "line": 17195,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "796",
+    "title": "SURVEYOR APPOINTED, ETC",
+    "line": 17202,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "797",
+    "title": "SURVEY UNNECESSARY, WHEN",
+    "line": 17210,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "798",
+    "title": "COMMON SOURCE OF TITLE",
+    "line": 17217,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "799",
+    "title": "JUDGMENT BY DEFAULT",
+    "line": 17229,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "800",
+    "title": "PROOF EX PARTE",
+    "line": 17238,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "801",
+    "title": "WHEN DEFENDANT CLAIMS PART ONLY",
+    "line": 17246,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "802",
+    "title": "WHEN PLAINTIFF PROVES PART",
+    "line": 17252,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "803",
+    "title": "MAY RECOVER A PART",
+    "line": 17258,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "804",
+    "title": "THE JUDGMENT",
+    "line": 17265,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "805",
+    "title": "DAMAGES",
+    "line": 17274,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "806",
+    "title": "CLAIM FOR IMPROVEMENTS",
+    "line": 17285,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "807",
+    "title": "JUDGMENT WHEN CLAIM FOR IMPROVEMENTS IS MADE",
+    "line": 17293,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "808",
+    "title": "THESE RULES SHALL NOT GOVERN, WHEN",
+    "line": 17301,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "809",
+    "title": "THESE RULES SHALL NOT GOVERN, WHEN",
+    "line": 17309,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "810",
+    "title": "REQUISITES OF PLEADINGS",
+    "line": 17319,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "811",
+    "title": "SERVICE BY PUBLICATION IN ACTIONS UNDER SECTION 17.003,",
+    "line": 17336,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "812",
+    "title": "NO JUDGMENT BY DEFAULT",
+    "line": 17343,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "813",
+    "title": "SUIT TO EXTINGUISH LIEN",
+    "line": 17351,
+    "part": "PART VII - RULES RELATING TO SPECIAL PROCEEDINGS",
+    "section": null
+  },
+  {
+    "rule": "814",
+    "title": "EFFECTIVE DATE",
+    "line": 17363,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "815",
+    "title": "SUBSTANTIVE RIGHTS UNAFFECTED",
+    "line": 17376,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "816",
+    "title": "JURISDICTION AND VENUE UNAFFECTED",
+    "line": 17384,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "818",
+    "title": "REFERENCE TO FORMER STATUTES",
+    "line": 17392,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "819",
+    "title": "PROCEDURE CONTINUED",
+    "line": 17400,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "820",
+    "title": "WORKERS' COMPENSATION LAW",
+    "line": 17409,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "821",
+    "title": "PRIOR COURT RULES REPEALED",
+    "line": 17416,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  },
+  {
+    "rule": "822",
+    "title": "TITLE",
+    "line": 17427,
+    "part": "PART VIII - CLOSING RULES",
+    "section": null
+  }
+]

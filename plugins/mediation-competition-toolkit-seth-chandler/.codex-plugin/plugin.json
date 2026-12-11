@@ -1,0 +1,37 @@
+{
+  "name": "mediation-competition-toolkit",
+  "version": "1.0.0",
+  "description": "Create and independently validate commercial mediation-competition problems and confidential packets.",
+  "author": {
+    "name": "Seth J. Chandler",
+    "url": "https://legaled.ai"
+  },
+  "homepage": "https://legaled.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mediation",
+    "alternative-dispute-resolution",
+    "legal-education",
+    "competition",
+    "simulation",
+    "validation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mediation Competition Toolkit",
+    "shortDescription": "Generate and audit mediation competition packets.",
+    "longDescription": "A paired legal-education toolkit for creating original commercial mediation problems and independently auditing completed public and confidential packets for consistency, settlement design, information asymmetry, and competition readiness.",
+    "developerName": "Seth J. Chandler",
+    "category": "Education",
+    "capabilities": [
+      "Write",
+      "Analyze"
+    ],
+    "defaultPrompt": [
+      "Create an original mediation competition problem.",
+      "Validate these three mediation competition packets.",
+      "Generate a mediation problem, then audit it independently."
+    ],
+    "brandColor": "#0F4C5C"
+  }
+}

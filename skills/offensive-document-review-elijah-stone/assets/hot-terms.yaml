@@ -1,0 +1,956 @@
+# Hot Document Signal Bank
+# Companion theory: references/hot-doc-signals.md
+#
+# Universal signals only. Case-specific terms go in a separate case-terms.yaml (same shape)
+# and are ALWAYS worth more than anything in here. This bank is ~60% of the value; the
+# other 40% is the vocabulary of the specific case and the specific defendant.
+#
+# Matching: `terms` are whole-word, case-insensitive, `*` = suffix wildcard.
+#           `phrases` match across whitespace runs.
+#           `regex` are raw Python patterns, case-insensitive.
+# Every hit is a LEAD, not a finding.
+
+version: "1.0"
+
+scoring:
+  tier_weights:
+    A_consciousness_of_guilt: 10
+    B_evasion: 9
+    D_cost_vs_safety: 8
+    G_pretext: 7
+    C_notice: 6
+    F_deviation: 5
+    I_affirmative: 5
+    E_emotional: 3
+  multipliers:
+    author_decisionmaker: 1.5
+    in_key_window: 1.5
+    informal_channel: 1.3      # chat, sms, handwritten, personal account
+    forwarded_only: 0.5
+    boilerplate_zone: 0.1
+  hits_cap_per_tier: 4         # diminishing returns; 12 "risk" hits ≠ 12x signal
+  cooccurrence:
+    window_chars: 400
+    bonus: 12
+    pairs:                     # two weak signals colliding beat one strong signal alone
+      - [D_cost_vs_safety, F_deviation]      # "cheaper to" near "out of spec"
+      - [D_cost_vs_safety, C_notice]         # cost next to a known hazard
+      - [A_consciousness_of_guilt, B_evasion]
+      - [C_notice, F_deviation]
+      - [G_pretext, C_notice]
+  typographic_bonus: 4
+  ubiquity_penalty:
+    corpus_pct_threshold: 0.20  # a term in >20% of docs is this case's wallpaper, not a tell
+    factor: 0.25
+
+# --------------------------------------------------------------------------
+tiers:
+
+  A_consciousness_of_guilt:
+    description: >
+      The author knows something is wrong. Rarest, highest value. Legal vocabulary in the mouth
+      of a non-lawyer is the core move — it shows contemporaneous appreciation of risk, which is
+      the subjective-awareness element of gross negligence in the defendant's own words.
+    terms:
+      - jail
+      - prison
+      - indicted
+      - indictment
+      - felony
+      - criminal
+      - prosecut*
+      - sue
+      - sued
+      - suing
+      - lawsuit
+      - liable
+      - liability
+      - negligen*
+      - illegal
+      - unlawful
+      - fraud*
+      - perjur*
+      - obstruct*
+      - cover-up
+      - coverup
+      - whistleblow*
+      - subpoena
+      - deposition
+      - testify
+      - unethical
+      - defective          # ACC/Maslon red-flag list
+      - malfunction*       # ACC/Maslon red-flag list
+    phrases:
+      - "go to jail"
+      - "end up in jail"
+      - "go to prison"
+      - "against the law"
+      - "break the law"
+      - "breaking the law"
+      - "get sued"
+      - "we could be sued"
+      - "sued for this"
+      - "our fault"
+      - "my fault"
+      - "at fault"
+      - "that's on us"
+      - "we screwed up"
+      - "we messed up"
+      - "we blew it"
+      - "we dropped the ball"
+      - "what we did was wrong"
+      - "should never have"
+      - "shouldn't have"
+      - "never should have"
+      - "i knew this would happen"
+      - "i told them this would happen"
+      - "told you so"
+      - "this is going to bite us"
+      - "come back to bite"
+      - "somebody is going to get hurt"
+      - "someone is going to get hurt"
+      - "someone will get killed"
+      - "somebody's going to die"
+      - "cover our ass"
+      - "cover my ass"
+      - "cover ourselves"
+      - "cover yourself"
+      - "plausible deniability"
+      - "deniability"
+      - "off the record"
+      - "for the file"
+      - "papering the file"
+      - "poor design"          # ACC/Maslon red-flag list
+      - "costs too much to fix"  # ACC/Maslon red-flag list
+      - "we are exposed"
+      - "we're exposed"
+      - "we have exposure"
+    regex:
+      - '\bC\.?Y\.?A\.?\b'
+      - '\b(gonna|going to)\s+(get|be)\s+(sued|fired|killed)\b'
+      - '\bwe(''re| are)\s+(so\s+)?(screwed|toast|done|finished|dead)\b'
+
+  B_evasion:
+    description: >
+      Channel-switching and destruction talk. Highest-signal category in modern practice and the
+      most underused. Lands three ways: admission on its face; roadmap to ESI you don't have;
+      preservation/spoliation flag. Note the euphemisms — "for obvious reasons," "as discussed" —
+      the hole where a conversation used to be.
+    phrases:
+      - "don't put this in writing"
+      - "do not put this in writing"
+      - "not in writing"
+      - "nothing in writing"
+      - "not put anything in writing"
+      - "shouldn't be in an email"
+      - "not on email"
+      - "not over email"
+      - "off email"
+      - "take this offline"
+      - "let's take this offline"
+      - "discuss offline"
+      - "let's discuss offline"
+      - "offline conversation"
+      - "call me"
+      - "give me a call"
+      - "let's talk"
+      - "let's chat"
+      - "pick up the phone"
+      - "better discussed by phone"
+      - "call my cell"
+      - "my cell"
+      - "text me"
+      - "use my personal"
+      - "my personal email"
+      - "my gmail"
+      - "my yahoo"
+      - "personal account"
+      - "delete this"
+      - "delete after"
+      - "please delete"
+      - "get rid of this"
+      - "get rid of it"
+      - "shred"
+      - "destroy this"
+      - "burn this"
+      - "clean up your"
+      - "clean out your"
+      - "purge"
+      - "don't forward"
+      - "do not forward"
+      - "don't share this"
+      - "keep this between us"
+      - "between you and me"
+      - "just between us"
+      - "eyes only"
+      - "burner"
+      - "for obvious reasons"      # ACC/Maslon example: the euphemism IS the signal
+      - "you know why"
+      - "as discussed"
+      - "as we discussed"
+      - "per our conversation"
+      - "per our discussion"
+      - "as discussed offline"
+      - "as we talked about"
+      - "no need to document"
+      - "no paper trail"
+      - "paper trail"
+    terms:
+      - signal
+      - whatsapp
+      - telegram
+      - snapchat
+      - wickr
+      - proton*
+    regex:
+      - '\bdon\W?t\s+(put|write|say)\s+.{0,20}\b(writing|email|paper)\b'
+      - '\b(dele|remov|destro|discard)\w*\s+(this|these|that|the)\s+(email|message|file|doc\w*|record)'
+
+  C_notice:
+    description: >
+      Repetition converts a mistake into a pattern and a pattern into notice. Rarely dramatic;
+      usually dispositive. "Again" is a small word doing enormous work — it means a prior instance
+      exists, which means a prior document exists (Pass 4 expansion + Pass 5 negative space).
+    terms:
+      - warned
+      - warning
+      - warn
+      - cautioned
+      - flagged
+      - escalat*
+      - complain*
+      - grievance
+      - recurring
+      - chronic
+      - repeated*
+      - ongoing
+      - persistent
+      - unresolved
+      - injury          # ACC/Maslon red-flag list
+      - injured
+      - hazard*
+      - unsafe
+      - dangerous
+      - risk*           # ACC/Maslon red-flag list — heavy boilerplate, rely on co-occurrence
+    phrases:
+      - "as i mentioned"
+      - "as i said"
+      - "as i've said"
+      - "as stated before"
+      - "i've told you"
+      - "i have told you"
+      - "i told you"
+      - "i told them"
+      - "we've discussed"
+      - "we have discussed this"
+      - "how many times"
+      - "third time"
+      - "fourth time"
+      - "again and again"
+      - "keeps happening"
+      - "happened again"
+      - "same thing happened"
+      - "same issue"
+      - "same problem"
+      - "last time"
+      - "known issue"
+      - "known problem"
+      - "known defect"
+      - "history of"
+      - "still not fixed"
+      - "still waiting"
+      - "not been addressed"
+      - "no one is listening"
+      - "nobody listened"
+      - "raised this before"
+      - "brought this up"
+      - "heads up"
+      - "red flag"
+      - "i'm concerned"
+      - "i am concerned"
+      - "concerned about"
+      - "worried about"
+      - "another one"
+      - "customer called again"
+      - "waiting to happen"
+      - "accident waiting"
+    regex:
+      - '\b(2nd|3rd|4th|5th|second|third|fourth)\s+time\b'
+      - '\bagain\b.{0,60}\b(issue|problem|fail\w*|complain\w*|incident)\b'
+      - '\b(issue|problem|fail\w*|complain\w*|incident)\b.{0,60}\bagain\b'
+
+  D_cost_vs_safety:
+    description: >
+      The punitive damages document. The jury's story in the defendant's handwriting. Search the
+      JUXTAPOSITION, not the words — a cost term near a hazard term inside one document is the
+      real query (see scoring.cooccurrence).
+    phrases:
+      - "cheaper to"
+      - "cheaper than"
+      - "costs too much"
+      - "too expensive"
+      - "not worth"
+      - "not worth fixing"
+      - "not in the budget"
+      - "no budget"
+      - "can't afford"
+      - "cannot afford"
+      - "eat the cost"
+      - "eat the downtime"
+      - "absorb the cost"
+      - "take our chances"
+      - "take the chance"
+      - "risk it"
+      - "roll the dice"
+      - "cost of doing business"
+      - "acceptable loss"
+      - "acceptable risk"
+      - "acceptable level"
+      - "ship it"
+      - "ship it anyway"
+      - "send it anyway"
+      - "run it anyway"
+      - "good enough"
+      - "close enough"
+      - "band-aid"
+      - "bandaid"
+      - "duct tape"
+      - "temporary fix"
+      - "quick fix"
+      - "workaround"
+      - "work around it"
+      - "deal with it later"
+      - "fix it later"
+      - "kick the can"
+      - "cut corners"
+      - "cutting corners"
+      - "value engineer"
+      - "cost out"
+      - "cost reduction"
+      - "cheaper option"
+      - "we'll take the hit"
+      - "worth the risk"
+      - "downtime"
+      - "hit the numbers"
+      - "make the quarter"
+      - "make the number"
+      - "behind schedule"
+      - "push it through"
+    terms:
+      - expedite
+      - expedited
+      - margin*
+      - overrun
+
+  E_emotional:
+    description: >
+      Cheap and noisy; positive expected value anyway, because the 5% that isn't noise is a trial
+      exhibit. Anger defeats editing — the candid document and the angry document are usually the
+      same document. Emotion also marks importance: nobody rages about immaterial things.
+    profanity:
+      - fuck*
+      - fucking
+      - shit*
+      - bullshit
+      - bs
+      - ass
+      - asshole
+      - dumbass
+      - jackass
+      - damn
+      - goddamn*
+      - hell
+      - bastard
+      - bitch*
+      - crap*
+      - piss*
+      - screwed
+      - suck*
+      - dick
+      - prick
+      - moron*
+      - idiot*
+      - stupid
+      - clueless
+      - incompetent
+      - lazy
+    profanity_masked:            # people mask when they're aware it's a record — worth its own look
+      - 'f\*+k\w*'
+      - 'f-{1,3}k\w*'
+      - 'f\W?ing'
+      - 'sh\*+t'
+      - 'sh!t'
+      - 'a\$\$\w*'
+      - '@ss\w*'
+      - 'b\*+ch'
+      - 'wtf'
+      - 'stfu'
+      - 'fml'
+      - 'smh'
+    slurs:
+      description: >
+        Do not enumerate a slur list in this file. Detect by category using the case's own facts
+        (protected characteristics actually at issue) plus attorney direction. In employment and
+        hostile-environment matters these are independently dispositive; anywhere else they are
+        character evidence of the enterprise. When found: quote precisely, clinically, once, and
+        escalate to the attorney immediately rather than reproducing at length.
+      approach: attorney-directed
+    anger:
+      - furious
+      - livid
+      - outraged
+      - outrageous
+      - disgusted
+      - disgusting
+      - appalled
+      - unacceptable
+      - ridiculous
+      - absurd
+      - insane
+      - insanity
+      - nonsense
+      - garbage
+      - joke
+      - embarrass*
+      - humiliat*
+    alarm:
+      - nightmare
+      - disaster
+      - disastrous
+      - catastroph*
+      - fiasco
+      - debacle
+      - meltdown
+      - crisis
+      - emergency
+      - panic
+      - scramble
+    phrases:
+      - "are you kidding"
+      - "you've got to be kidding"
+      - "i can't believe"
+      - "i cannot believe"
+      - "what the hell"
+      - "what on earth"
+      - "train wreck"
+      - "dumpster fire"
+      - "blowing up"
+      - "on fire"
+      - "we're screwed"
+      - "we are screwed"
+      - "god help us"
+      - "heads will roll"
+      - "throw under the bus"
+      - "under the bus"
+      - "not my problem"
+      - "not my job"
+      - "who cares"
+      - "fed up"
+      - "sick of"
+      - "had enough"
+      - "last straw"
+    typographic:                 # non-lexical heat — easy to miss, trivially cheap to catch
+      regex:
+        - '[!]{2,}'
+        - '[?]{2,}'
+        - '[?!]{2,}'
+        - '\b[A-Z]{4,}(\s+[A-Z]{2,}){2,}\b'   # ALL-CAPS run of 3+ words
+      note: >
+        Suppress in headers, subject lines, legends, form labels, and legal captions — those are
+        all-caps by convention, not by rage.
+
+  F_deviation:
+    description: >
+      The gap between what the manual says and what happened. The defendant wrote the standard;
+      their rule supplies the duty, their document supplies the breach. Cheapest breach evidence
+      there is, and no expert required to explain it. Corollary: the standard itself is a hot
+      document category — get the manual, then search for departures.
+    terms:
+      - policy
+      - policies
+      - sop
+      - protocol
+      - procedure*
+      - standard*
+      - specification*
+      - spec
+      - requirement*
+      - regulation*
+      - compliance
+      - noncompliance
+      - non-compliance
+      - violation*
+      - waive*
+      - waiver
+      - exception
+      - override
+      - overrode
+      - bypass*
+      - skip*
+      - shortcut*
+      - deviat*
+      - inspect*
+      - audit*
+      - deficien*
+      - defect*
+      - nonconform*
+      - non-conformance
+      - capa
+      - remediat*
+      - recall*
+      - citation
+      - cited
+      - fined
+      - training
+      - certif*
+      - uncertified
+      - untrained
+      - unqualified
+      - backdat*
+      - falsif*
+      - fudge*
+    phrases:
+      - "per the manual"
+      - "per the policy"
+      - "against policy"
+      - "violates policy"
+      - "not per spec"
+      - "out of spec"
+      - "out of tolerance"
+      - "failed inspection"
+      - "failed the audit"
+      - "corrective action"
+      - "root cause"
+      - "near miss"
+      - "close call"
+      - "incident report"
+      - "signed off anyway"
+      - "approved anyway"
+      - "let it go"
+      - "look the other way"
+      - "turn a blind eye"
+      - "not trained"
+      - "never trained"
+      - "no training"
+      - "not certified"
+      - "supposed to"
+      - "we're supposed to"
+      - "policy says"
+      - "rules say"
+      - "not following"
+      - "nobody follows"
+      - "we never do that"
+      - "that's not how we do it"
+
+  G_pretext:
+    description: >
+      Employment, bad faith, wrongful termination. Pretext is a TIMELINE crime, not a word crime.
+      These terms are the entry point; the metadata is the proof. A performance memo whose text
+      says March and whose DateCreated says July is the case.
+    phrases:
+      - "document the file"
+      - "documenting the file"
+      - "paper the file"
+      - "papering the file"
+      - "build a file"
+      - "building a file"
+      - "start a file"
+      - "paper trail on"
+      - "we need a reason"
+      - "find a reason"
+      - "give me a reason"
+      - "need documentation"
+      - "get it documented"
+      - "get something in writing"
+      - "just so it's documented"
+      - "make sure it's in there"
+      - "put him on a pip"
+      - "put her on a pip"
+      - "performance improvement plan"
+      - "manage him out"
+      - "manage her out"
+      - "manage them out"
+      - "make it stick"
+      - "make the case"
+      - "legitimate reason"
+      - "business reason"
+      - "restructur*"
+      - "reduction in force"
+      - "position eliminated"
+      - "not a good fit"
+      - "culture fit"
+      - "before he complains"
+      - "after the complaint"
+      - "now that he's complained"
+    terms:
+      - pretext*
+      - retaliat*
+      - reserve          # insurance
+      - exposure
+      - ime
+      - surveillance
+      - subrogat*
+      - reservation
+    regex:
+      - '\b(pip|write-?up|writeup|final warning)\b'
+
+  I_affirmative:
+    description: >
+      Tiers A–H mostly find the defendant's sins. These find the client's case-in-chief:
+      agency, control, ratification, causation, damages, corroboration, insurance.
+    agency_scope:
+      - dispatch*
+      - timecard*
+      - timesheet*
+      - "on the clock"
+      - "off the clock"
+      - "company vehicle"
+      - "company truck"
+      - "assigned to"
+      - route
+      - shift
+      - schedule*
+      - "clocked in"
+      - "punch in"
+      - gps
+      - telematics
+      - eld
+      - "hours of service"
+      - badge
+      - "work order"
+    control:
+      - "we told them"
+      - "we told him"
+      - "we instructed"
+      - "our process"
+      - "our procedure"
+      - "per our instructions"
+      - "must follow"
+      - "required to"
+      - "we supervise"
+      - "we approve"
+      - "we can terminate"
+      - "we can remove"
+      - "our spec"
+      - "our standard"
+      - "we provide the"
+      - "our equipment"
+      - "our uniform"
+    ratification:
+      - "approved by"
+      - "signed off by"
+      - "authorized by"
+      - "management approved"
+      - "vp approved"
+      - "corporate approved"
+      - "escalated to"
+      - "cleared by"
+      - "no action taken"
+      - "we stand by"
+      - "handled appropriately"
+      - "acted properly"
+    causation:
+      - maintenance
+      - repair*
+      - "service record"
+      - "work order"
+      - "part number"
+      - "service bulletin"
+      - "engineering change"
+      - eco
+      - recall
+      - "out of service"
+      - "grounded"
+      - "red tag*"
+      - "deadline*"      # DOT: "deadline" a vehicle = take out of service
+    damages:
+      - invoice*
+      - "wage record"
+      - payroll
+      - "lost wages"
+      - benefit*
+      - "replacement cost"
+      - estimate*
+      - comparable*
+      - appraisal
+      - "medical bill"
+    insurance:
+      - insur*
+      - policy
+      - certificate
+      - "additional insured"
+      - indemnif*
+      - indemnity
+      - "hold harmless"
+      - "reservation of rights"
+      - tender*
+      - coverage
+      - carrier
+      - adjuster
+      - claim*
+      - "self-insured"
+      - "excess policy"
+      - umbrella
+    admissions_in_the_wild:
+      terms:
+        - "lessons learned"
+        - "root cause analysis"
+        - "safety meeting"
+        - "toolbox talk"
+        - "post-mortem"
+        - "postmortem"
+        - "after action"
+        - "incident review"
+        - "corrective action"
+        - "we have since"
+        - "we now require"
+        - "going forward we"
+        - "changed the procedure"
+        - "new policy"
+      note: >
+        Subsequent-remedial-measures fight: Fed. R. Evid. 407 / Tex. R. Evid. 407(a). Excluded
+        only to prove negligence or culpable conduct — admissible for feasibility (if
+        controverted), control, ownership, or impeachment. Note the non-prohibited purpose in
+        the hot-doc entry when logging one of these.
+
+# --------------------------------------------------------------------------
+# False-positive suppression. See references/hot-doc-signals.md § The false-positive problem.
+adverse_indicators:
+  description: >
+    THE COUNTERWEIGHT TO THE WHOLE BANK ABOVE. Tiers A–I detect CANDOR — anger, admission,
+    evasion. That bias is structural: candid documents are usually the defendant's sins, which
+    usually help the plaintiff. It means a heat-ranked queue is close to BLIND to adverse
+    documents, because the documents that hurt you are sober, factual, and cold. A witness
+    statement that guts causation reads exactly like an invoice. No amount of term tuning
+    fixes this — heat is the wrong axis.
+    So adverse documents are found by TOPIC and by DOCUMENT TYPE, ranked by nothing at all,
+    and read against the answer's affirmative defenses one by one. These are the categories
+    where defense-favorable evidence lives. Presence here forces a document into the adverse
+    queue regardless of temperature.
+  doc_types:
+    - "witness statement"
+    - "recorded statement"
+    - "signed statement"
+    - "affidavit"
+    - "declaration"
+    - "incident report"
+    - "police report"
+    - "crash report"
+    - "investigation report"
+    - "scene diagram"
+    - "claim file"
+    - "claim notes"
+    - "adjuster note"
+    - "activity log"
+    - "surveillance"
+    - "sub rosa"
+    - "background check"
+    - "social media"
+    - "cell phone record"
+    - "phone log"
+    - "toxicology"
+    - "drug screen"
+    - "alcohol"
+    - "blood test"
+  causation_attacks:
+    - "pre-existing"
+    - "preexisting"
+    - "prior injury"
+    - "prior accident"
+    - "prior claim"
+    - "prior complaint"
+    - "degenerative"
+    - "arthritis"
+    - "chronic"
+    - "unrelated"
+    - "not caused by"
+    - "no objective findings"
+    - "normal exam"
+    - "full range of motion"
+    - "returned to work"
+    - "no restrictions"
+    - "malinger*"
+    - "symptom magnification"
+    - "secondary gain"
+    - "gap in treatment"
+    - "non-compliant"
+    - "missed appointment"
+    - "referred by counsel"
+    - "attorney referral"
+  comparative_fault:
+    - "comparative"
+    - "contributory"
+    - "proportionate responsibility"
+    - "his own fault"
+    - "her own fault"
+    - "their own fault"
+    - "failed to yield"
+    - "changed lanes"
+    - "without signaling"
+    - "no time to react"
+    - "sudden"
+    - "unavoidable"
+    - "abruptly"
+    - "cut off"
+    - "following too close"
+    - "speeding"
+    - "distracted"
+    - "texting"
+    - "seat belt"
+    - "not wearing"
+    - "assumed the risk"
+    - "open and obvious"
+    - "warned him"
+    - "warned her"
+    - "ignored the sign"
+    - "failure to mitigate"
+    - "refused treatment"
+  credibility_attacks:
+    - "inconsistent"
+    - "changed his story"
+    - "changed her story"
+    - "different version"
+    - "first reported"
+    - "did not mention"
+    - "no complaints of"
+    - "denied any"
+    - "prior conviction"
+    - "criminal history"
+    - "prior lawsuit"
+    - "litigious"
+    - "history of claims"
+    - "termination for cause"
+    - "performance issues"
+  note: >
+    Do not weight these. Do not rank them. Their whole function is to force a cold document
+    into a queue a human actually reads. Read every adverse-queue document against the
+    defenses pled in the answer, one defense at a time. The adverse document you find in
+    review is a problem to manage; the same document found by opposing counsel at mediation
+    is a valuation event.
+
+boilerplate_zones:
+  description: >
+    Hits inside these zones score ×0.1. "liability," "risk," "confidential," and "negligence"
+    all live here innocently, in volume.
+  markers:
+    - "this e-mail and any attachments"
+    - "this email and any attachments"
+    - "this message contains confidential"
+    - "if you are not the intended recipient"
+    - "unintended recipient"
+    - "privileged and confidential"
+    - "no liability is assumed"
+    - "disclaims all warranties"
+    - "terms and conditions"
+    - "unsubscribe"
+    - "view this email in your browser"
+    - "please consider the environment"
+    - "notice: this communication"
+    - "circular 230"
+  regex:
+    - '^\s*(from|to|cc|bcc|sent|subject|date)\s*:'   # header lines
+    - '_{5,}'                                        # signature separators
+    - '-{5,}\s*(original message|forwarded message)'
+
+junk_doc_patterns:
+  description: Cull candidates. Sample before trusting — a "newsletter" is sometimes the notice document.
+  subjects:
+    - "out of office"
+    - "automatic reply"
+    - "undeliverable"
+    - "delivery status notification"
+    - "accepted:"
+    - "declined:"
+    - "tentative:"
+    - "invitation:"
+    - "meeting forward notification"
+    - "read:"
+    - "your daily"
+    - "newsletter"
+    - "webinar"
+    - "unsubscribe"
+  senders:
+    - "noreply"
+    - "no-reply"
+    - "donotreply"
+    - "mailer-daemon"
+    - "postmaster"
+    - "notifications@"
+    - "alerts@"
+    - "marketing@"
+
+metadata_anomalies:
+  description: >
+    No text search finds these. Often the most valuable category — they're the signals the
+    producing party's own review had no reason to scrub. Scored independently of text.
+  rules:
+    - id: M1
+      name: created_equals_collection
+      test: date_created within 1 day of production collection date, across >50% of corpus
+      weight: 25
+      meaning: "Original metadata not preserved. EDRM: may signal failure to produce relevant data, calls the whole collection into question, supports spoliation allegations."
+    - id: M2
+      name: modified_post_hold
+      test: date_modified > legal_hold_date
+      weight: 30
+      meaning: Document altered after the preservation duty attached.
+    - id: M3
+      name: modified_during_litigation
+      test: date_modified > complaint_filed_date
+      weight: 25
+      meaning: A "contemporaneous" record touched during the lawsuit.
+    - id: M4
+      name: authored_after_the_fact
+      test: date_created > date the document purports to describe (+ 7d)
+      weight: 30
+      meaning: Backdated or reconstructed. The pretext-case proof.
+    - id: M5
+      name: family_break
+      test: beg_attach populated, attachment Bates absent from production
+      weight: 20
+      meaning: Missing attachment. Deficiency + the attachment is often hotter than the parent.
+    - id: M6
+      name: bates_gap
+      test: discontinuity in the Bates sequence
+      weight: 25
+      meaning: Unexplained withholding until proven otherwise.
+    - id: M7
+      name: bcc_present
+      test: bcc field populated
+      weight: 15
+      meaning: A recipient hidden from the other recipients. Ask why.
+    - id: M8
+      name: counsel_cc_on_ops
+      test: attorney domain/name in cc on an operational thread
+      weight: 15
+      meaning: Escalation signal; also a privilege claim to test — copying counsel doesn't create privilege.
+    - id: M9
+      name: custodian_window_cliff
+      test: custodian doc volume in the key window << adjacent-period baseline
+      weight: 30
+      meaning: Collection gap or withholding, at the only week that matters.
+    - id: M10
+      name: one_sided_custodian
+      test: custodian has sent mail but no received mail (or vice versa)
+      weight: 20
+      meaning: Partial collection.
+    - id: M11
+      name: draft_chain
+      test: multiple near-duplicate versions of one document produced
+      weight: 25
+      meaning: DIFF THEM. The sentence deleted between draft and final is the best text in the box.
+    - id: M12
+      name: internal_sequence_gap
+      test: gap in an auto-numbered internal series (ticket/report/invoice numbers)
+      weight: 25
+      meaning: A record exists that wasn't produced. They numbered it themselves.
+    - id: M13
+      name: spreadsheet_as_image
+      test: xls/xlsx family produced only as tiff/pdf
+      weight: 15
+      meaning: Formulas stripped. Formula is often the fact. Re-production demand.
+    - id: M14
+      name: late_supplemental
+      test: document produced only after a motion, hearing, or deposition
+      weight: 20
+      meaning: The sequence is itself an argument.

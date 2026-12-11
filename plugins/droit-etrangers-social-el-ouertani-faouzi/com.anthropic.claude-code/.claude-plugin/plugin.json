@@ -1,0 +1,32 @@
+{
+  "name": "droit-etrangers-social-fr",
+  "version": "2.1.0",
+  "description": "Assistant juridique français en droit des étrangers et de l'asile, articulé avec le droit social, le droit du travail, les accords bilatéraux et le droit UE. Treize skills (jurisprudence, contentieux du séjour/OQTF, admission exceptionnelle, autorisation de travail, visas/RAPO, accords bilatéraux, droit UE, handicap, anonymisation, Word) et quatre sous-agents pour les tâches volumineuses. Méthode chercher-trouver-lire-vérifier-citer : aucune référence non vérifiée dans la session.",
+  "author": {
+    "name": "Faouzi El Ouertani",
+    "email": "faouzi.elouertani@gmail.com"
+  },
+  "license": "AGPL-3.0",
+  "keywords": [
+    "droit des étrangers",
+    "CESEDA",
+    "asile",
+    "OQTF",
+    "titre de séjour",
+    "admission exceptionnelle au séjour",
+    "autorisation de travail",
+    "droit social",
+    "droit du travail",
+    "accords bilatéraux",
+    "accords-cadres migratoires",
+    "visa",
+    "RAPO",
+    "handicap",
+    "MDPH",
+    "jurisprudence française",
+    "raisonnement juridique",
+    "droit français"
+  ],
+  "displayName": "Droit étrangers & social — CarthagoLex",
+  "homepage": "https://lawve.ai/@el-ouertani-faouzi/plugin/droit-etrangers-social"
+}

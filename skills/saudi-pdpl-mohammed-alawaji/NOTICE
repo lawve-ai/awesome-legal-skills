@@ -1,0 +1,71 @@
+ndi-pdpl-skills
+Copyright 2026 Goava (غوافا), https://goava.sa
+
+This product includes content written by Goava. It also includes material
+of the Saudi Data and AI Authority (SDAIA), which Goava does not license
+(see MATERIAL EXCLUDED FROM THE LICENCE).
+
+LICENSING
+---------
+Goava's own content in this repository (SKILL.md files, reference files,
+evaluation cases, documentation and manifests) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0); see
+LICENSE. The material listed under MATERIAL EXCLUDED FROM THE LICENCE is not.
+The repository contains no code.
+
+Reuse must credit Goava. Please use this wording:
+
+  "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/). Changes were made."
+  (Leave out "Changes were made." if you made none.)
+
+Request (not a condition of the licence): please keep this NOTICE file with
+any copy, because it explains which material is not licensed by Goava. An
+identical copy sits in the repository root, in each plugin folder and in
+each skill folder, so that a single skill copied or uploaded on its own
+keeps it.
+
+MATERIAL EXCLUDED FROM THE LICENCE
+----------------------------------
+Goava grants no rights in the following, which belong to their owners:
+
+1. Material of the Saudi Data and AI Authority (SDAIA) and the National Data
+   Management Office (NDMO), including the National Data Index (NDI), the
+   Data Management and Personal Data Protection Standards, the NDI platform
+   user guide, and SDAIA's guidelines, templates and forms. The NDI reference
+   files (references/questions-*.md in each NDI skill folder, that is
+   plugins/saudi-ndi/skills/*/references/ in the repository) restate the NDI's
+   level descriptions, acceptance evidence and acceptance criteria for every
+   maturity question, closely paraphrased and partly quoted, with SDAIA's
+   identifiers, level names and page numbers, so that the skills can work
+   without the PDF. That content remains SDAIA's material, and Goava's
+   CC BY 4.0 licence does not cover it or grant any right in it. Goava
+   includes it on the basis that the NDI is an official document issued by
+   a government authority, and that Article 4(1) of the Saudi Copyright Law
+   (Royal Decree No. M/41 of 2 Rajab 1424 AH, as amended) excludes laws,
+   decisions of administrative bodies and all official documents from
+   copyright protection. This is Goava's understanding, not legal advice.
+   To ask for a correction or for removal of any of this material, write to
+   info@goava.sa. Elsewhere the repository cites SDAIA's material with
+   identifiers, page numbers, single terms and short quotations. SDAIA's
+   original documents are authoritative; read and use them under SDAIA's
+   own terms.
+
+2. Laws and regulations, including the Personal Data Protection Law, its
+   Implementing Regulation, the Regulation on Personal Data Transfer outside
+   the Kingdom and any draft amendments. Article numbers and short quotations
+   are given for reference only. Consult the official texts.
+
+3. Names, marks and icons. "Goava" and «غوافا» are Goava's names. The
+   plugin icons carry Goava's logo and are not licensed under
+   CC BY 4.0; all rights reserved. SDAIA, NDMO,
+   «سدايا», «نضيء», "National Data Index" and the names of national platforms
+   belong to their owners. The licence grants no trademark right.
+
+INDEPENDENCE
+------------
+This repository is independent. It is not affiliated with, endorsed,
+sponsored or approved by SDAIA, NDMO or any government entity, and it is not
+an official tool. Its outputs are drafts for review by a qualified person.
+They are not legal advice, not SDAIA's position, not an NDI score or result,
+and not a determination of compliance with any law.

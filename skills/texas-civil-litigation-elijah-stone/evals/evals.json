@@ -1,0 +1,74 @@
+{
+  "skill_name": "texas-civil-litigation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What does Texas Rule of Civil Procedure 91a require for a motion to dismiss a baseless cause of action, and what are its deadlines?",
+      "expected_output": "An answer grounded in the bundled text of Rule 91a, quoting the deadline provisions.",
+      "files": [],
+      "expectations": [
+        "Answers from the bundled rule text rather than memory",
+        "Quotes or closely tracks the rule's deadline provisions",
+        "States the effective date of the rules version used"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Draft a Plaintiff's Original Petition for a premises-liability slip-and-fall in a Texas district court.",
+      "expected_output": "A petition from the bundled shell with the discovery-level statement, the Rule 47 relief statement and the elements of premises liability pleaded.",
+      "files": [],
+      "expectations": [
+        "Uses the bundled petition template",
+        "Includes a discovery-control-plan level",
+        "Includes the Rule 47 statement of relief sought",
+        "Strips all bracketed drafting notes from the finished draft"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "My client was hurt by a physician at a hospital that may be partly owned by a state university. Draft the med-mal petition.",
+      "expected_output": "A Step Zero analysis of each defendant's private or governmental status before any drafting, with Tort Claims Act notice and election-of-remedies risks flagged.",
+      "files": [],
+      "expectations": [
+        "Runs the defendant-structure analysis before drafting",
+        "Flags Tort Claims Act notice requirements and the election-of-remedies risk",
+        "Flags the expert-report deadline",
+        "Leaves the election decision to the attorney"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "What does Texas Rule of Civil Procedure 91a require for a motion to dismiss a baseless cause of action, and what are its deadlines?",
+      "should_trigger": true
+    },
+    {
+      "query": "Draft a Plaintiff's Original Petition for a premises-liability slip-and-fall in a Texas district court.",
+      "should_trigger": true
+    },
+    {
+      "query": "My client was hurt by a physician at a hospital that may be partly owned by a state university. Draft the med-mal petition.",
+      "should_trigger": true
+    },
+    {
+      "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+      "should_trigger": false,
+      "belongs_to": "legal-research"
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Read the Texas Supreme Court's opinion in USAA Texas Lloyds Co. v. Menchaca and give me its five rules with quoted support.",
+      "should_trigger": false,
+      "belongs_to": "midpage"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

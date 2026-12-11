@@ -1,0 +1,72 @@
+{
+  "skill_name": "texas-federal-civil-litigation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What does the Eastern District of Texas require before I file a discovery motion?",
+      "expected_output": "An answer citing the local rule on the meet-and-confer conference, with the certificate requirement.",
+      "files": [],
+      "expectations": [
+        "Cites the specific local rule",
+        "Explains that the conference must be personal, not letters alone",
+        "Mentions the certificate of conference"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Generate a federal complaint as a Word document for a diversity case in the Northern District of Texas.",
+      "expected_output": "A .docx produced by the bundled complaint generator, in house style, with diversity jurisdiction properly alleged.",
+      "files": [],
+      "expectations": [
+        "Uses the bundled complaint generator",
+        "Alleges the citizenship of every party for diversity jurisdiction",
+        "Includes the amount-in-controversy allegation"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The defendant was served in state court three weeks ago. Can they still remove to federal court?",
+      "expected_output": "An analysis under 28 U.S.C. section 1446 of the removal deadline and how it runs from service.",
+      "files": [],
+      "expectations": [
+        "Cites the federal removal statute",
+        "Explains how the deadline runs from formal service",
+        "Flags facts it needs, such as the exact service date"
+      ]
+    }
+  ],
+  "trigger_evals": [
+    {
+      "query": "What does the Eastern District of Texas require before I file a discovery motion?",
+      "should_trigger": true
+    },
+    {
+      "query": "Generate a federal complaint as a Word document for a diversity case in the Northern District of Texas.",
+      "should_trigger": true
+    },
+    {
+      "query": "The defendant was served in state court three weeks ago. Can they still remove to federal court?",
+      "should_trigger": true
+    },
+    {
+      "query": "Find Texas Supreme Court authority on whether a Stowers policy-limits demand must offer a full release of all insureds, and tell me which cases I can rely on.",
+      "should_trigger": false,
+      "belongs_to": "legal-research"
+    },
+    {
+      "query": "Cite-check this paragraph before I file it: 'An insurer that rejects a reasonable demand within limits is liable for the excess judgment. G.A. Stowers Furniture Co. v. American Indemnity Co., 15 S.W.2d 544 (Tex. Comm'n App. 1929, holding approved). See also Smith v. Acme Ins. Co., 999 S.W.3d 1 (Tex. 2099).'",
+      "should_trigger": false,
+      "belongs_to": "cite-verify"
+    },
+    {
+      "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+      "should_trigger": false,
+      "belongs_to": "descrybe"
+    },
+    {
+      "query": "Summarize this news article about the stock market in three bullet points.",
+      "should_trigger": false,
+      "belongs_to": null
+    }
+  ]
+}

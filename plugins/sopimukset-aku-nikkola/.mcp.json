@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "adeu": {
+      "command": "npx",
+      "args": ["-y", "@adeu/mcp-server"],
+      "title": "Adeu",
+      "description": "Word-dokumenttien (.docx) ei-tuhoava redlineäminen. Sopimustyössä: lue olemassa oleva sopimus jälkimuutoksineen ja määriteltyine termeineen (read_docx) ja kirjoita muutosehdotukset natiiveina Word Track Changes -muutoksina (process_document_batch). Paikallinen npx, ei tiliä."
+    },
+    "oik-ai": {
+      "type": "http",
+      "url": "https://oik.ai/mcp",
+      "title": "oik.ai",
+      "description": "Suomalainen oikeuskäytäntö ja ajantasainen lainsäädäntö ohjelmallisesti. Sopimustyössä: tarkista sovellettavan lain (esim. kauppalaki, kuluttajansuojalaki, korkolaki) voimassa oleva sanamuoto ja relevantti oikeuskäytäntö. Käyttö edellyttää oik.ai-tiliä (OAuth-kirjautuminen liitettäessä)."
+    }
+  },
+  "recommendedCategories": [
+    "legal-research",
+    "legislation",
+    "case-law",
+    "contract-review",
+    "documents"
+  ]
+}

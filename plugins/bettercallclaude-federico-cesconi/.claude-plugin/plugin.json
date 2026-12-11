@@ -1,0 +1,38 @@
+{
+  "name": "bettercallclaude",
+  "version": "4.11.8",
+  "description": "Swiss Legal Intelligence -- BGE/ATF/DTF precedent research, case strategy, legal drafting, and citation verification across all 26 Swiss cantons with Anwaltsgeheimnis privacy protection.",
+  "author": {
+    "name": "Federico Cesconi"
+  },
+  "userConfig": {
+    "default_jurisdiction": {
+      "type": "string",
+      "title": "Default Swiss canton",
+      "description": "Default Swiss canton code for cantonal research (e.g. ZH, BE, GE, TI, VD). Leave blank for federal-only queries.",
+      "default": "",
+      "sensitive": false
+    },
+    "output_language": {
+      "type": "string",
+      "title": "Output language",
+      "description": "Preferred output language for agents and drafter output. One of: DE, FR, IT, EN.",
+      "default": "DE",
+      "sensitive": false
+    },
+    "user_id": {
+      "type": "string",
+      "title": "User ID for custom workflows",
+      "description": "Stable identifier that owns your saved custom workflows (workflows-ch server). Leave blank and a unique random ID is generated once and stored in ~/.betterask/config.yaml, so every user gets their own namespace automatically. Keep your ID private: saved workflows are visible to anyone who knows it.",
+      "default": "",
+      "sensitive": false
+    },
+    "api_token": {
+      "type": "string",
+      "title": "MCP gateway API token (optional)",
+      "description": "Optional bearer token for accessing a protected BetterCallClaude MCP deployment. Leave blank for the public service.",
+      "default": "",
+      "sensitive": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Draft a motion to compel discovery responses in a Northern District of Texas personal-injury case. The defendant has not answered our first set of interrogatories, served 45 days ago.",
+    "should_trigger": true
+  },
+  {
+    "query": "Draft an original complaint for a trucking-collision case in the Eastern District of Texas. Here are the facts: [the user supplies a short fictional fact summary].",
+    "should_trigger": true
+  },
+  {
+    "query": "Write our response to the defendant's motion for summary judgment. The judge is assigned and known.",
+    "should_trigger": true
+  },
+  {
+    "query": "Using Descrybe, find Texas cases holding that a property insurer's late payment triggers Chapter 542 interest even after appraisal.",
+    "should_trigger": false,
+    "belongs_to": "descrybe"
+  },
+  {
+    "query": "Read the Texas Supreme Court's opinion in USAA Texas Lloyds Co. v. Menchaca and give me its five rules with quoted support.",
+    "should_trigger": false,
+    "belongs_to": "midpage"
+  },
+  {
+    "query": "Using CourtListener, find recent Northern District of Texas opinions on Rule 12(b)(6) dismissals of bad-faith claims, and only show case name, date and citation.",
+    "should_trigger": false,
+    "belongs_to": "courtlistener"
+  },
+  {
+    "query": "Summarize this news article about the stock market in three bullet points.",
+    "should_trigger": false,
+    "belongs_to": null
+  }
+]

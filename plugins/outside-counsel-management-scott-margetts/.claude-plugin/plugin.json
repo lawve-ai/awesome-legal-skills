@@ -1,0 +1,9 @@
+{
+  "name": "outside-counsel-management",
+  "version": "1.0.0",
+  "description": "8 skills encoding how experienced legal operations managers actually manage outside counsel relationships — the operational methodology that usually lives in spreadsheets, email chains, and the heads of people who've done it before.",
+  "author": "Scott Margetts / LegalOps Consulting Limited",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/legalopsconsulting/lops-outsidecounsel-skills",
+  "contact": "https://www.linkedin.com/in/scottmargetts/"
+}

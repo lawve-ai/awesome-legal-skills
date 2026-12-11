@@ -1,0 +1,13 @@
+{
+  "name": "eu-ai-governance-plugin",
+  "version": "1.2.1",
+  "private": true,
+  "description": "Validation harness for the Lexbeam EU AI Governance plugin",
+  "license": "Apache-2.0",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

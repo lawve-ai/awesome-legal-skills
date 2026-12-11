@@ -1,0 +1,42 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, but changing it is not allowed.
+
+Ce plugin (droit-etrangers-social-fr) est publié sous licence GNU Affero
+General Public License version 3 (AGPL-3.0).
+
+Le texte intégral et faisant foi de cette licence est disponible à :
+https://www.gnu.org/licenses/agpl-3.0.html
+https://www.gnu.org/licenses/agpl-3.0.txt (version texte brut)
+
+Ce fichier ne reproduit pas le corps intégral de la licence (dix-sept
+sections) afin de ne prendre aucun risque d'inexactitude sur un texte à
+portée juridique : il renvoie à la source canonique de la Free Software
+Foundation ci-dessus, qui fait seule foi.
+
+--------------------------------------------------------------------------
+
+Copyright (C) Faouzi El Ouertani, pour l'ensemble du plugin
+droit-etrangers-social-fr, à l'exception des portions listées ci-dessous
+qui demeurent également sous copyright de leurs auteurs originaux
+respectifs (œuvres dérivées, cf. notices d'attribution individuelles) :
+
+- skills/droit-ue-etrangers/ — dérivé du skill EU-Legislation
+  (auteur original : Malik Taiar, AGPL-3.0).
+  Voir skills/droit-ue-etrangers/references/notice-attribution.md
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or (at
+your option) any later version.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero
+General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
