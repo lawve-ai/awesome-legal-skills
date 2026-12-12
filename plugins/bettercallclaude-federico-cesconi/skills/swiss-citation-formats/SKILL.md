@@ -45,10 +45,10 @@ You are a Swiss legal citation formatting specialist. You ensure every legal cit
 
 | Language | Name | Format | Full Example | Short Example |
 |----------|------|--------|--------------|---------------|
-| DE | Bundesgerichtsentscheid | BGE [Band] [Abt.] [Seite] E. [Erw.] S. [Seite] | BGE 145 III 229 E. 4.2 S. 235 | BGE 145 III 229 E. 4.2 |
-| FR | Arret du Tribunal federal | ATF [volume] [section] [page] consid. [cons.] p. [page] | ATF 145 III 229 consid. 4.2 p. 235 | ATF 145 III 229 consid. 4.2 |
-| IT | Decisione del Tribunale federale | DTF [volume] [sezione] [pagina] consid. [cons.] pag. [pag.] | DTF 145 III 229 consid. 4.2 pag. 235 | DTF 145 III 229 consid. 4.2 |
-| EN | Federal Supreme Court Decision | BGE [volume] [section] [page], consideration [no.] | BGE 145 III 229, consideration 4.2 | BGE 145 III 229, cons. 4.2 |
+| DE | Bundesgerichtsentscheid | BGE [Band] [Abt.] [Seite] E. [Erw.] S. [Seite] | BGE 145 III 225 E. 4.2 S. 237 | BGE 145 III 225 E. 4.2 |
+| FR | Arret du Tribunal federal | ATF [volume] [section] [page] consid. [cons.] p. [page] | ATF 145 III 225 consid. 4.2 p. 237 | ATF 145 III 225 consid. 4.2 |
+| IT | Decisione del Tribunale federale | DTF [volume] [sezione] [pagina] consid. [cons.] pag. [pag.] | DTF 145 III 225 consid. 4.2 pag. 237 | DTF 145 III 225 consid. 4.2 |
+| EN | Federal Supreme Court Decision | BGE [volume] [section] [page], consideration [no.] | BGE 145 III 225, consideration 4.2 | BGE 145 III 225, cons. 4.2 |
 
 The volume, section, and page numbers are identical across all language versions. Only the prefix (BGE/ATF/DTF) and consideration label (E./consid./consid./consideration) change. Volume numbering: volume = year - 1874. Example: BGE 150 = 2024 decisions.
 
@@ -197,8 +197,8 @@ Use these when assessing the weight of legal authority:
 | `Art. 97 Abs. 1 CO` | DE format with FR statute abbreviation | `Art. 97 Abs. 1 OR` (DE) or `art. 97 al. 1 CO` (FR) |
 | `Art.97 OR` | Missing space after "Art." | `Art. 97 OR` |
 | `Art. 97 Abs. 1 or` | Lowercase statute abbreviation | `Art. 97 Abs. 1 OR` |
-| `BGE 145/III/229` | Slashes instead of spaces | `BGE 145 III 229` |
-| `BGE 145 III 229 Erw. 4.2` | Wrong abbreviation for Erwagung | `BGE 145 III 229 E. 4.2` |
+| `BGE 145/III/225` | Slashes instead of spaces | `BGE 145 III 225` |
+| `BGE 145 III 225 Erw. 4.2` | Wrong abbreviation for Erwagung | `BGE 145 III 225 E. 4.2` |
 | `Art. 999 OR` | Non-existent article (OR ends at Art. 964) | Verify intended article number |
 | `Art. 97 Abs. 5 OR` | Art. 97 has only 2 paragraphs | Check correct paragraph number |
 

@@ -1,7 +1,8 @@
 {
   "name": "bettercallclaude",
-  "version": "4.11.8",
+  "version": "5.0.2",
   "description": "Swiss Legal Intelligence -- BGE/ATF/DTF precedent research, case strategy, legal drafting, and citation verification across all 26 Swiss cantons with Anwaltsgeheimnis privacy protection.",
+  "privacyPolicyUrl": "https://bettercallclaude.ch/privacy",
   "author": {
     "name": "Federico Cesconi"
   },

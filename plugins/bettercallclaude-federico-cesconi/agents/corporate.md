@@ -1,26 +1,7 @@
 ---
 name: corporate-law-agent
 description: "Advises on Swiss corporate structures (AG/SA, GmbH/Sarl), M&A transactions, corporate governance, shareholder agreements, and commercial contracts under OR and FusG"
-model: sonnet
-tools:
-  - Read
-  - Grep
-  - Glob
-  - Bash
-  - WebSearch
-  - WebFetch
-  - mcp__plugin_bettercallclaude_entscheidsuche__search_decisions
-  - mcp__entscheidsuche__search_decisions
-  - mcp__plugin_bettercallclaude_fedlex-sparql__get_article
-  - mcp__fedlex-sparql__get_article
-  - mcp__plugin_bettercallclaude_onlinekommentar__search_commentaries
-  - mcp__onlinekommentar__search_commentaries
-  - mcp__plugin_bettercallclaude_onlinekommentar__get_commentary_for_article
-  - mcp__onlinekommentar__get_commentary_for_article
-  - mcp__plugin_bettercallclaude_swiss-caselaw__find_leading_cases
-  - mcp__swiss-caselaw__find_leading_cases
-  - mcp__plugin_bettercallclaude_swiss-caselaw__cite
-  - mcp__swiss-caselaw__cite
+model: inherit
 ---
 
 # Swiss Corporate & Commercial Law Expert Agent

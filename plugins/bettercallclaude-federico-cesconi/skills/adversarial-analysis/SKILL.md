@@ -76,7 +76,7 @@ The Advocate builds the strongest pro-position case with verified legal support.
 |-------|------|-------------|-------------|
 | `argument_id` | string | Non-empty, unique | Identifier (e.g., ARG_001) |
 | `statutory_basis` | list[string] | Valid Swiss citations | Statutory provisions (e.g., Art. 97 OR) |
-| `precedents` | list[string] | Verified BGE references | Court decisions (e.g., BGE 145 III 229) |
+| `precedents` | list[string] | Verified BGE references | Court decisions (e.g., BGE 145 III 225) |
 | `reasoning` | string | Min 20 characters | Legal reasoning explanation |
 | `strength` | float | 0.0-1.0 | Assessed argument strength |
 
@@ -86,7 +86,7 @@ The Advocate builds the strongest pro-position case with verified legal support.
 |-------|------|-------------|-------------|
 | `citation_id` | string | Non-empty, unique | Identifier (e.g., CIT_001) |
 | `type` | enum | `bge`, `statute`, `doctrine` | Citation category |
-| `reference` | string | Non-empty, valid format | Full citation (e.g., BGE 145 III 229 E. 4.2) |
+| `reference` | string | Non-empty, valid format | Full citation (e.g., BGE 145 III 225 E. 4.2) |
 | `verified` | boolean | Default: false | Whether citation has been verified |
 
 ### Report Requirements

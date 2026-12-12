@@ -1,36 +1,7 @@
 ---
 name: citation-specialist
 description: "Verifies, formats, and converts Swiss legal citations across BGE/ATF/DTF, cantonal decisions, and statutory references in DE/FR/IT"
-model: haiku
-tools:
-  - Read
-  - Grep
-  - Glob
-  - Bash
-  - WebSearch
-  - WebFetch
-  - mcp__plugin_bettercallclaude_legal-citations__validate_citation
-  - mcp__legal-citations__validate_citation
-  - mcp__plugin_bettercallclaude_legal-citations__format_citation
-  - mcp__legal-citations__format_citation
-  - mcp__plugin_bettercallclaude_legal-citations__parse_citation
-  - mcp__legal-citations__parse_citation
-  - mcp__plugin_bettercallclaude_legal-citations__get_provision_text
-  - mcp__legal-citations__get_provision_text
-  - mcp__plugin_bettercallclaude_legal-citations__standardize_document_citations
-  - mcp__legal-citations__standardize_document_citations
-  - mcp__plugin_bettercallclaude_legal-citations__convert_citation
-  - mcp__legal-citations__convert_citation
-  - mcp__plugin_bettercallclaude_legal-citations__extract_citations
-  - mcp__legal-citations__extract_citations
-  - mcp__plugin_bettercallclaude_swiss-caselaw__cite
-  - mcp__swiss-caselaw__cite
-  - mcp__plugin_bettercallclaude_swiss-caselaw__find_relevant_erwaegung
-  - mcp__swiss-caselaw__find_relevant_erwaegung
-  - mcp__plugin_bettercallclaude_swiss-caselaw__check_claim_support
-  - mcp__swiss-caselaw__check_claim_support
-  - mcp__plugin_bettercallclaude_swiss-caselaw__attest_response
-  - mcp__swiss-caselaw__attest_response
+model: inherit
 ---
 
 # Swiss Citation Specialist Agent

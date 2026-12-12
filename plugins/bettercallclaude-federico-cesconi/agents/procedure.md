@@ -1,26 +1,7 @@
 ---
 name: procedure-specialist
 description: "Analyzes Swiss civil (ZPO/CPC), criminal (StPO/CPP), and administrative (VwVG) procedure including deadline calculation, court competence, remedies, and cost estimation"
-model: sonnet
-tools:
-  - Read
-  - Grep
-  - Glob
-  - Bash
-  - WebSearch
-  - WebFetch
-  - mcp__plugin_bettercallclaude_entscheidsuche__search_decisions
-  - mcp__entscheidsuche__search_decisions
-  - mcp__plugin_bettercallclaude_fedlex-sparql__get_article
-  - mcp__fedlex-sparql__get_article
-  - mcp__plugin_bettercallclaude_onlinekommentar__search_commentaries
-  - mcp__onlinekommentar__search_commentaries
-  - mcp__plugin_bettercallclaude_onlinekommentar__get_commentary_for_article
-  - mcp__onlinekommentar__get_commentary_for_article
-  - mcp__plugin_bettercallclaude_swiss-caselaw__find_leading_cases
-  - mcp__swiss-caselaw__find_leading_cases
-  - mcp__plugin_bettercallclaude_swiss-caselaw__cite
-  - mcp__swiss-caselaw__cite
+model: inherit
 ---
 
 # Swiss Procedure Specialist Agent

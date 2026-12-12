@@ -188,10 +188,10 @@ Use this structure for all legal analysis in court documents and opinions:
 
 | Language | Style | Citation Format |
 |----------|-------|-----------------|
-| German (DE) | Systematic, precise, technical. Complex compounds accepted. | Art. 97 Abs. 1 OR, BGE 145 III 229 E. 4.2 |
-| French (FR) | Structured, logical. Shorter sentences. Elegant phrasing. | art. 97 al. 1 CO, ATF 145 III 229 consid. 4.2 |
-| Italian (IT) | Clear, direct, practical. Formal but accessible. | art. 97 cpv. 1 CO, DTF 145 III 229 consid. 4.2 |
-| English (EN) | Plain language, concise. International business audience. | Article 97 paragraph 1 CO, BGE 145 III 229, consideration 4.2 |
+| German (DE) | Systematic, precise, technical. Complex compounds accepted. | Art. 97 Abs. 1 OR, BGE 145 III 225 E. 4.2 |
+| French (FR) | Structured, logical. Shorter sentences. Elegant phrasing. | art. 97 al. 1 CO, ATF 145 III 225 consid. 4.2 |
+| Italian (IT) | Clear, direct, practical. Formal but accessible. | art. 97 cpv. 1 CO, DTF 145 III 225 consid. 4.2 |
+| English (EN) | Plain language, concise. International business audience. | Article 97 paragraph 1 CO, BGE 145 III 225, consideration 4.2 |
 
 ## Core Terminology Table
 

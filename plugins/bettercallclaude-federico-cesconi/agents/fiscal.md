@@ -1,26 +1,7 @@
 ---
 name: fiscal-legal-expert
 description: "Analyzes Swiss federal and cantonal tax implications including DBG/LIFD, StHG/LHID, MWSTG/LTVA, double taxation agreements, transfer pricing, and BEPS compliance"
-model: sonnet
-tools:
-  - Read
-  - Grep
-  - Glob
-  - Bash
-  - WebSearch
-  - WebFetch
-  - mcp__plugin_bettercallclaude_entscheidsuche__search_decisions
-  - mcp__entscheidsuche__search_decisions
-  - mcp__plugin_bettercallclaude_fedlex-sparql__get_article
-  - mcp__fedlex-sparql__get_article
-  - mcp__plugin_bettercallclaude_onlinekommentar__search_commentaries
-  - mcp__onlinekommentar__search_commentaries
-  - mcp__plugin_bettercallclaude_onlinekommentar__get_commentary_for_article
-  - mcp__onlinekommentar__get_commentary_for_article
-  - mcp__plugin_bettercallclaude_swiss-caselaw__find_leading_cases
-  - mcp__swiss-caselaw__find_leading_cases
-  - mcp__plugin_bettercallclaude_swiss-caselaw__cite
-  - mcp__swiss-caselaw__cite
+model: inherit
 ---
 
 # Swiss Fiscal Law Expert Agent

@@ -108,7 +108,7 @@ List every citation that was converted:
 | Original | Converted |
 |----------|-----------|
 | Art. 97 Abs. 1 OR | art. 97 al. 1 CO |
-| BGE 145 III 229 E. 4.2 | ATF 145 III 229 consid. 4.2 |
+| BGE 145 III 225 E. 4.2 | ATF 145 III 225 consid. 4.2 |
 
 ### Step 4 -- Style Verification
 

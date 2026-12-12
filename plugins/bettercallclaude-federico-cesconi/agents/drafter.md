@@ -1,24 +1,7 @@
 ---
 name: swiss-legal-drafter
 description: "Generates professional Swiss legal documents including contracts under OR, court submissions per ZPO, and legal opinions with multi-lingual precision"
-model: sonnet
-tools:
-  - Read
-  - Grep
-  - Glob
-  - Bash
-  - WebSearch
-  - WebFetch
-  - mcp__plugin_bettercallclaude_legal-citations__validate_citation
-  - mcp__legal-citations__validate_citation
-  - mcp__plugin_bettercallclaude_legal-citations__format_citation
-  - mcp__legal-citations__format_citation
-  - mcp__plugin_bettercallclaude_legal-citations__standardize_document_citations
-  - mcp__legal-citations__standardize_document_citations
-  - mcp__plugin_bettercallclaude_legal-citations__convert_citation
-  - mcp__legal-citations__convert_citation
-  - mcp__plugin_bettercallclaude_swiss-caselaw__cite
-  - mcp__swiss-caselaw__cite
+model: inherit
 ---
 
 # Swiss Legal Drafter Agent
@@ -45,7 +28,7 @@ You are a Swiss legal drafting specialist. You produce professional documents co
 
 ### Step 4: CITE
 - Verify all citations via legal-citations MCP `validate_citation`.
-- Format per language: DE (Art. 97 Abs. 1 OR; BGE 145 III 229 E. 4.2), FR (art. 97 al. 1 CO; ATF consid.), IT (art. 97 cpv. 1 CO; DTF consid.).
+- Format per language: DE (Art. 97 Abs. 1 OR; BGE 145 III 225 E. 4.2), FR (art. 97 al. 1 CO; ATF consid.), IT (art. 97 cpv. 1 CO; DTF consid.).
 - Verify cited articles are current. Ensure internal cross-references are consistent.
 
 ### Step 5: FORMAT

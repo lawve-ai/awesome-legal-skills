@@ -1,6 +1,6 @@
 # MCP Server Integration -- CONNECTORS
 
-This document describes the nine MCP (Model Context Protocol) servers included with the BetterCallClaude plugin. These servers provide direct integration with Swiss legal databases for precedent search, court decision retrieval, citation verification, federal legislation lookup, legal commentary access, document intelligence (strategy/drafting/analysis), CAS/TAS sports arbitration, case law graphs, and local privacy classification.
+This document describes the nine MCP (Model Context Protocol) servers included with the BetterCallClaude plugin. These servers provide direct integration with Swiss legal databases for precedent search, court decision retrieval, citation verification, federal legislation lookup, legal commentary access, document intelligence (strategy/drafting/analysis), CAS/TAS sports arbitration, custom workflows, and case law graphs. No local server is shipped.
 
 ---
 
@@ -15,20 +15,22 @@ This document describes the nine MCP (Model Context Protocol) servers included w
 | `onlinekommentar` | Search and retrieve Swiss legal commentaries (Kommentare) | HTTP |
 | `legal-persona` | Swiss-law document intelligence — strategy, drafting, analysis | HTTP |
 | `tas-jurisprudence` | CAS/TAS sports arbitration awards and jurisprudence | HTTP |
+| `workflows-ch` | Custom workflow validation, persistence, and run logging | HTTP |
 | `swiss-caselaw` | Case law search, citation graphs, appeal chains, doctrine (opencaselaw.ch) | SSE |
-| `ollama` | Privacy classification for privileged content (offline regex) | Local (stdio) |
 
 ### Configuration
 
 #### All platforms (default -- HTTP transport)
 
-Seven servers connect to the hosted HTTP MCP service at `https://mcp.bettercallclaude.ch`. One server (`swiss-caselaw`) connects via SSE to `https://mcp.opencaselaw.ch`. The plugin's `.mcp.json` configures these automatically — no local setup, Node.js, or API keys are required.
+Eight servers connect to the hosted HTTP MCP service at `https://mcp.bettercallclaude.ch`. One server (`swiss-caselaw`) connects via SSE to `https://mcp.opencaselaw.ch`. The plugin's `.mcp.json` configures these automatically — no local setup, Node.js, or API keys are required.
 
-The ollama privacy classifier runs locally via stdio to ensure sensitive content never leaves your machine.
+After plugin installation, verify with `/mcp` that all 9 remote servers appear. Restart Claude Code or Cowork if needed.
 
-After plugin installation, verify with `/mcp` that all 9 servers appear. Restart Claude Code or Cowork if needed.
+#### Optional manual server (not shipped)
 
-#### Local mode (optional -- stdio transport, Claude Code only)
+The `ollama` privacy classifier is not included in the standard plugin. Advanced users can build it from `mcp-servers-src/ollama` and register it in a separate manual MCP configuration. See `README.md` for build instructions and the marketplace-overwrite warning.
+
+#### Local mode (Claude Code CLI only)
 
 For lower latency or offline capability in Claude Code, you can switch the HTTP servers to local stdio transport. This feature is not available in Cowork Desktop (which uses HTTP-only transport).
 
@@ -84,18 +86,18 @@ Returns an array of decision objects:
 {
   "results": [
     {
-      "reference": "BGE 145 III 229",
-      "date": "2019-06-12",
+      "reference": "BGE 145 III 225",
+      "date": "2019-05-20",
       "section": "III",
-      "summary": "Vertragliche Haftung; Schadenersatz bei Lieferverzug...",
+      "summary": "Art. 42 Abs. 2 und Art. 97 Abs. 1 OR; merkantiler Minderwert.",
       "full_text": "...",
       "considerations": [
         {
           "number": "4.2",
-          "text": "Das Bundesgericht hat in seiner Rechtsprechung..."
+          "text": "Voraussetzungen der Ersatzfähigkeit eines merkantilen Minderwerts bei Motorfahrzeugen und Immobilien."
         }
       ],
-      "articles_cited": ["Art. 97 OR", "Art. 102 OR", "Art. 106 OR"],
+      "articles_cited": ["Art. 42 OR", "Art. 97 OR"],
       "language": "de"
     }
   ],
@@ -108,7 +110,7 @@ Returns an array of decision objects:
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `reference` | string | Official BGE reference number (e.g., `"BGE 145 III 229"`). |
+| `reference` | string | Official BGE reference number (e.g., `"BGE 145 III 225"`). |
 | `date` | string | Decision date in `YYYY-MM-DD` format. |
 | `section` | string | BGE section code (`I` through `VI`). |
 | `summary` | string | Brief summary of the decision (Regeste / regeste / regesto). |
@@ -129,7 +131,7 @@ Retrieve the full text of a specific BGE decision by its reference number.
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `reference` | string | Yes | Official BGE reference number. Accepts German (`"BGE 145 III 229"`), French (`"ATF 145 III 229"`), or Italian (`"DTF 145 III 229"`) format. |
+| `reference` | string | Yes | Official BGE reference number. Accepts German (`"BGE 145 III 225"`), French (`"ATF 145 III 225"`), or Italian (`"DTF 145 III 225"`) format. |
 
 **Example request:**
 
@@ -137,7 +139,7 @@ Retrieve the full text of a specific BGE decision by its reference number.
 {
   "tool": "get_bge_decision",
   "arguments": {
-    "reference": "BGE 145 III 229"
+    "reference": "BGE 145 III 225"
   }
 }
 ```
@@ -271,7 +273,7 @@ Verify that a citation follows the correct format for Swiss legal references and
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `citation` | string | Yes | The citation string to validate. Accepts statutory references (e.g., `"Art. 97 Abs. 1 OR"`), BGE references (e.g., `"BGE 145 III 229 E. 4.2"`), and doctrine references. |
+| `citation` | string | Yes | The citation string to validate. Accepts statutory references (e.g., `"Art. 97 Abs. 1 OR"`), BGE references (e.g., `"BGE 145 III 225 E. 4.2"`), and doctrine references. |
 | `language` | string | No | Language context for validation. One of: `de`, `fr`, `it`. If omitted, the server detects the language from the citation format. |
 
 **Example request:**
@@ -323,8 +325,8 @@ Verify that a citation follows the correct format for Swiss legal references and
 |-------|----------|------------------|--------|
 | `Art. 97 Abs. 1 OR` | true | `Art. 97 Abs. 1 OR` | none |
 | `Art.97 OR` | false | `Art. 97 OR` | `"Missing space after Art."` |
-| `BGE 145 III 229 E. 4.2` | true | `BGE 145 III 229 E. 4.2` | none |
-| `BGE145III229` | false | `BGE 145 III 229` | `"Missing spaces in BGE reference"` |
+| `BGE 145 III 225 E. 4.2` | true | `BGE 145 III 225 E. 4.2` | none |
+| `BGE145III225` | false | `BGE 145 III 225` | `"Missing spaces in BGE reference"` |
 | `art. 97 al. 1 CO` | true | `art. 97 al. 1 CO` | none |
 
 ---
@@ -346,7 +348,7 @@ Convert a citation from one language format to another. This tool handles the di
 {
   "tool": "format_citation",
   "arguments": {
-    "citation": "BGE 145 III 229 E. 4.2",
+    "citation": "BGE 145 III 225 E. 4.2",
     "target_language": "fr"
   }
 }
@@ -356,9 +358,9 @@ Convert a citation from one language format to another. This tool handles the di
 
 ```json
 {
-  "original": "BGE 145 III 229 E. 4.2",
+  "original": "BGE 145 III 225 E. 4.2",
   "original_language": "de",
-  "converted": "ATF 145 III 229 consid. 4.2",
+  "converted": "ATF 145 III 225 consid. 4.2",
   "target_language": "fr",
   "conversion_notes": []
 }
@@ -875,7 +877,7 @@ Refer to the opencaselaw.ch MCP documentation for the full parameter specificati
 
 ## Error Handling
 
-All nine servers return errors in a consistent format:
+All remote servers return errors in a consistent format:
 
 ```json
 {
