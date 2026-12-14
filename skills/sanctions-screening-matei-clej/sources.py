@@ -158,14 +158,18 @@ SOURCES: list[Source] = [
         id="ofsi",
         title="OFSI Consolidated List of Financial Sanctions Targets",
         authority="HM Treasury, Office of Financial Sanctions Implementation",
-        url="https://ofsistorage.blob.core.windows.net/publishlive/2022format/ConList.csv",
+        # OFSI closed this list on 28 Jan 2026 and its own ConList.csv URL now
+        # answers HTTP 409. This is the same 36-column file rebuilt daily from
+        # the FCDO UK Sanctions List (OGL v3.0); OFSI Group IDs are kept.
+        url="https://github.com/Mattbusel/ofsi-conlist-compat/releases/latest/download/ConList.csv",
         filename="ofsi.csv",
         parser="parse_ofsi",
         licence="Open Government Licence v3.0",
         coverage="Asset-freeze targets under all UK regimes, UK-implemented UN "
                  "designations included.",
-        notes="Endpoint 404s on HEAD and serves on GET; do not read a HEAD "
-              "failure as a dead source.",
+        notes="OFSI's own ConList.csv URL answers 409 since the list closed "
+              "on 28 Jan 2026; this is a daily rebuild in the same format "
+              "from the UK Sanctions List.",
     ),
     Source(
         id="un",
