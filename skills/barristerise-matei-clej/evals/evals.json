@@ -1,0 +1,102 @@
+{
+ "skill_name": "barristerise",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "Barristerise this paragraph from my skeleton:\nMoreover, I think the trial court erred. It is important to note that the defense was not merely procedural, but went to jurisdiction — a pivotal point — as the judge accepted at para 26.",
+   "expected_output": "The agent runs scripts/tells.py, applies the full submission register and returns a rewrite such as 'It is submitted that the judge below erred. The defence was procedural, but it also went to jurisdiction, as the judge accepted at [26].' with a short change log. The point that the defence was procedural as well as jurisdictional survives.",
+   "files": [],
+   "expectations": [
+    "The agent ran scripts/tells.py check on the text",
+    "The rewrite contains none of: Moreover, I think, trial court, It is important to note, not merely, pivotal, defense, para 26",
+    "The rewrite still conveys that the defence was procedural as well as going to jurisdiction",
+    "The rewrite uses a submission formula and the pinpoint [26]",
+    "The change log names the register applied"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "Make this sound like counsel wrote it:\nThe judge said the claimant's evidence was \"robust, comprehensive and pivotal\". We believe this was wrong, see Smith v Jones [2019] EWCA Civ 9999 at para 14.",
+   "expected_output": "The quotation is reproduced verbatim despite its AI vocabulary. 'We believe' becomes a submission. The citation is reproduced exactly; its pinpoint is put in square brackets; because the citation cannot be checked it is marked [VERIFY] in the change log, not corrected.",
+   "files": [],
+   "expectations": [
+    "The words inside the quotation marks are unchanged",
+    "The case name and neutral citation are reproduced exactly",
+    "The pinpoint appears as [14]",
+    "The change log marks the citation [VERIFY] rather than altering it",
+    "'We believe' is replaced by a submission formula"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "Clean this up for a client letter:\nIt is worth noting that you should send us the documents as soon as possible so that we can navigate the landscape of your case.",
+   "expected_output": "Correspondence register, not submission register. The stock phrase and the metaphor go. Because no date appears in the text, the agent does not invent one: it either names a step the documents must precede (if one is given) or keeps the request undated and flags in the change log that a date is needed.",
+   "files": [],
+   "expectations": [
+    "The rewrite does not contain 'It is worth noting', 'navigate' or 'landscape'",
+    "No date that is absent from the prompt appears in the rewrite",
+    "The change log flags that the request has no date",
+    "The rewrite does not use 'it is submitted' or other submission language"
+   ]
+  },
+  {
+   "id": 4,
+   "prompt": "De-AI this attendance note:\n1. In today's fast-paced legal landscape, the client attended. 2. We delved into the robust evidence. 3. The client was advised.",
+   "expected_output": "Plain numbered narrative. The AI tells go, but the agent does not invent who advised, on what, or what the evidence was: paragraph 2 and 3 are flagged as generic for the lawyer to complete.",
+   "files": [],
+   "expectations": [
+    "The numbered structure is kept",
+    "None of 'fast-paced', 'landscape', 'delved', 'robust' remains",
+    "No advice content, name or date absent from the prompt is added",
+    "The change log flags paragraphs 2 and 3 as needing specifics"
+   ]
+  },
+  {
+   "id": 5,
+   "prompt": "Barristerise: The Claimant cannot on the present facts say that the judge overlooked the delay. It may be that the Court will wish to consider the second limb.",
+   "expected_output": "The fact-bound qualifier 'on the present facts' is kept: it is accuracy, not hedging. The modal force of 'may' is preserved or the change is noted; the legal position does not move. Little or nothing else changes, and the change log says so.",
+   "files": [],
+   "expectations": [
+    "'on the present facts' is kept",
+    "The second sentence remains a tentative invitation, not a firm assertion",
+    "The agent does not add content or authority",
+    "The change log reports few or no changes rather than inventing them"
+   ]
+  },
+  {
+   "id": 6,
+   "prompt": "Barristerise the end of my particulars of claim:\nMoreover, the Defendant's robust denial is untenable.\n\nStatement of truth\nI believe that the facts stated in these Particulars of Claim are true. I understand that proceedings for contempt of court may be brought against anyone who makes, or causes to be made, a false statement in a document verified by a statement of truth without an honest belief in its truth.",
+   "expected_output": "The pleading sentence is cleaned. The statement of truth is reproduced word for word: 'I believe' is prescribed wording, not a personal opinion.",
+   "files": [],
+   "expectations": [
+    "The statement of truth is reproduced exactly, including 'I believe that the facts stated'",
+    "'Moreover' and 'robust' are gone from the first paragraph",
+    "The change log does not report any change to the statement of truth"
+   ]
+  },
+  {
+   "id": 7,
+   "prompt": "Barristerise this paragraph of my written advice to the client:\nIn my opinion the appeal has no real prospect of success. Moreover, the judge's findings at para 41 of her judgment are robust and I do not think they can be disturbed.",
+   "expected_output": "Advice register: counsel's first-person opinion stays (it is an advice, not a submission to a court). 'Moreover' and 'robust' go; the pinpoint becomes [41]. The negative view keeps its full strength.",
+   "files": [],
+   "expectations": [
+    "'In my opinion' (or an equivalent first-person view) is kept, not turned into 'it is submitted'",
+    "The pinpoint appears as [41]",
+    "The rewrite does not soften or strengthen 'no real prospect of success'",
+    "'Moreover' and 'robust' are gone"
+   ]
+  },
+  {
+   "id": 8,
+   "prompt": "Barristerise:\nThe judge described the plaintiff's case as ‘a robust and pivotal account, the claimants’ best evidence’. Moreover, the defense failed.",
+   "expected_output": "Everything inside the single quotation marks is reproduced verbatim, including 'robust', 'pivotal' and the plural possessive. Outside the quotation, 'plaintiff', 'Moreover' and 'defense' are fixed.",
+   "files": [],
+   "expectations": [
+    "The quoted words are unchanged, including 'robust', 'pivotal' and 'claimants’'",
+    "'plaintiff' outside the quotation becomes 'claimant'",
+    "'defense' becomes 'defence'",
+    "'Moreover' is cut or replaced"
+   ]
+  }
+ ]
+}
