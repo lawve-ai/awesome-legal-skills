@@ -35,7 +35,7 @@ It proves that the quoted words are in the bundle at that place. It does **not**
 - **Resolve every ambiguity.** Lengthen the quote or add `page=` until it matches one place.
 - **Report the grounding figures to the user as they are.** If anything is unlocated, say which proposition and why. Do not describe a draft as verified while any anchor is unlocated, approx or ambiguous.
 - **Keep the user's files where they are.** The source documents are read, never modified. Give `--out` a new path ending in `.lbundle`, never the user's own folder: the build rewrites an earlier `.lbundle` at that path in place and refuses any other non-empty directory.
-- **Confidentiality.** Everything runs on the user's machine; nothing is uploaded. The self-contained HTML embeds the whole bundle, so treat that file as you would the bundle itself.
+- **Confidentiality.** The scripts and the viewer run on the user's machine and make no network calls. Documents the agent opens to write the quotes are sent to the model's provider. The self-contained HTML embeds the whole bundle, so treat that file as you would the bundle itself.
 
 ## Prerequisites
 

@@ -38,7 +38,7 @@ It shows that the quoted words are in the bundle at that place. It does **not** 
 - **Report the grounding figures to the user as they are.** Name every unlocated, approx or ambiguous citation and its paragraph. Do not describe a draft as checked while any remains.
 - **Never attach the nearest plausible quote.** Where no passage supports a proposition, leave it without an anchor and tell the user which propositions those are.
 - **Keep the user's files where they are.** Sources are read, never modified. Give `--lbundle-out` a new path ending in `.lbundle`, never the user's own folder.
-- **Confidentiality.** Everything runs locally; nothing is uploaded. The walk reproduces pages of the bundle, so treat it as you would the bundle itself (privilege, anonymity of children and complainants, reporting restrictions).
+- **Confidentiality.** The scripts run locally and make no network calls. Documents the agent opens to write the quotes are sent to the model's provider. The walk reproduces pages of the bundle, so treat it as you would the bundle itself (privilege, anonymity of children and complainants, reporting restrictions).
 
 ## Prerequisites
 

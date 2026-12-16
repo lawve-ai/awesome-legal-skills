@@ -49,7 +49,7 @@ See `references/TESTING.md`.
 
 ## Privacy
 
-Everything runs locally. Nothing is uploaded. `serve.py` binds to `127.0.0.1` only. The self-contained HTML embeds the whole bundle: handle it as you would the bundle.
+The scripts and the viewer run locally and make no network calls; `serve.py` binds to `127.0.0.1` only. The agent that writes the quotes reads the source documents through whichever model runs the skill; with a hosted model such as Claude, those documents are sent to the model's provider. The self-contained HTML embeds the whole bundle: handle it as you would the bundle.
 
 ## Licence
 
