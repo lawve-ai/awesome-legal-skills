@@ -2746,6 +2746,13 @@
       "strict": false
     },
     {
+      "name": "law-firm-skills-sam-mollaei",
+      "source": "./plugins/law-firm-skills-sam-mollaei",
+      "description": "24 free, open-source skills for lawyers and law firm owners. Plan the firm's day, turn meeting notes into owners and next steps, check what the team still owes, compare decisions, and write staff playbooks. Start with law-firm-setup, then use your own notes or tools you have already authorized. It includes no connectors and doesn't link to your email or case-management system. Do not paste or upload health records, Social Security numbers, card numbers or passwords. Law Firm Skills is not a law firm and doesn't provide legal services. Output is AI-generated and is not legal advice. A licensed attorney must review it before anyone relies on it.",
+      "category": "Legal Operations",
+      "strict": false
+    },
+    {
       "name": "legal-diagram-sam-zhai",
       "source": "./",
       "description": "Turns dense legal documents, matter notes, and brainstorming dumps into clear, editable Mermaid diagrams to make strategizing and communicating clearer and faster. Use timelines and Gantt charts to uncover chronology gaps, flowcharts and decision trees to map litigation paths and negotiation possibilities, and entity relationship or class diagrams to clarify ownership, control, and corporate structure. Upload source files (.md, .docx, .pdf, .xlsx, or .pptx), paste text, or describe the issue you’re working on. /legal-diagram guides you through a simple interactive process to setup the skill and create timelines, Gantt charts, org charts, obligation checklists, litigation flowcharts, decision trees, corporate structure diagrams, and more.",
@@ -3169,6 +3176,14 @@
       "description": "Explains PACER and CM/ECF, the federal courts' records and e-filing systems: account types, fees and caps, multifactor authentication, case-number formats, docket reports, filing redaction rules, court lookup data and the PACER API. Use for any question about federal e-filing, PACER fees or accounts, or finding a federal court's CM/ECF site. Does not cover state e-filing systems such as eFileTexas.",
       "category": "Legal Research",
       "skills": ["./skills/pacer-cmecf-guide-elijah-stone"],
+      "strict": false
+    },
+    {
+      "name": "prawnik-pl-denis-solodov",
+      "source": "./",
+      "description": "Prawnik PL to otwarty pakiet instrukcji i narzędzi dla agentów AI do pracy z prawem polskim i administracją. Autorzy projektu przygotowanego w ramach prac nad publikacją naukową to dr hab. Denis Solodov, prof. UWM, oraz dr prawa Ilia Solodov, specjalista w dziedzinie informatyki śledczej. Pakiet pomaga sprawdzać przepisy i orzecznictwo w źródłach urzędowych, obliczać terminy, opłaty i odsetki oraz przygotowywać projekty pism. Wymaga weryfikacji aktualnego prawa i nie zastępuje adwokata ani radcy prawnego. Prawnik PL is an open-source AI agent skill for Polish law research and legal drafting by Denis Solodov and Ilia Solodov. It supports Polish and English. Examples include administrative appeals, consumer complaints and tenancy deposit claims. Public beta, MIT licence. https://github.com/denis-solodov/prawnik-pl",
+      "category": "Legal Research",
+      "skills": ["./skills/prawnik-pl-denis-solodov"],
       "strict": false
     },
     {

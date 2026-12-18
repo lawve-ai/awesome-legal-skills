@@ -1,0 +1,23 @@
+{
+  "name": "law-firm-skills",
+  "version": "0.5.3",
+  "description": "Practice-management workflows for lawyers and law firm owners: daily briefs, meeting actions, follow-ups, decisions, and staff playbooks.",
+  "author": {
+    "name": "Sam Mollaei",
+    "url": "https://github.com/sammollaei"
+  },
+  "homepage": "https://lawfirmskills.com/",
+  "repository": "https://github.com/sammollaei/law-firm-skills",
+  "license": "MIT",
+  "keywords": [
+    "law-firm",
+    "lawyers",
+    "practice-management"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/sammollaei/law-firm-skills/blob/main/docs/installation.md",
+  "supportUrl": "https://lawfirmskills.com/support.html",
+  "privacyPolicyUrl": "https://lawfirmskills.com/privacy.html",
+  "termsOfServiceUrl": "https://lawfirmskills.com/terms.html",
+  "displayName": "Law Firm Skills"
+}

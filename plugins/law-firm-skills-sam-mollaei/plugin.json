@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "law-firm-skills",
+  "version": "0.5.3",
+  "description": "Practice-management workflows for lawyers and law firm owners: daily briefs, meeting actions, follow-ups, decisions, and staff playbooks.",
+  "author": {
+    "name": "Sam Mollaei",
+    "url": "https://github.com/sammollaei"
+  },
+  "homepage": "https://lawfirmskills.com/",
+  "repository": "https://github.com/sammollaei/law-firm-skills",
+  "license": "MIT",
+  "keywords": [
+    "law-firm",
+    "lawyers",
+    "practice-management",
+    "agent-skills",
+    "productivity"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Law Firm Skills",
+        "shortDescription": "Daily law firm workflows",
+        "longDescription": "Plan your law firm's day, turn meeting notes into accountable next steps, review team commitments, and document repeatable processes. Includes 23 workflows plus guided setup. Start with supplied notes or use tools you have already authorized in your AI workspace. This skills-only package does not connect your email or case-management system. Financial workflows include optional Node.js helpers; script execution depends on the host. Independent verification needs a separately authorized reviewer and approved evidence packet. Published by Sam Mollaei. Law Firm Skills is not a law firm and doesn't provide legal services. Output is AI-generated and is not legal advice. A licensed attorney must review it before anyone relies on it.",
+        "developerName": "Sam Mollaei",
+        "category": "Productivity",
+        "capabilities": [
+          "Morning briefs",
+          "Meeting action plans",
+          "Commitment reviews",
+          "Staff playbooks",
+          "Decision support"
+        ],
+        "websiteURL": "https://lawfirmskills.com/",
+        "supportURL": "https://lawfirmskills.com/support.html",
+        "privacyPolicyURL": "https://lawfirmskills.com/privacy.html",
+        "termsOfServiceURL": "https://lawfirmskills.com/terms.html",
+        "defaultPrompt": [
+          "Brief me on my law firm's priorities from these updates.",
+          "Turn this meeting transcript into decisions and action items.",
+          "Turn this intake process into a staff playbook."
+        ],
+        "brandColor": "#153C43",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/law-firm-setup/SKILL.md",
+      "publication": {
+        "release_notes": "Publishes the site at lawfirmskills.com and updates directory URLs, disclosures, the packaged README, and the Grok Build note."
+      }
+    }
+  }
+}
