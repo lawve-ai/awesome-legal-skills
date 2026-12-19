@@ -1713,14 +1713,6 @@
       "strict": false
     },
     {
-      "name": "assistant-juridique-droit-travail-el-ouertani-faouzi",
-      "source": "./",
-      "description": "Orchestrateur multi-rôles en droit du travail français (salarié, employeur, audit, conseil, veille, formation). Charger pour toute consultation prud'homale, rédaction d'actes (non-concurrence, transaction, avertissement), audit de contrat ou d'accord d'entreprise, calcul d'indemnités, conformité CCN, CSE, CDD, harcèlement, temps de travail, veille chambre sociale ou audit social, avec traçabilité obligatoire des sources.",
-      "category": "Employment Law",
-      "skills": ["./skills/assistant-juridique-droit-travail-el-ouertani-faouzi"],
-      "strict": false
-    },
-    {
       "name": "employment-agreement-review-mikeoss",
       "source": "./",
       "description": "Reviews uploaded employment agreements from the perspective of the user’s represented party (employer or employee). Identifies material legal, commercial, operational, and drafting issues, then presents risk-rated findings and recommended changes in a concise table with clause references.",
