@@ -27,8 +27,15 @@ Carries ship and aircraft designations with IMO numbers and flag history.
 
 ## OFSI consolidated list — `ofsi`
 
-<https://ofsistorage.blob.core.windows.net/publishlive/2022format/ConList.csv> ·
+<https://github.com/Mattbusel/ofsi-conlist-compat/releases/latest/download/ConList.csv> ·
 OGL v3.0 · 5,135 designations · ~17 MB
+
+OFSI closed the Consolidated List on 28 January 2026 and its own download URL
+(`https://ofsistorage.blob.core.windows.net/publishlive/2022format/ConList.csv`)
+now answers `409 PublicAccessNotPermitted` on every request. The URL above is a
+daily rebuild of the same file from the FCDO UK Sanctions List: same 36 columns,
+same `Last Updated` preamble, OFSI `Group ID` kept wherever the UK list still
+carries it, asset-freeze designations only.
 
 HM Treasury's list of financial sanctions targets: everyone subject to a UK
 asset freeze, UK-implemented UN designations included. Narrower than the FCDO
@@ -36,8 +43,7 @@ list in what it covers, richer in asset-freeze detail, and it carries the UK
 Sanctions List reference in the `Other Information` field, which is what lets a
 hit be tied to the same designation across both lists.
 
-* **The endpoint 404s on `HEAD` and serves on `GET`.** A monitoring check that
-  uses `HEAD` will report the source dead when it is not.
+* The URL is a GitHub release asset: a `GET` follows one redirect to the file.
 * Preamble line `Last Updated,dd/mm/yyyy` before the header, as above.
 * `Name Non-Latin Script` — same trap, same handling.
 * Grouped by `Group ID`.
