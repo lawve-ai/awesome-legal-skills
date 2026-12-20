@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#table-of-contents"><img src="https://img.shields.io/badge/Skills-342-yellow.svg" alt="Browse" /></a>
+  <a href="#table-of-contents"><img src="https://img.shields.io/badge/Skills-341-yellow.svg" alt="Browse" /></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/Contributions-welcome-brightgreen.svg" alt="Contributions welcome" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/Access-Open--source-lightgrey.svg" alt="Access" /></a>
 </p>
@@ -534,7 +534,6 @@ The most recent skills are published first on [lawve.ai](https://lawve.ai); this
 - 🇫🇮 [hallinto-oikeus-aku-nikkola](<plugins/hallinto-oikeus-aku-nikkola>) (plugin) - Suomen hallinto-oikeus ja julkishallinto: hallintopäätöksen laatiminen ja tarkistus (hallintolaki 434/2003), muutoksenhaku — oikaisuvaatimus ja valitus (laki oikeudenkäynnistä hallintoasioissa 808/2019) — sekä asiakirjajulkisuus ja tieto...
 - 🇫🇮 [julkiset-hankinnat-aku-nikkola](<plugins/julkiset-hankinnat-aku-nikkola>) (plugin) - Julkiset hankinnat Suomessa (hankintalaki 1397/2016): hankinnan suunnittelu ja menettelyn valinta, tarjouspyyntö ja tarjous molemmista näkökulmista sekä hankintapäätös, hankintaoikaisu ja valitus markkinaoikeuteen.
 - 🇫🇮 [kaksikielisyys-aku-nikkola](<plugins/kaksikielisyys-aku-nikkola>) (plugin) - Suomi–ruotsi-kaksikielisyys juridisessa työssä: oikeuskielen kääntäminen ja vakiintunut termistö FI↔SV virallisista lähteistä (Finlexin rinnakkaistekstit, valtioneuvoston termipankki) sekä kielelliset oikeudet ja viranomaisen kielelliset...
-- 🇫🇷 [fiche-commentaire-arret-administratif-el-ouertani-faouzi](<skills/fiche-commentaire-arret-administratif-el-ouertani-faouzi>) - Expertise complète pour produire une fiche d'arrêt ou un commentaire de décision en droit administratif français (méthode Faouzi El Ouertani, 7 rubriques + plan binaire critique). Vérification systématique des décisions et textes cités v...
 
 ## Real Estate
 

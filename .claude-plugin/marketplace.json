@@ -3617,14 +3617,6 @@
       "strict": false
     },
     {
-      "name": "fiche-commentaire-arret-administratif-el-ouertani-faouzi",
-      "source": "./",
-      "description": "Expertise complète pour produire une fiche d'arrêt ou un commentaire de décision en droit administratif français (méthode Faouzi El Ouertani, 7 rubriques + plan binaire critique). Vérification systématique des décisions et textes cités via le MCP LibreJustice (https://librejustice.fr/mcp/) et les connecteurs Légifrance. Déclenché par « fiche d'arrêt », « commentaire d'arrêt », « commentaire de décision », « analyse de décision » en droit administratif.",
-      "category": "Public Law",
-      "skills": ["./skills/fiche-commentaire-arret-administratif-el-ouertani-faouzi"],
-      "strict": false
-    },
-    {
       "name": "hallinto-oikeus-aku-nikkola",
       "source": "./plugins/hallinto-oikeus-aku-nikkola",
       "description": "Suomen hallinto-oikeus ja julkishallinto: hallintopäätöksen laatiminen ja tarkistus (hallintolaki 434/2003), muutoksenhaku — oikaisuvaatimus ja valitus (laki oikeudenkäynnistä hallintoasioissa 808/2019) — sekä asiakirjajulkisuus ja tietopyynnöt (julkisuuslaki 621/1999).",
