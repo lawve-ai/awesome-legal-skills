@@ -1,0 +1,794 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oliverschmidtprietz/claude-skills/skills/tia/references/tia-result-schema.json",
+  "title": "tia result head (format 2.0)",
+  "description": "The data head of the one result file the skill writes (YAML front matter of the Markdown result, or the same data as JSON). Defined in references/result-format.md. Facts only. Dates are YYYY-MM-DD. Unknown fields are an error.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format_version",
+    "generated_by",
+    "mode",
+    "date"
+  ],
+  "properties": {
+    "format_version": {
+      "const": "2.0",
+      "description": "Format of this head."
+    },
+    "generated_by": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The skill that wrote it.",
+      "pattern": "\\S"
+    },
+    "mode": {
+      "enum": [
+        "question",
+        "assessment"
+      ],
+      "description": "question = one legal question, short answer, no result file needed; assessment = one transfer."
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of this result (YYYY-MM-DD)."
+    },
+    "web_research": {
+      "enum": [
+        "not_used",
+        "used_with_consent"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Version of this result."
+    },
+    "replaces": {
+      "type": "string",
+      "minLength": 1,
+      "description": "File name of the earlier result this one replaces.",
+      "pattern": "\\S"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "ready_for_decision",
+        "decided"
+      ]
+    },
+    "exporter": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Who sends the data.",
+      "pattern": "\\S"
+    },
+    "exporter_role": {
+      "enum": [
+        "controller",
+        "processor",
+        "unknown"
+      ],
+      "description": "Role of the exporter for this processing; unknown only in a draft with an open point."
+    },
+    "importer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Who receives the data.",
+      "pattern": "\\S"
+    },
+    "importer_role": {
+      "enum": [
+        "controller",
+        "processor",
+        "unknown"
+      ],
+      "description": "Role of the importer for this processing; unknown only in a draft with an open point."
+    },
+    "recipient_kind": {
+      "enum": [
+        "country",
+        "international_organisation"
+      ],
+      "description": "Default country. international_organisation only for a recipient that is no country (for example the European Patent Organisation): then no country field, the name goes in country_detail."
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 code of the importer's country, two capital letters (US, IN, BR). California goes in country_detail."
+    },
+    "country_detail": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Free text: region, city or the organisation's name.",
+      "pattern": "\\S"
+    },
+    "chapter_v_applies": {
+      "enum": [
+        "applies",
+        "does_not_apply",
+        "open"
+      ],
+      "description": "Whether this is a transfer under Chapter V (EDPB Guidelines 05/2021, three criteria)."
+    },
+    "importer_subject_to_gdpr": {
+      "enum": [
+        "subject",
+        "not_subject",
+        "unknown"
+      ],
+      "description": "Whether the importer is itself subject to the GDPR for this processing (Art. 3(2))."
+    },
+    "path": {
+      "enum": [
+        "no_transfer",
+        "adequacy",
+        "art46",
+        "art49",
+        "open"
+      ]
+    },
+    "mechanism": {
+      "enum": [
+        "adequacy",
+        "sccs",
+        "bcrs",
+        "ad_hoc",
+        "code_of_conduct",
+        "certification",
+        "art49",
+        "unknown"
+      ]
+    },
+    "adequacy_decision": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Id of the entry in references/adequacy.json (for example br, us, gb).",
+      "pattern": "\\S"
+    },
+    "recipient_in_scope": {
+      "enum": [
+        "in_scope",
+        "out_of_scope",
+        "unknown"
+      ],
+      "description": "Whether this recipient is inside the scope of the adequacy decision."
+    },
+    "dpf_status": {
+      "enum": [
+        "certified",
+        "not_certified",
+        "unknown"
+      ],
+      "description": "US only: whether the importer is certified under the EU-US Data Privacy Framework."
+    },
+    "scc_set": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The set of standard contractual clauses, for example 2021/914.",
+      "pattern": "\\S"
+    },
+    "scc_module": {
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        "unknown"
+      ],
+      "description": "Module of Decision 2021/914: 1 controller to controller, 2 controller to processor, 3 processor to processor, 4 processor to controller; unknown only in a draft with an open point."
+    },
+    "art49_letter": {
+      "enum": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "compelling",
+        "unknown"
+      ],
+      "description": "Art. 49(1) first subparagraph letter, or compelling (second subparagraph)."
+    },
+    "frequency": {
+      "enum": [
+        "occasional",
+        "ongoing",
+        "unknown"
+      ]
+    },
+    "access_in_clear": {
+      "enum": [
+        "in_clear",
+        "not_in_clear",
+        "unknown"
+      ],
+      "description": "Whether the importer works with the data in the clear (EDPB 01/2020 Annex 2 use cases 6 and 7)."
+    },
+    "onward_transfers": {
+      "enum": [
+        "planned",
+        "none",
+        "unknown"
+      ]
+    },
+    "law_practice_conclusion": {
+      "enum": [
+        "no_problem_found",
+        "no_reason_to_believe",
+        "measures_needed",
+        "no_measure_works",
+        "not_required",
+        "open"
+      ],
+      "description": "Outcome of the assessment of law and practice (EDPB 01/2020 paras 43.1 to 43.3, 49): no_problem_found = nothing impinges on the tool, it stands alone, no measures; no_reason_to_believe = problematic law, but not applied in practice, needs the detailed report (para. 43.3, footnote 54); measures_needed; no_measure_works; not_required = Module 4 pure return, Section III does not apply (only with sccs and module 4); open."
+    },
+    "measures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "in_place"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "in_place": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "recommendation": {
+      "enum": [
+        "proceed",
+        "proceed_with_conditions",
+        "redesign",
+        "do_not_transfer",
+        "not_applicable",
+        "open"
+      ]
+    },
+    "stops": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "description": "What must be done before the transfer starts."
+    },
+    "open_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "blocking"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "blocking": {
+            "type": "boolean"
+          },
+          "topic": {
+            "enum": [
+              "importer_subject_to_gdpr",
+              "other"
+            ],
+            "description": "importer_subject_to_gdpr marks the point that SCCs are used for an importer under the GDPR."
+          }
+        }
+      }
+    },
+    "departure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "point",
+        "name",
+        "reason",
+        "remaining_risk"
+      ],
+      "properties": {
+        "point": {
+          "enum": [
+            "importer_subject_to_gdpr",
+            "art49_ongoing"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Who takes responsibility for the departure.",
+          "pattern": "\\S"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "remaining_risk": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "decision": {
+      "enum": [
+        "proceed",
+        "proceed_with_conditions",
+        "redesign",
+        "do_not_transfer",
+        "not_applicable"
+      ]
+    },
+    "decided_by": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "decided_on": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "deviation_reason": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "When the result is to be looked at again."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "question"
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      },
+      "then": {
+        "properties": {
+          "version": {
+            "not": {}
+          },
+          "replaces": {
+            "not": {}
+          },
+          "status": {
+            "not": {}
+          },
+          "exporter": {
+            "not": {}
+          },
+          "exporter_role": {
+            "not": {}
+          },
+          "importer": {
+            "not": {}
+          },
+          "importer_role": {
+            "not": {}
+          },
+          "recipient_kind": {
+            "not": {}
+          },
+          "country": {
+            "not": {}
+          },
+          "country_detail": {
+            "not": {}
+          },
+          "chapter_v_applies": {
+            "not": {}
+          },
+          "importer_subject_to_gdpr": {
+            "not": {}
+          },
+          "path": {
+            "not": {}
+          },
+          "mechanism": {
+            "not": {}
+          },
+          "adequacy_decision": {
+            "not": {}
+          },
+          "recipient_in_scope": {
+            "not": {}
+          },
+          "dpf_status": {
+            "not": {}
+          },
+          "scc_set": {
+            "not": {}
+          },
+          "scc_module": {
+            "not": {}
+          },
+          "art49_letter": {
+            "not": {}
+          },
+          "frequency": {
+            "not": {}
+          },
+          "access_in_clear": {
+            "not": {}
+          },
+          "onward_transfers": {
+            "not": {}
+          },
+          "law_practice_conclusion": {
+            "not": {}
+          },
+          "measures": {
+            "not": {}
+          },
+          "recommendation": {
+            "not": {}
+          },
+          "stops": {
+            "not": {}
+          },
+          "open_points": {
+            "not": {}
+          },
+          "departure": {
+            "not": {}
+          },
+          "decision": {
+            "not": {}
+          },
+          "decided_by": {
+            "not": {}
+          },
+          "decided_on": {
+            "not": {}
+          },
+          "deviation_reason": {
+            "not": {}
+          },
+          "review_date": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "assessment"
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      },
+      "then": {
+        "required": [
+          "version",
+          "status",
+          "exporter",
+          "exporter_role",
+          "importer",
+          "importer_role",
+          "chapter_v_applies",
+          "path",
+          "recommendation",
+          "stops",
+          "open_points"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "assessment"
+          },
+          "recipient_kind": {
+            "const": "international_organisation"
+          }
+        },
+        "required": [
+          "mode",
+          "recipient_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "country": {
+            "not": {}
+          }
+        },
+        "required": [
+          "country_detail"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "assessment"
+          }
+        },
+        "required": [
+          "mode"
+        ],
+        "not": {
+          "properties": {
+            "recipient_kind": {
+              "const": "international_organisation"
+            }
+          },
+          "required": [
+            "recipient_kind"
+          ]
+        }
+      },
+      "then": {
+        "required": [
+          "country"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "path": {
+            "const": "no_transfer"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "then": {
+        "properties": {
+          "mechanism": {
+            "not": {}
+          },
+          "adequacy_decision": {
+            "not": {}
+          },
+          "recipient_in_scope": {
+            "not": {}
+          },
+          "scc_set": {
+            "not": {}
+          },
+          "scc_module": {
+            "not": {}
+          },
+          "art49_letter": {
+            "not": {}
+          },
+          "frequency": {
+            "not": {}
+          },
+          "law_practice_conclusion": {
+            "not": {}
+          },
+          "measures": {
+            "not": {}
+          },
+          "access_in_clear": {
+            "not": {}
+          },
+          "onward_transfers": {
+            "not": {}
+          },
+          "importer_subject_to_gdpr": {
+            "not": {}
+          },
+          "dpf_status": {
+            "not": {}
+          },
+          "departure": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "path": {
+            "const": "adequacy"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "then": {
+        "required": [
+          "mechanism",
+          "adequacy_decision",
+          "recipient_in_scope"
+        ],
+        "properties": {
+          "mechanism": {
+            "const": "adequacy"
+          },
+          "scc_set": {
+            "not": {}
+          },
+          "scc_module": {
+            "not": {}
+          },
+          "art49_letter": {
+            "not": {}
+          },
+          "frequency": {
+            "not": {}
+          },
+          "law_practice_conclusion": {
+            "not": {}
+          },
+          "measures": {
+            "not": {}
+          },
+          "access_in_clear": {
+            "not": {}
+          },
+          "onward_transfers": {
+            "not": {}
+          },
+          "departure": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "path": {
+            "const": "art46"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "then": {
+        "required": [
+          "mechanism",
+          "importer_subject_to_gdpr",
+          "law_practice_conclusion",
+          "measures",
+          "access_in_clear",
+          "onward_transfers"
+        ],
+        "properties": {
+          "mechanism": {
+            "enum": [
+              "sccs",
+              "bcrs",
+              "ad_hoc",
+              "code_of_conduct",
+              "certification",
+              "unknown"
+            ]
+          },
+          "adequacy_decision": {
+            "not": {}
+          },
+          "recipient_in_scope": {
+            "not": {}
+          },
+          "art49_letter": {
+            "not": {}
+          },
+          "frequency": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "path": {
+            "const": "art49"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "then": {
+        "required": [
+          "mechanism",
+          "art49_letter",
+          "frequency"
+        ],
+        "properties": {
+          "mechanism": {
+            "const": "art49"
+          },
+          "adequacy_decision": {
+            "not": {}
+          },
+          "recipient_in_scope": {
+            "not": {}
+          },
+          "scc_set": {
+            "not": {}
+          },
+          "scc_module": {
+            "not": {}
+          },
+          "law_practice_conclusion": {
+            "not": {}
+          },
+          "measures": {
+            "not": {}
+          },
+          "access_in_clear": {
+            "not": {}
+          },
+          "onward_transfers": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mechanism": {
+            "const": "sccs"
+          }
+        },
+        "required": [
+          "mechanism"
+        ]
+      },
+      "then": {
+        "required": [
+          "scc_set",
+          "scc_module"
+        ]
+      },
+      "else": {
+        "properties": {
+          "scc_set": {
+            "not": {}
+          },
+          "scc_module": {
+            "not": {}
+          }
+        }
+      }
+    }
+  ]
+}

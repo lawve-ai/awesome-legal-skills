@@ -1,6 +1,17 @@
 # Custom DPIA Report — Population Guide
 
-How to populate `dpia-custom-template-v1.docx` with assessment data. Uses the OOXML editing workflow from the docx skill: unpack → Python scripts with Document library → repack.
+How to populate `dpia-custom-template-v1.docx` with assessment data. The Markdown result is the source: take every value from it (`result-format.md`). The words "approved" and "rejected" are not used for the skill's output; the template's column is "Reviewed / decided by" and its recommendation options are the four recommendation words; fill them with what the field means and do not add a legal approval. The cells still labelled "Verdict" take the recommendation. Uses the OOXML editing workflow from the docx skill: unpack → Python scripts with Document library → repack.
+
+## Contents
+- Setup
+- Template Structure
+- Table Index
+- Operation Types
+- Table-by-Table Instructions
+- Narrative Placeholders
+- Header/Footer Replacement
+- OOXML Code Patterns
+- Data Source Mapping
 
 ## Setup
 
@@ -74,19 +85,20 @@ Add Risk ID text to heat map cells at the correct L×S coordinates. The heat map
 | Version | Document version |
 | Date | Assessment date |
 | Classification | Keep CONFIDENTIAL or adjust |
-| Status | DRAFT → FINAL when approved |
+| Status | DRAFT → READY FOR DECISION → DECIDED (the three states of the result; DECIDED only when the controller has decided) |
 
 ### T2 — Document Control
-Clone data row for each version entry. Columns: Version | Date | Author | Changes | Approved By.
+Clone data row for each version entry. Columns: Version | Date | Author | Changes | Reviewed / decided by (fill with who reviewed or decided that version). Name in "Changes" what the version replaces.
 
 ### T3 — Recommendation Verdict (Section 1.3)
-Fill "Verdict" cell with one of: `APPROVED` / `CONDITIONALLY APPROVED` / `CONSULT SA` / `REJECTED`. Apply shading:
-- APPROVED → `E8F5E9` (green)
-- CONDITIONALLY APPROVED → `FFF8E1` (yellow)
-- CONSULT SA → `FFF3E0` (orange)
-- REJECTED → `FFEBEE` (red)
+Fill the "Verdict" cell (the template's label) with the **recommendation** of the result, one of: `Proceed` / `Proceed with conditions` / `Consult the authority before starting` / `Redesign or abandon`. Apply shading:
+- Proceed → `E8F5E9` (green)
+- Proceed with conditions → `FFF8E1` (yellow)
+- Consult the authority before starting → `FFF3E0` (orange)
+- Redesign or abandon → `FFEBEE` (red)
 
-Fill "Justification" cell with summary text.
+Fill the "Justification" cell with the summary text, naming the stops. Add the sentence "This is a recommendation; the decision is the controller's."
+
 
 ### T4 — Art. 35(3) Triggers
 Three fixed rows. For each trigger:
@@ -95,16 +107,16 @@ Three fixed rows. For each trigger:
 
 ### T5 — Nine Criteria
 Nine fixed rows. For each criterion:
-- "Met?" column: `Yes` / `No` / `Partially`
-- "Reasoning" column: analysis text
+- "Met?" column: `Met` / `Not met` / `Unknown`
+- "Reasoning" column (the template's header): the fact it rests on and the source; do not write thinking text
 
 Also replace `Criteria met: ____ / 9` paragraph below table.
 
 ### T6 — Jurisdictional Scope
-Add one row per relevant jurisdiction. Columns: Jurisdiction | Why Relevant | Blacklist Checked | Match? | Entry Reference.
+Add one row per relevant state. Columns: Jurisdiction | Why Relevant | Blacklist Checked (the template's header: the national list checked, with version) | Match? | Entry Reference. Add "list of the competent (lead) authority" or "precaution only" to the "Why Relevant" cell. A state without a country file: "not reproduced here". Do not enter an exemption list (Art. 35(5)).
 
 ### T7 — Controller Information
-Three fixed rows. Fill "Details" column: controller name, DPO contact, EU representative.
+Three fixed rows. Fill "Details" column: controller name, DPO contact (or "no officer designated"), EU representative. Clone rows below for: joint controllers and their agreed responsibilities (Art. 26); what the processor delivers for the assessment (Art. 28(3)(f)); approved codes of conduct taken into account (Art. 35(8)).
 
 ### T8 — Legal Basis per Purpose
 Add one row per processing purpose. Columns: Purpose | Art. 6 Basis | Justification.
@@ -162,17 +174,17 @@ Four fixed rows (Very High, High, Medium, Low — pre-shaded). Fill:
 ### T17 — Residual Heat Map (Section 7.2)
 Same as T14 but with residual risk positions. Same grid structure.
 
-### T18 — Overall Position Verdict (Section 7.3)
-Same as T3. Fill verdict + justification, apply verdict-color shading.
+### T18 — Overall Position (Section 7.3)
+Same as T3: recommendation and justification, with the shading of the recommendation. Put the residual risk assessment in words (does a high risk remain once the measures are taken into account; the measures it rests on and what each changes; measures not yet in place as conditions before the start) into the Section 7.4 narrative.
 
-### T19 — DPO Opinion (Section 9)
-Five fixed rows. Fill "Details" column: DPO name, recommendation, concerns, controller response, divergence.
+### T19 — DPO Advice (Section 9)
+Five fixed rows. Fill "Details" column: DPO name (or "no officer designated"), the advice with its date (in favour / with conditions / against, whole or part, and which part), concerns, what the controller decided on the advice, and the reason and the decider if the controller goes ahead against it. No veto, no automatism.
 
 ### T20 — Review and Monitoring (Section 11)
-Three fixed rows. Fill "Details" column: next review date, review cycle, review owner.
+Three fixed rows. Fill "Details" column: proposed review date (twelve months is a proposal; write "internal standard, not a legal deadline"), review occasions (change of the risk, new technology, incident, change of law: duties under Art. 35(11)), review owner.
 
-### T21 — Approval and Sign-Off (Section 12)
-Five fixed rows (DPIA Author, DPO, Processing Owner, IT Security, Senior Management). Fill "Name" and "Date" columns. "Signature" column left blank for wet/digital signature.
+### T21 — Decision and Sign-Off (Section 12)
+Write the decision record first (decision of the controller, who, when, reason for any deviation). Then five fixed rows (DPIA Author, DPO, Processing Owner, IT Security, Senior Management). Fill "Name" and "Date" columns. "Signature" column left blank for wet/digital signature.
 
 ## Narrative Placeholders
 
@@ -201,7 +213,7 @@ These `[bracketed text]` paragraphs should be replaced with assessment content:
 | 6.4 | [Detailed description of legal/contractual measures] | Mitigation phase |
 | 7.4 | [Detailed justification...] | Residual risk assessment |
 | 8 | [Decision: Prior consultation required?...] | Art. 36 check |
-| 10 | [Decision: Consultation conducted?...] | Data subject consultation |
+| 10 | [Views of data subjects sought? From whom, result, or the reason they were not sought; reasons where the decision differs] | Art. 35(9) |
 | 11 | [Material change in processing...] | Review setup |
 | A–D | [Annex placeholders] | Supporting documentation |
 
@@ -298,8 +310,8 @@ for para in doc.get_nodes("//w:p"):
 | Mitigation measures | T15, Section 6 narratives |
 | Residual risk assessment | T16, T17, T18, Section 7.4 narrative |
 | Art. 36 check | Section 8 narrative |
-| DPO consultation | T19, Section 1.4 narrative |
+| DPO advice (asked early) | T19, Section 1.4 narrative |
 | Data subject views | Section 10 narrative |
 | Review setup | T20 |
-| Final approval | T3, T18, T21, T1 (status), T2 |
+| Decision record | T3, T18, T21, T1 (status), T2 |
 | Executive summary | Section 1 narratives |

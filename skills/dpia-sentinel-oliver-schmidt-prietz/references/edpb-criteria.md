@@ -4,13 +4,22 @@ Central EU-level guidance. EDPB Endorsement 1/2018 confirms WP29 documents remai
 
 Source: Guidelines on Data Protection Impact Assessment (DPIA) and determining whether processing is "likely to result in a high risk" for the purposes of Regulation 2016/679, WP 248 rev.01 (adopted 4 April 2017, revised 4 October 2017).
 
-Official references: EC Newsroom doc_id=47711, mirrored by UOOU, Datatilsynet, and multiple SAs.
+Official references: EC Newsroom doc_id=47711, mirrored by UOOU, Datatilsynet, and multiple SAs. The criteria text below was compared with WP 248 rev.01 on 2026-12-20; the examples after each criterion are this skill's own illustrations unless a pinpoint is given.
+
+## Contents
+- Art. 35(3): the three cases
+- The nine criteria
+- Two-criteria rule
+- Annex 2 of WP 248 (the four headings)
+- Several states (how to use the national lists)
 
 ---
 
-## Art. 35(3) — Mandatory DPIA Triggers (check first)
+## Art. 35(3) — The three cases (check first)
 
-These three cases always require a DPIA. No criteria analysis needed.
+If one of these three cases applies, an assessment is required. No criteria
+analysis and no balancing is needed. The one exception is Art. 35(10) (a law
+with its own general impact assessment; see `threshold-steps.md` step 3).
 
 **(a) Systematic and extensive evaluation of personal aspects** based on automated processing, including profiling, on which decisions are based that produce legal effects or similarly significantly affect the natural person.
 - Credit scoring, e-recruiting, algorithmic insurance pricing, automated loan decisions, AML risk profiling, recidivism prediction.
@@ -38,11 +47,28 @@ Profiling and predicting aspects concerning data subjects: work performance, eco
 Indicators: credit scoring agencies, behavioral marketing profiles, employee performance scoring, insurance risk profiling, tenant screening, customer churn prediction, fraud propensity scoring, AI personality/sentiment assessment (e.g., voice analysis in call centers).
 
 ### 2. Automated Decision-Making with Legal or Similarly Significant Effect
-Aligns with Art. 22 GDPR. Decisions made purely or predominantly by machines that impact legal status or have comparable effects.
+WP 248 ties this criterion to Art. 35(3)(a): processing that aims at taking decisions producing "legal effects concerning the natural person" or which "similarly significantly affects the natural person". It is related to, but not the same as, Art. 22. Art. 22(1) covers a decision "based solely on automated processing", not a "mostly" automated one. A score handed to a third party can fall under Art. 22 where that party "draws strongly" on it (CJEU, 7 December 2023, C-634/21, para. 73).
+
+Art. 22(2) to (4) (EUR-Lex, ELI 2016/679, read 2026-12-20): paragraph 1 does
+not apply if the decision "(a) is necessary for entering into, or performance
+of, a contract between the data subject and a data controller; (b) is
+authorised by Union or Member State law to which the controller is subject and
+which also lays down suitable measures to safeguard the data subject's rights
+and freedoms and legitimate interests; or (c) is based on the data subject's
+explicit consent" (para. 2). In the cases of points (a) and (c) the controller
+"shall implement suitable measures to safeguard the data subject's rights and
+freedoms and legitimate interests, at least the right to obtain human
+intervention on the part of the controller, to express his or her point of view
+and to contest the decision" (para. 3). Such decisions "shall not be based on
+special categories of personal data referred to in Article 9(1), unless point
+(a) or (g) of Article 9(2) applies and suitable measures to safeguard the data
+subject's rights and freedoms and legitimate interests are in place" (para. 4).
+Whether an exception applies in the case is not decided here: ask, or write
+"not checked".
 
 Indicators: automatic refusal of online credit applications, algorithmic denial of insurance, content moderation bans with significant consequences, automated border control decisions, dynamic pricing excluding individuals from essential goods.
 
-Key nuance: A system that "recommends" but requires human approval may not meet this criterion — but only if the human genuinely exercises independent judgment. Rubber-stamping counts as automated.
+Key nuance: a human in the loop does not remove this criterion or Art. 35(3)(a). WP 251 rev.01 (section VI, p. 29, read 2026-12-20): "Article 35(3)(a) refers to evaluations including profiling and decisions that are 'based' on automated processing, rather than 'solely' automated processing. We take this to mean that Article 35(3) (a) will apply in the case of decision-making including profiling with legal or similarly significant effects that is not wholly automated, as well as solely automated decision-making defined in Article 22(1)." So test a systematic and extensive evaluation and its consequential decisions even where a person approves them. Art. 22 ("solely" automated) is a separate test: ask for the facts on the person's real discretion and actual reliance on the system, and whether an exception and safeguards apply. How much human involvement takes a decision out of Art. 22 is not settled here: write "not checked" and name the EDPB.
 
 ### 3. Systematic Monitoring
 Processing used to observe, monitor, or control data subjects. "Systematic" means pre-arranged, organized, methodical, as part of a plan.
@@ -52,11 +78,28 @@ Indicators: CCTV (public or workplace), employee email/internet monitoring, DLP 
 Data subjects may not be aware of the collection or its extent — this amplifies risk.
 
 ### 4. Sensitive Data or Data of a Highly Personal Nature
-Art. 9 special categories: racial/ethnic origin, political opinions, religious/philosophical beliefs, trade union membership, genetic data, biometric data for unique identification, health data, sex life/sexual orientation.
+Art. 9 special categories: racial/ethnic origin, political opinions, religious/philosophical beliefs, trade union membership, genetic data, biometric data processed for the purpose of uniquely identifying a natural person (not every biometric data), health data, sex life/sexual orientation.
 
-Art. 10: criminal convictions and offences.
+Art. 10: criminal convictions and offences. These are **not** Art. 9 data; WP 248 names them next to Art. 9 data under this criterion.
 
-Beyond Art. 9/10 — "highly personal" data: financial data (accounts, salary, debts, spending), location data (especially continuous or high-precision), private communications (emails, messages, calls), browsing/search history, data subject to professional secrecy (legal, medical, tax), household activity data (smart home), data from which special categories can be inferred (pharmacy purchases → health; app usage → orientation).
+Beyond Art. 9/10 — data of a highly personal nature. WP 248 rev.01 (pp. 9-10,
+read 2026-12-20): "Beyond these provisions of the GDPR, some categories of data
+can be considered as increasing the possible risk to the rights and freedoms of
+individuals. These personal data are considered as sensitive (as this term is
+commonly understood) because they are linked to household and private
+activities (such as electronic communications whose confidentiality should be
+protected), or because they impact the exercise of a fundamental right (such as
+location data whose collection questions the freedom of movement) or because
+their violation clearly involves serious impacts in the data subject's daily
+life (such as financial data that might be used for payment fraud). In this
+regard, whether the data has already been made publicly available by the data
+subject or by third parties may be relevant." The criterion "may also include
+data such as personal documents, emails, diaries, notes from e-readers equipped
+with note-taking features, and very personal information contained in
+life-logging applications". So location data count where their collection
+"questions the freedom of movement"; WP 248 does not say that every location
+data is highly personal. Say which of the three reasons applies and on which
+fact; if the facts do not show one, write "unknown", not "met".
 
 ### 5. Data Processed on a Large Scale
 No fixed numerical threshold. Four assessment factors:
@@ -71,18 +114,32 @@ No fixed numerical threshold. Four assessment factors:
 EDPB examples: hospital patient data = large scale. Individual physician = not large scale. Search engine queries = large scale. Small law firm clients = not large scale.
 
 ### 6. Matching or Combining Datasets
-Data from two or more processing operations performed for different purposes and/or by different controllers.
+Data from two or more processing operations performed for different purposes and/or by different controllers, "in a way that would exceed the reasonable expectations of the data subject" (WP 248).
 
 Indicators: data enrichment from third-party sources, cross-service data combination within platform ecosystems, post-merger data integration, open data + personal data for profiling, AI training data from multiple sources, smart city platforms combining CCTV + transport + mobile data.
 
 Core risk: function creep — data collected for one purpose repurposed when combined, undermining purpose limitation (Art. 5(1)(b)).
 
 ### 7. Data Concerning Vulnerable Data Subjects
-Vulnerability from power imbalance making it difficult to consent freely or oppose processing.
+WP 248 rev.01 (p. 10, read 2026-12-20): this is a criterion "because of the
+increased power imbalance between the data subjects and the data controller,
+meaning the individuals may be unable to easily consent to, or oppose, the
+processing of their data, or exercise their rights". Vulnerable data subjects
+"may include children (they can be considered as not able to knowingly and
+thoughtfully oppose or consent to the processing of their data), employees,
+more vulnerable segments of the population requiring special protection
+(mentally ill persons, asylum seekers, or the elderly, patients, etc.), and in
+any case where an imbalance in the relationship between the position of the
+data subject and the controller can be identified."
 
-Categories: children (under 18, limited capacity), employees (economic dependence), elderly (reduced digital literacy/cognitive capacity), patients/disabled persons (health dependency), asylum seekers/refugees (legal vulnerability), persons with mental health conditions.
-
-Where vulnerability exists, "consent" as legal basis is generally unreliable. Consider alternative bases and stronger safeguards.
+- WP 248 names **employees**: count this criterion whenever staff are the data subjects.
+- WP 248 does **not** name job applicants. Whether they count rests on its last
+  words, "any case where an imbalance ... can be identified": name the fact
+  that shows the imbalance (for example that the controller alone decides on
+  the application) and write "met" on that fact; if no such fact is given,
+  write "unknown". Never write that WP 248 names applicants.
+- Where vulnerability exists, "consent" as legal basis is generally unreliable
+  (the skill's own reading): consider other bases and stronger safeguards.
 
 ### 8. Innovative Use or Application of New Technological or Organizational Solutions
 Novel technology or existing technology in novel application where personal/social consequences are not yet fully understood.
@@ -102,95 +159,88 @@ This is about the **effect** on the data subject's ability to act, not mere data
 
 ## Two-Criteria Rule — Application
 
-**2+ criteria met:** Strong presumption DPIA is required. Controller should conduct one unless they provide exceptionally well-documented justification that processing does NOT result in high risk despite multiple criteria. Justification must be retained (accountability, Art. 5(2)).
+Source: WP 248 rev.01, section III.B.a and b (pp. 11-12, read 2026-12-20).
 
-**Exactly 1 criterion:** DPIA recommended but not presumptively required. Assess: how strongly does it apply? Severity of potential impact? National blacklist match? Would a reasonable SA expect a DPIA?
+**Two or more criteria met:** "In most cases" an assessment is required. The
+controller may still conclude "not required", but then "should justify and
+document the reasons for not carrying out a DPIA, and include/record the views
+of the data protection officer". Write the reason in the result (`no_reason`);
+the check program reports an error without it.
 
-**0 criteria:** DPIA likely not required. Still check national blacklists and document the analysis.
+**One criterion met:** WP 248 says an assessment can still be required "in some
+cases". Weigh how strongly the criterion applies, how serious the possible
+harm is, and whether an entry of the list of the competent authority matches.
 
-**Best practice:** When in doubt, conduct the DPIA. Cost of an unnecessary DPIA is low. Cost of a missing one: up to €10M or 2% global turnover (Art. 83(4)(a)).
+**No criterion met:** an assessment is probably not required. Still check the
+list of the competent authority and write down the analysis.
 
----
-
-## Annex 2 of WP 248 — Criteria for an Acceptable DPIA
-
-The EDPB established minimum requirements that any DPIA methodology must meet:
-
-1. Systematic description of processing (purposes, legal basis, necessity, proportionality)
-2. Assessment of necessity and proportionality in relation to the purposes
-3. Assessment of risks to rights and freedoms of data subjects
-4. Measures to address risks (safeguards, security measures, mechanisms for compliance)
-5. Documentation of the above
-6. Monitoring and review
-
-These map directly to Art. 35(7)(a)–(d) plus accountability requirements.
+**Best practice:** when in doubt, carry out the assessment. A missing one can
+cost, under Art. 83(4)(a) (read 2026-12-20), administrative fines "up to
+10 000 000 EUR, or in the case of an undertaking, up to 2 % of the total
+worldwide annual turnover of the preceding financial year, whichever is
+higher".
 
 ---
 
-## Multi-Jurisdictional DPIA Analysis
+## Annex 2 of WP 248 — Criteria for an acceptable DPIA
 
-When a controller operates across multiple EU/EEA Member States, the DPIA threshold assessment and the substantive risk analysis must account for all relevant jurisdictions. This is one of the most complex practical aspects of DPIA compliance.
+WP 248 rev.01, Annex 2, p. 22 (read 2026-12-20). The Working Party proposes
+these criteria to assess whether a DPIA, or a methodology to carry one out, is
+sufficiently comprehensive. Four headings:
 
-### Which national blacklists apply?
+1. "a systematic description of the processing is provided (Article 35(7)(a))":
+   nature, scope, context and purposes; personal data, recipients and storage
+   period; a functional description; the assets; compliance with approved codes
+   of conduct (Article 35(8)).
+2. "necessity and proportionality are assessed (Article 35(7)(b))": the measures
+   envisaged to comply with the Regulation, taking into account "measures
+   contributing to the proportionality and the necessity of the processing"
+   (purposes, lawfulness under Article 6, data minimisation, limited storage)
+   and "measures contributing to the rights of the data subjects" (information;
+   access and portability; rectification and erasure; objection and
+   restriction; processors; international transfers; prior consultation). The
+   full list with pinpoints is in `full-assessment.md` section 2.
+3. "risks to the rights and freedoms of data subjects are managed (Article
+   35(7)(c))": origin, nature, particularity and severity; risk sources;
+   impacts; threats; likelihood and severity; measures to treat the risks.
+4. "interested parties are involved": "the advice of the DPO is sought (Article
+   35(2))" and "the views of data subjects or their representatives are sought,
+   where appropriate (Article 35(9))".
 
-The DPIA obligation under Art. 35(1) is triggered by the nature of the processing, not by the controller's location. National Art. 35(4) blacklists further specify this obligation for their territory. The key question is: **which territories are relevant?**
+These map to Art. 35(7)(a) to (d) and Art. 35(2), (8), (9).
 
-**Rule: Check the blacklist of every jurisdiction where:**
-1. The controller has an establishment that is involved in the processing (not just the main establishment)
-2. Data subjects are located
-3. The processing takes place (e.g., servers, edge devices, surveillance cameras)
+---
 
-**The one-stop-shop does NOT limit the DPIA obligation.** Art. 56 GDPR's one-stop-shop mechanism determines which SA is the Lead SA for cross-border enforcement. It does NOT determine which Art. 35(4) lists apply. A controller with its main establishment in Ireland (Lead SA: DPC) that processes employee data in Germany must still check the DSK blacklist for the German processing — the DPC blacklist alone is insufficient.
+## Several states: how to use the national lists
 
-### Decision framework for multi-jurisdictional threshold assessment
+The earlier rules of this file on several states ("check every list where
+servers or data subjects are", "the strictest list wins", "the one-stop-shop does
+not limit which lists apply", "consult the lead authority in every case") had no
+official source and are withdrawn. What the official texts say:
 
-```
-Step 1: Identify all relevant jurisdictions
-  → Main establishment (Lead SA jurisdiction)
-  → Other establishments involved in the processing
-  → Locations of data subjects
-  → Locations where processing physically occurs
+- Each authority makes its own list (Art. 35(4)) and is competent on its own
+  territory (Art. 55(1)); the authority of the main or single establishment is
+  lead authority for cross-border processing (Art. 56(1)); Art. 55(2) applies
+  to public-task bases and excludes Art. 56 there.
+- No official text read says which Member State's list governs when one
+  processing touches several states, or that the strictest list wins.
 
-Step 2: Run Art. 35(3) mandatory trigger check (universal — applies regardless of jurisdiction)
+So, for threshold step 5 (`threshold-steps.md`): check **first** the list of the
+competent (lead) authority and put the result in `national_list_match`; say plainly
+that no official text read settles which list governs; show **apart**, marked as a
+precaution, a stricter list of another state concerned where a country file
+exists; for a state without a file write "not reproduced here" and name the
+authority. The user decides on the precaution, and the result records the
+choice and the reason.
 
-Step 3: Run EDPB 9-criteria analysis (universal)
+In the result, a short table helps: state, why it is concerned (establishment,
+data subjects), list checked (version, date), entry, match or no match, and
+whether it is "list of the competent (lead) authority" or "precaution".
 
-Step 4: Check Art. 35(4) blacklist for EACH relevant jurisdiction
-  → A blacklist match in ANY jurisdiction = DPIA required for that processing
-
-Step 5: Check Art. 35(5) whitelists ONLY for jurisdictions where they exist
-  → A whitelist exemption only applies within that jurisdiction
-  → A blacklist match in another jurisdiction OVERRIDES the whitelist exemption
-  → The processing must match the whitelist entry precisely in ALL conditions
-
-Step 6: Consolidate result
-  → If DPIA is triggered by ANY jurisdiction: one DPIA covering all jurisdictions
-  → The DPIA should document which jurisdictional lists were checked and the outcome for each
-```
-
-### Conflicting outcomes across jurisdictions
-
-It is common for the same processing activity to produce different results across jurisdictions:
-
-| Scenario | Example | Resolution |
-|----------|---------|------------|
-| **Blacklisted in one, silent in another** | Biometric access control: blacklisted in Germany (DSK #7), not specifically listed in Ireland | DPIA required — the blacklist in any relevant jurisdiction triggers it |
-| **Blacklisted in one, whitelisted in another** | Badge-based access control: blacklisted in Belgium (APD #1 — low biometric threshold), whitelisted in France (CNIL — non-biometric badge/keycard exempt) | Depends on whether the system uses biometrics. If yes: Belgian blacklist applies, French whitelist is irrelevant. If no biometrics: French whitelist may apply for France, but check Belgian list carefully (APD Entry 1 is biometrics-specific) |
-| **Different risk emphasis across jurisdictions** | Employee email monitoring: DSK emphasizes DLP systems, UODO emphasizes working time monitoring, CNIL emphasizes systematic surveillance | DPIA should address ALL jurisdictional risk perspectives — the risk assessment section should note which jurisdiction's concerns are being addressed |
-| **Processing exempt everywhere** | Standard payroll: whitelisted in France, Austria, Czech Republic, Spain | If whitelisted in all relevant jurisdictions AND no blacklist match anywhere AND fewer than 2 EDPB criteria met: DPIA not required. Document the multi-jurisdictional whitelist analysis |
-
-### Documentation requirements for multi-jurisdictional DPIAs
-
-The DPIA report (Section 2: Threshold Assessment) should include:
-
-1. **Jurisdictional scope table**: List each relevant jurisdiction, why it's relevant, and the blacklist/whitelist check result
-2. **Per-jurisdiction blacklist analysis**: For each applicable national list, state whether the processing matches an entry and cite the specific entry
-3. **Conflict resolution**: Where outcomes differ across jurisdictions, explain the resolution and which jurisdiction's stricter standard is applied
-4. **Consolidated conclusion**: One clear statement on whether a DPIA is required, incorporating all jurisdictional inputs
-
-### Art. 36 prior consultation in multi-jurisdictional context
-
-If the DPIA concludes that residual risk remains high and Art. 36 consultation is required:
-- **Controller with EU establishment:** Consult the **Lead SA** under the one-stop-shop mechanism (Art. 56). The Lead SA coordinates with Concerned SAs.
-- **Controller without EU establishment:** One-stop-shop does NOT apply. Must consult **each SA** in jurisdictions where data subjects are affected. Track submissions individually.
-- The Art. 36 consultation package should reference the multi-jurisdictional threshold analysis and explain which jurisdictions' blacklist entries triggered the DPIA.
+For Art. 36 with several states: Art. 56(6) makes the lead authority "the sole
+interlocutor of the controller or processor for the cross-border processing";
+EDPB Guidelines 8/2022 para. 21 (read 2026-12-20) names "consulting for a risky
+processing activity" among the duties for which the lead authority matters. So
+for cross-border processing with a lead authority, consult it; for local
+processing or Art. 55(2) cases, the local authority (`consultation-art36.md`
+section 1). Let the user confirm with the authority.

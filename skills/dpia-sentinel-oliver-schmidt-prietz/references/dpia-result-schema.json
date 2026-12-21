@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oliverschmidtprietz/claude-skills/skills/dpia-sentinel/references/dpia-result-schema.json",
+  "title": "dpia-sentinel result head (format 2.0)",
+  "description": "The data head of the one result file the skill writes (YAML front matter of the Markdown result, or the same data as JSON). Defined in references/result-format.md. Facts only: scores and risk tables stay in the document body. Unknown fields are an error.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format_version", "generated_by", "mode", "date"],
+  "properties": {
+    "format_version": {"const": "2.0", "description": "Format version of this head."},
+    "generated_by": {"type": "string", "minLength": 1, "description": "The skill that wrote the result, e.g. 'dpia-sentinel'."},
+    "mode": {"enum": ["question", "threshold", "full"]},
+    "date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date of this result (YYYY-MM-DD)."},
+    "organisation": {"type": "string", "minLength": 1},
+    "processing": {"type": "string", "minLength": 1, "description": "Short name of the processing activity."},
+    "version": {"type": "integer", "minimum": 1, "description": "Version number of this result, starting at 1."},
+    "replaces": {"type": "string", "description": "Name and date of the earlier result or document this one replaces; empty if none."},
+    "status": {"enum": ["draft", "ready_for_decision", "decided"]},
+    "body_type": {"enum": ["non_public", "public"]},
+    "countries": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[A-Z]{2}$"}
+    },
+    "assessment_required": {"enum": ["required", "not_required", "open"]},
+    "art35_3_case": {"enum": ["applies", "does_not_apply", "open"]},
+    "national_list_match": {"enum": ["match", "no_match", "open", "not_checked"]},
+    "criteria_met": {
+      "type": "array", "uniqueItems": true,
+      "items": {"enum": ["evaluation_scoring", "automated_decision", "systematic_monitoring",
+                         "sensitive_data", "large_scale", "dataset_matching",
+                         "vulnerable_subjects", "innovative_tech", "rights_restriction"]}
+    },
+    "art35_10_exception": {"const": "applies", "description": "Optional. Set only when the exception of Art. 35(10) is relied on, which needs all five conditions shown: the basis is Art. 6(1)(c) or (e); a Union or Member State law is the legal basis; that law regulates this specific processing; an impact assessment was made when it was adopted; the Member State has not required a new one. It always needs a written no_reason. With the reason, 'not_required' next to an Art. 35(3) case or a list match is a warning, not an error."},
+    "no_reason": {"type": "string", "description": "Written reason for 'not required' when two or more criteria are met. Always needed when the Art. 35(10) exception is relied on (it then names the law, its provision and the assessment made when it was adopted)."},
+    "high_risk_remains": {"enum": ["remains", "does_not_remain", "open"]},
+    "measures_not_in_place": {"type": "integer", "minimum": 0, "description": "Number of measures the residual risk assessment relies on that are not yet in place, including measures the skill itself proposes as conditions; 0 if it relies on none. Equals the number of conditions in the text."},
+    "officer_advice": {"enum": ["none_designated", "not_asked", "in_favour", "with_conditions", "against_whole", "against_part"]},
+    "officer_advice_date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "officer_advice_followed": {"enum": ["followed", "not_followed", "not_applicable"]},
+    "recommendation": {"enum": ["proceed", "proceed_with_conditions", "consult_authority", "redesign_or_abandon"]},
+    "stops": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "open_points": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["text", "blocking"],
+        "properties": {"text": {"type": "string", "minLength": 1}, "blocking": {"type": "boolean"}}
+      }
+    },
+    "decision": {"enum": ["open", "proceed", "proceed_with_conditions", "consult_authority", "redesign_or_abandon"]},
+    "decided_by": {"type": "string"},
+    "decided_on": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "deviation_reason": {"type": "string"},
+    "decision_reason": {"type": "string", "description": "Written reason when the decision goes ahead although a high risk remains, or against a recommendation to consult the authority or to redesign or abandon, or as plain 'proceed' while measures are not in place. Full mode only."},
+    "review_date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "review_is_internal_standard": {"type": "boolean"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"mode": {"enum": ["threshold", "full"]}}, "required": ["mode"]},
+      "then": {"required": ["organisation", "processing", "version", "status", "body_type", "countries",
+                            "assessment_required", "art35_3_case", "national_list_match",
+                            "criteria_met", "stops", "open_points"]}
+    },
+    {
+      "if": {"properties": {"mode": {"const": "full"}}, "required": ["mode"]},
+      "then": {"required": ["high_risk_remains", "measures_not_in_place", "officer_advice",
+                            "recommendation", "decision"]}
+    }
+  ]
+}

@@ -1,72 +1,44 @@
-# 🇮🇪 Ireland — DPC Blacklist (Art. 35(4))
+# 🇮🇪 Ireland — DPC DPIA List (Art. 35(4))
 
 **Authority:** Data Protection Commission (DPC).
-**Document:** "List of Types of Data Processing Operations which require a DPIA."
-**Official source:** EDPB file: ie_dpc_data-protection-impact-assessment.pdf; DPC website.
-**EDPB consistency:** Approved for cross-border situations. See also A&L Goodbody analysis (algoodbody.com).
-**Character:** Strategically critical as the DPC is Lead Supervisory Authority for Meta, Google, Microsoft, Apple, TikTok, LinkedIn, and other major tech companies with EU headquarters in Ireland. List reflects digital platform economy processing patterns.
+**Document:** "List of Types of Data Processing Operations which require a Data Protection Impact Assessment." (PDF title metadata: "DPIA requirements (rev) 15 Nov 18").
+**Version:** revised version of **15 November 2018** (footer "15 November 2018 (rev)"). The DPC's DPIA guidance page (https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-impact-assessments) still links this same file on 2026-12-04; no later version was found. Unverified beyond that — re-check before relying on it after a significant time gap.
+**Official source (read in full, 2026-12-04):** https://www.dataprotection.ie/sites/default/files/uploads/2018-11/Data-Protection-Impact-Assessment.pdf (6 pp., SHA-256 `6c920638…c3005f34`). The document is in English; wording below is quoted from it.
+**EDPB consistency:** the document states that the list "has also been approved by the European Data Protection Board (EDPB)" for the cross-border elements. The EDPB Opinion number was **not verified** in this pass.
+**Legal character:** the list "further specifies the requirement set out in Article 35(1) GDPR" and "is not exhaustive"; it is without prejudice to Art. 35(3). It applies to national and cross-border processing.
+
+> Correction notice: an earlier copy of this file carried a 9-entry list that did not match the official 10-entry list (entries not on the list, such as large-scale CCTV/drone surveillance, children's data "for non-service purposes" and "invisible processing", and official entries missing, such as indirectly sourced data, combining datasets, and Data Protection Act 2018 "suitable and specific measures"). It also dropped the DPC's key qualifier (below) and presented biometric identification as standing alone, whereas the official entry requires a further WP 248 criterion; the earlier "EDPB criteria" mappings per entry were this skill's own, not the DPC's. See CHANGELOG.md. Cite entries as "DPC list (rev. 15 Nov 2018), no. N".
 
 ---
 
-## Blacklist Entries
+## The qualifier that governs every numbered entry
 
-### 1. Large-scale processing of personal data for a new/different purpose
-Data collected for one purpose, repurposed on a large scale for a different purpose not originally envisaged.
+The DPC does not say that the ten types always require a DPIA. The document says a DPIA "will also be mandatory for the following types of processing operation **where a documented screening or preliminary risk assessment indicates that the processing operation is likely to result in a high risk** to the rights and freedoms of individuals pursuant to GDPR Article 35(1)". So the assessor must (1) match the processing to an entry and (2) document a screening / preliminary risk assessment that indicates likely high risk.
 
-**Why it matters:** Directly targets data aggregation business models and ecosystem platforms combining data across services (e.g., combining social media activity, email, cloud storage, advertising data). This is the DPC's most distinctive blacklist entry.
+Before the numbered list the document restates the Art. 35(3) cases: systematic and extensive profiling with significant effects; special category or criminal offence data on a large scale; systematic monitoring of publicly accessible places on a large scale.
 
-**EDPB criteria:** 5 (large scale) + 6 (matching datasets).
+## The official list (10 entries)
 
-### 2. Profiling vulnerable persons, including children, to target marketing or services
-Behavioral profiling of children or other vulnerable data subjects for targeted advertising, content personalization, engagement optimization, or product recommendations.
+1. Use of personal data on a large-scale for a purpose(s) other than that for which it was initially collected pursuant to GDPR Article 6(4).
+2. Profiling vulnerable persons including children to target marketing or online services at such persons.
+3. Use of profiling or algorithmic means or special category data as an element to determine access to services or that results in legal or similarly significant effects.
+4. Systematically monitoring, tracking or observing individuals' location or behaviour.
+5. Profiling individuals on a large-scale.
+6. Processing biometric data to uniquely identify an individual or individuals or enable or allow the identification or authentication of an individual or individuals in combination with any of the other criteria set out in WP29 DPIA Guidelines.
+7. Processing genetic data in combination with any of the other criteria set out in WP29 DPIA Guidelines.
+8. Indirectly sourcing personal data where GDPR transparency requirements are not being met, including when relying on exemptions based on impossibility or disproportionate effort.
+9. Combining, linking or cross-referencing separate datasets where such linking significantly contributes to or is used for profiling or behavioural analysis of individuals, particularly where the data sets are combined from different sources where processing was/is carried out for difference [sic] purposes or by different controllers.
+10. Large scale processing of personal data where the Data Protection Act 2018 requires "suitable and specific measures" to be taken in order to safeguard the fundamental rights and freedoms of individuals.
 
-**Why it matters:** Reflects the DPC's "Fundamentals for a Child-Oriented Approach to Data Processing" guidance. Covers targeted advertising directed at minors, engagement algorithms personalized for children, and edtech profiling.
+*Reading notes (this skill's, not the DPC's):* entries 6 and 7 are conditional — they need at least one further WP 248 criterion. Entry 1 is tied by the DPC to the Art. 6(4) compatibility test. The document gives no examples per entry; do not attribute examples to the DPC.
 
-**EDPB criteria:** 1 (scoring) + 7 (vulnerable — children).
+## What the document also says (relevant to a threshold assessment)
 
-### 3. Profiling or algorithmic determination of access to services
-Algorithmic gatekeeping: content moderation algorithms banning users, credit scoring determining loan eligibility, insurance risk algorithms, platform trust-and-safety decisions affecting account status.
+- **Factors influencing high risk** (listed after the entries, "not prescriptive"): new or novel technologies; large scale; profiling/evaluation; systematic monitoring; sensitive data (including location, financial, electronic-communications data); combined datasets beyond expectations; vulnerable individuals (minors, employees, mentally ill, asylum seekers, the aged, those suffering incapacitation); automated decision-making with legal or significant effects; insufficient protection against unauthorised reversal of pseudonymisation.
+- **No DPIA required** where (the DPC's own list): no high risk; previously found not at risk by a DPIA; already authorised by the supervisory authority; Art. 6(1)(c)/(e) processing with a clear legal basis where a DPIA was done when establishing it (Art. 35(10)); part of an impact assessment on a public-interest basis; or where a supervisory authority has enumerated the operation under Art. 35(5). *(The DPC document does not name a DPC Art. 35(5) list; this skill has not verified whether one exists.)*
+- Law-enforcement processing: the document's footnote cites Data Protection Act 2018, s. 84 (transposing Art. 27 of the Law Enforcement Directive).
 
-**EDPB criteria:** 1 (scoring) + 2 (automated decisions) + 9 (blocking rights).
+## Not verified by this pass
 
-### 4. Large-scale processing of children's data for non-service purposes
-Data collected from children used for purposes beyond direct service provision: monetization, advertising, analytics, profiling, third-party sharing.
-
-**EDPB criteria:** 5 (large scale) + 7 (vulnerable — children).
-
-### 5. Tracking of individuals' location or behavior
-Cross-site tracking, device fingerprinting, location-based advertising, WiFi/Bluetooth tracking, online behavioral profiling.
-
-**EDPB criteria:** 3 (monitoring) + 4 (highly personal).
-
-### 6. Biometric data for unique identification in services
-Biometric login (Face ID, fingerprint), voice authentication, biometric payment in the context of providing services to users.
-
-**EDPB criteria:** 4 (Art. 9 sensitive) + 8 (innovative tech).
-
-### 7. Large-scale CCTV or drone surveillance
-Aligns with Art. 35(3)(c). Large-scale video surveillance of public or semi-public areas.
-
-**EDPB criteria:** 3 (monitoring) + 5 (large scale).
-
-### 8. Systematic merging or matching of datasets from different sources
-Data broker activities, marketing data enrichment, advertising data matching, combining CRM with purchased third-party data.
-
-**EDPB criteria:** 6 (matching datasets).
-
-### 9. Invisible processing
-Processing where data subjects are not informed and would not reasonably expect it. WiFi tracking, Bluetooth beacons, ultrasonic cross-device tracking, ambient data collection.
-
-**EDPB criteria:** 3 (monitoring). Transparency failure amplifies risk.
-
----
-
-## Strategic Context
-
-The DPC's list is particularly important for any organization whose processing is subject to the DPC's jurisdiction through the one-stop-shop mechanism (Art. 56 GDPR). This includes:
-
-- Any company with its main EU establishment in Ireland
-- Multi-national tech companies routing EU data protection compliance through Irish entities
-- Any processor or controller whose Lead SA is the DPC
-
-The DPC's enforcement approach to DPIAs has been tested in major decisions involving Instagram (children's data), WhatsApp (transparency), and Facebook (profiling for advertising). Controllers subject to DPC oversight should treat this blacklist as a minimum baseline.
+- The EDPB Opinion number for the Irish list and whether the DPC amended its list after 15 November 2018.
+- The earlier file's "Strategic Context" paragraph (one-stop-shop relevance; DPC enforcement decisions on Instagram, WhatsApp, Facebook) was not part of the DPC list and has been removed rather than carried unverified. The one-stop-shop point is covered in `edpb-criteria.md` (Art. 56 determines the lead authority; it does not decide which Art. 35(4) lists apply).

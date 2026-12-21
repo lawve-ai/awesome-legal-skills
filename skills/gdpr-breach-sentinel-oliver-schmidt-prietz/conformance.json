@@ -1,0 +1,12 @@
+{
+  "conformance_schema_version": "1.1",
+  "skill": "breach-sentinel",
+  "standard_version": "1.4",
+  "tier": "structural",
+  "validator": "validator/validate.py",
+  "artefact_schema": "references/breach-result-schema.json",
+  "sources_lock": "sources.lock.json",
+  "emits_core_artefact": true,
+  "emit_check_input": "validator/fixtures/must_pass/controller-decided-notify-and-inform.json",
+  "declared_at": "2026-09-24"
+}

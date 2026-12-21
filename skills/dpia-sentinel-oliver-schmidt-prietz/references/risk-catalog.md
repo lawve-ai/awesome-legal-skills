@@ -8,6 +8,10 @@ Use this catalog to **proactively propose risks** based on the processing descri
 
 ---
 
+## Contents
+- Rights Impact Categories
+- Processing-Specific Risk Profiles
+
 ## Rights Impact Categories
 
 ### Discrimination (Art. 21 EU Charter)
@@ -111,7 +115,7 @@ Each profile lists Track A (inherent-by-design) risks first, then Track B (opera
 
 Key point: The anonymization challenge — controllers claiming training data is "anonymous" must be scrutinized. If singling out is possible, data is personal.
 
-### Employee Monitoring (DSK, UODO, CNIL blacklists)
+### Employee Monitoring (DSK no. 8, CNIL no. 4, AP no. 11, Garante no. 5, UODO type 3)
 **Track A:** Email/internet: CHIL-01, CTRL-01. DLP: DISC-01 (false positives → discipline), REPD-02. GPS/fleet: CHIL-01, CTRL-03 (off-hours tracking).
 **Track B — Operational:**
 - Illegitimate access: supervisor accessing personal emails, DLP logs leaked, GPS data accessed for non-work purposes
@@ -119,6 +123,8 @@ Key point: The anonymization challenge — controllers claiming training data is
 - Data disappearance: monitoring records lost before dispute resolution, GPS logs deleted before accident investigation
 
 ### Video Surveillance / Facial Recognition (EDPB Guidelines 3/2019)
+**Storage period** (EDPB Guidelines 3/2019 on video devices, version 2.0 adopted 29 January 2020, section 8, paras. 120-121, pp. 27-28, read 2026-12-20; the file's version history also lists a version 2.1 of 26 February 2020 "amending material mistake"). Para. 121: "the personal data should in most cases (e.g. for the purpose of detecting vandalism) be erased, ideally automatically, after a few days. The longer the storage period set (especially when beyond 72 hours), the more argumentation for the legitimacy of the purpose and the necessity of storage has to be provided." and "It is the controller's responsibility to define the retention period in accordance with the principles of necessity and proportionality and to demonstrate compliance with the provisions of the GDPR." Para. 120: "In some Member States, there may be specific provisions for storage periods with regards to video surveillance in accordance with Article 6 (2) GDPR." The guidelines name no fixed number of days. A stated period (for example 30 days) is therefore not a missing measure by itself, but it needs a stated purpose and a reason for its length: ask for it; whether national provisions exist was not checked.
+
 **Track A:** Standard CCTV: CHIL-01, CTRL-03, CHIL-02. Facial recognition: DISC-01 (differential accuracy), REPD-02 (misidentification), CHIL-01 (mass surveillance).
 **Track B — Operational:**
 - Illegitimate access: unauthorized viewing of footage, biometric template database breach, IDTH-04 (biometric theft)

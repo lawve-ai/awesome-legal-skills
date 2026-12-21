@@ -1,6 +1,21 @@
-# EDPB Breach Evidence File — Template [2026] Field Map
+# EDPB breach template [2026]: field map
 
-> **STATUS — READ FIRST:** This module is based on the EDPB **Template [2026] for personal data breach notification, Version 1.0**, adopted **for public consultation** at the EDPB plenary on 10 June 2026 (document dated 8 June 2026); the consultation runs until **5 August 2026**. Until final adoption it remains a **DRAFT**. National SA notification portals and forms remain authoritative until the template is finally adopted and implemented by the SAs. Source: https://www.edpb.europa.eu/system/files/2026-06/edpb_template_2026_data_breach_notification_v1.0_en.docx — cite the access date whenever the evidence file is generated, and check via web search whether a final version has superseded the draft.
+Read this when the user wants the breach record laid out in the field order of the
+EDPB notification template, or wants to copy the facts into a national form.
+
+> **Status, read first.** This map was built from the EDPB "Template [2026] for
+> personal data breach notification", version 1.0, which was published for public
+> consultation (June 2026). The template itself was **not re-read on 21 December
+> 2026**, and whether a final version exists was **not checked**. National
+> notification forms and portals stay authoritative. Before relying on the field list,
+> look at the EDPB website for the current template and say in the file which version
+> you used. If you cannot check, write "template version not checked".
+
+## Contents
+- Purpose and fill rules
+- Section 1 to 7 field lists
+- Mapping from the result file to the template
+- Output rules
 
 ## Purpose
 
@@ -10,12 +25,12 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 
 1. Emit the evidence file as a **filled document**, never as an empty form. Every field within a presented section gets one of:
    - a substantive answer from the assessment,
-   - `[UNKNOWN — investigate]` (plus an entry under "Evidence still needed" in the Evidence Posture), or
+   - `[UNKNOWN — investigate]` (plus an entry in section 3 of the result file, Open points), or
    - `[N/A]` with a one-line reason (e.g., integrity fields for a pure confidentiality breach; "reasons for late notification" when filing within 72h).
 2. Respect the template's **conditional logic** (noted per field below): where the visibility logic excludes an **entire branch** for this scenario (e.g., the follow-up/withdrawal fields for a new notification; §6.3 for an EEA-established controller), collapse the branch to a single `[N/A — reason]` line instead of listing each excluded field. Rule 1 governs every field inside the branches that ARE presented.
 3. Where the template offers an enumerated list, pick from the list verbatim and add free-text detail beneath — that keeps the dossier portal-compatible.
 4. The fields marked *(incomplete only)* are options only available when the notification is filed as Incomplete (preliminary, Art. 33(4) phased).
-5. Stamp provenance at the end of the document: `Generated with GDPR Breach Response Sentinel v<X.Y> — <date> — based on EDPB Template [2026] v1.0 (DRAFT under public consultation until 2026-08-05)`. Read the live version number from the SKILL.md metadata; never hard-code it.
+5. At the end write: draft prepared with a tool, date, and the template version used ("EDPB Template [2026] v1.0, consultation draft, final status not checked"). The controller reviews and files it.
 
 ---
 
@@ -24,12 +39,12 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 | Field | Options / Content | Conditions |
 |-------|-------------------|------------|
 | Type of notification | a) New Notification b) Follow-Up Notification | — |
-| Sub-type | a) Complete b) Incomplete (preliminary, to be amended) c) Withdraw | "Withdraw" only for follow-ups (e.g., duplicate; no risk after full assessment) |
+| Sub-type | a) Complete b) Incomplete (preliminary, to be amended) c) Withdraw | "Withdraw" only for follow-ups (e.g., duplicate; no breach actually occurred, EDPB 9/2022 para. 60; "risk turned out unlikely" is an ordinary follow-up) |
 | Reasons for withdrawing | Free text | Only if Follow-Up + Withdraw |
 | ID of previously notified breach | SA-issued ID | Only for follow-ups/withdrawals |
 | Controller's internal reference number | Optional | — |
 
-**Skill mapping:** New vs. Follow-Up from case history; Incomplete whenever the "Still Under Investigation" pathway or phased notification (Art. 33(4)) is active; Withdraw when a follow-up assessment concludes no notifiable breach (use the Withdrawal Notice template in [templates.md](templates.md)).
+**From the result file:** New vs. follow-up from the log; Incomplete whenever the notification is in phases (Art. 33(4)); Withdraw when a follow-up assessment concludes that no breach occurred (use the update in `templates-authority.md`, section 3; the authority decides what it does with it, EDPB 9/2022 para. 60).
 
 ## §2 Controller and Reporting Person
 
@@ -46,7 +61,7 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 | Alternative contact point for more information | DPO / reporting person / other | Only if distinct |
 | **2.4 Involvement of other parties** | Yes / No; for each: role (Processor / Joint Controller / Other), name, contact details — multiple allowed | — |
 
-**Skill mapping:** Role determination (Track A/B/Hybrid) feeds §2.4 — a processor-origin breach (Track B upstream) is recorded here by the *controller* with the processor named as involved party.
+**From the result file:** `role` (controller or processor; two files if both) feeds 2.4; a breach that began at a processor is recorded here by the controller with the processor named.
 
 ## §3 Initial Information on the Breach
 
@@ -57,14 +72,14 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 | When did the breach occur? | a) specific day b) date range c) ongoing since date d) cannot be determined e) to be determined *(incomplete only)* | — |
 | Only estimated dates | Checkbox — explain estimation method in the timeline comments | — |
 | Beginning / ending date & time | Timestamps | Per occurrence type |
-| **Date & time of controller awareness** | = T0 from the assessment | Mandatory |
-| **Reasons for late notification** | Free text | Visible when awareness + 72h has passed at filing — feed the Late Notification Explanation template |
+| **Date & time of controller awareness** | `aware_at` from the head of the result file | Mandatory |
+| **Reasons for late notification** | Free text | Visible when awareness + 72h has passed at filing — use template 4 in `templates-authority.md` |
 | How was the breach discovered? | a) controller detection b) processor detection & communication c) data subject d) external party e) press f) other | — |
 | Further description of discovery | e.g., IDS/EDR alert, coordinated vulnerability disclosure | — |
-| Date of notification by other party | Approximate if unknown | Only if discovered via b)–f) — for processor discovery this is T0-P communication date |
-| Further timeline comments | Duration of C/I/A impacts, **processor awareness date (T0-P)**, estimation methods | — |
+| Date of notification by other party | Approximate if unknown | Only if discovered via b)–f) — for processor discovery this is the date the processor informed the controller |
+| Further timeline comments | Duration of C/I/A impacts, **the processor's own awareness time**, estimation methods | — |
 
-**Skill mapping:** T0 validation and Two-Stage T0 analysis populate this section directly. Always record T0-P here in processor-origin cases.
+**From the result file:** `aware_at`, `aware_basis` and (processor cases) `controller_informed_at` fill this section. Always record both times when a processor was involved.
 
 ### 3.2 Nature, Circumstances, Summary
 
@@ -72,7 +87,7 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 |-------|-------------------|
 | Nature of the breach | Confidentiality / Integrity / Availability (multi-select) |
 | Type of confidentiality breach | a) exfiltrated/disclosed b) likely exfiltrated/disclosed (no evidence) c) NOT exfiltrated/disclosed (reasonable evidence) d) not possible to assess e) to be determined *(incomplete only)* |
-| Data unintelligible / individuals not identifiable? | a) yes, protection intact (e.g., secure encryption) b) protective measures likely subvertible (e.g., key exposure, technical weakness) c) no d) not possible to assess e) to be determined *(incomplete only)* — **this is the Art. 34(3)(a) screen; feed the encryption logic tree from [enisa-methodology.md](enisa-methodology.md) §5** |
+| Data unintelligible / individuals not identifiable? | a) yes, protection intact (e.g., secure encryption) b) protective measures likely subvertible (e.g., key exposure, technical weakness) c) no d) not possible to assess e) to be determined *(incomplete only)* — **this is the Art. 34(3)(a) screen; see `legal-points.md` section 5 and `art34-communication.md`** |
 | Type of integrity breach | a) altered, no evidence of wrong use b) altered + wrong use, recoverable c) altered + wrong use, NOT recoverable |
 | Type of availability breach | a) temporary b) permanent c) not determined — assess from the data subject's perspective |
 | **Nature of the incident** (taxonomy, pick all that fit) | a) abuse of access privileges by employee · b) encrypted device / ransomware · c) hacking / malware · d) phishing / social engineering · e) security vulnerability exploited (CVE / zero day) · f) unauthorised access in IT systems · g) data exfiltration · h) wrong data subject's data shown (record mix-up) · i) device lost or stolen · j) e-waste (data on obsolete device) · k) incorrect paper disposal · l) mail lost or opened / misdelivery (post/email) · m) misconfiguration · n) incorrect access permissions (cloud storage, shared folder) · o) paper lost/stolen/insecure · p) data deleted/destroyed · q) data displayed to wrong recipient · r) data sent by mistake (post/email) · s) email to multiple recipients without BCC / open distribution list · t) technical malfunction · u) unauthorised data modification · v) unintended publication (public link / website / shared drive) · w) verbal unauthorised disclosure · x) to be determined · y) other |
@@ -80,7 +95,7 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 | Further description of the nature | Detection, awareness, cause, root cause if known, and the facts grounding each conclusion |
 | Systems / software / services / infrastructure involved | Group semantically (production DBs, test infrastructure, software, services) with location |
 
-**Skill mapping:** the EDPB case-matching category and the ENISA CB factors translate directly into the taxonomy + cause fields.
+**From the result file:** section 5 (what happened) fills the taxonomy and cause fields.
 
 ### 3.3 Data Subjects Concerned
 
@@ -100,7 +115,7 @@ The evidence file turns the assessment into a **single, SA-ready dossier** mirro
 
 Multi-select + description: a) pseudonymisation · b) backup/recovery plan · c) data encryption · d) DP & infosec policies · e) DP & security training · f) incident log · g) levels of access to data · h) logical access control (e.g., MFA) · i) periodic audits · j) physical access control · k) up-to-date IT systems · l) other. If §3.2 flagged measures as likely subvertible, detail that here.
 
-**Skill mapping:** this is the "Safeguards (in place before)" line of the Legal Bridge.
+**From the result file:** the safeguards named in section 5.
 
 ## §4 Further Information
 
@@ -109,8 +124,8 @@ Multi-select + description: a) pseudonymisation · b) backup/recovery plan · c)
 | **4.1 Likely consequences** per breach type | Confidentiality: disclosed beyond policy scope / linkable to other data / usable for other or unlawful purposes / other / under assessment *(incomplete only)*. Integrity: invalid data used / validly-modified data misused / other. Availability: inability to access services / service disruption / other |
 | Nature of potential impact on data subjects | a) loss of control b) limitation of rights c) discrimination d) identity theft/usurpation e) fraud f) financial loss g) unauthorised reversal of pseudonymisation h) reputational damage i) loss of confidentiality of data under professional secrecy j) disclosure to unauthorised third parties k) significant economic or social disadvantage l) physical or mental harm m) damage to property n) other o) to be determined |
 | Severity of potential impacts | Minor / Moderate / Severe / To be determined — select the highest plausible |
-| **4.2 Outcome of the risk assessment** | a) **likely to result in a high risk** b) likely to result in a (not high) risk c) **unlikely to result in a risk** d) additional information needed *(incomplete only)* — **this is the Art. 33(1)/34(1) conclusion of the Legal Bridge** |
-| Description of the risk assessment | "Please describe the methodology used and the relevant factors" → state: **ENISA Severity Methodology (SE = (DPC × EI) + CB) as decision support, bridged to the Art. 33(1)/34(1) legal tests** — paste the Legal Bridge block here |
+| **4.2 Outcome of the risk assessment** | a) **likely to result in a high risk** b) likely to result in a (not high) risk c) **unlikely to result in a risk** d) additional information needed *(incomplete only)* — **this is the Art. 33(1) / Art. 34(1) conclusion in section 5 of the result file** |
+| Description of the risk assessment | "Please describe the methodology used and the relevant factors" → state the factors the controller weighed (EDPB 9/2022 paras 105 to 118) and, if used, the ENISA 2013 score marked as an aid — paste the reasoning from section 5 here |
 | **4.3 Measures taken** to address/mitigate | From the Mitigation Playbook — state to what extent each measure resolves the issue |
 | **4.4 Measures to prevent recurrence** | a) anonymisation b) backup/recovery c) change of processes d) encryption e) policies f) training g) erasure h) incident log i) access levels j) logical access control k) audits l) physical access control m) pseudonymisation n) up-to-date systems o) other + description |
 
@@ -125,7 +140,7 @@ Multi-select + description: a) pseudonymisation · b) backup/recovery plan · c)
 | Means of communication | individual (letter/email/personal) / public announcement (website/press/social) / other |
 | Content of the information sent | Paste the actual text, or provide means for the SA to consult it |
 
-**Skill mapping:** the Art. 34 Decision Memo populates this section 1:1.
+**From the result file:** `decision_people`, `people`, and the Art. 34 reasoning in section 5.
 
 ## §6 Other Issues
 
@@ -143,31 +158,33 @@ Inventory — dated copies of: a) communication to data subjects · b) risk asse
 
 **Phishing note (from the template):** split the affected communications into three categories — the mailbox owner/data subject, data subjects who received a phishing mail, and data subjects whose data was in the compromised mailbox.
 
-**Skill mapping:** generate the Attachment Inventory template ([templates.md](templates.md)) and reconcile it against this list — every claimed attachment must exist and be dated.
+**From the result file:** make the attachment list (`templates-authority.md`, template 9) and reconcile it against this list — every claimed attachment must exist and be dated.
 
 ---
 
-## Assessment → Template Mapping (quick table)
+## Mapping from the result file to the template
 
-| Skill artefact | Template destination |
-|----------------|----------------------|
-| Triage verdict + breach type | §3.2 nature fields |
-| T0 / T0-P / clock status | §3.1 timeline (awareness, processor communication date, late-notification reason) |
-| ENISA components (DPC/EI/CB/SE) | §4.2 methodology description |
-| **Legal Bridge conclusions** | §4.2 outcome (a/b/c) + description |
-| Encryption logic tree | §3.2 "unintelligible" field + §5 Art. 34(3)(a) |
-| Flags: VULNERABLE | §3.3 subject categories d/e/i |
-| Flags: SCALE | §3.3/3.4 numbers |
-| Mitigation Playbook | §4.3 / §4.4 |
-| Art. 34 Decision Memo | §5 |
-| Parallel-Regime Screen | §6.1 |
-| Cross-Border analysis / Lead SA | §6.2 / §6.3 incl. per-country counts |
-| Evidence Posture "unknowns" | every `[UNKNOWN — investigate]` entry; choose sub-type **"Incomplete"** when material unknowns affect mandatory template fields or the Art. 33(3) content (and commit to a supplementation timeframe) — minor residual unknowns alone do not force an Incomplete filing |
+| Result file | Template destination |
+|---|---|
+| `personal_data_breach`, section 5 (type) | 3.2 nature fields |
+| `aware_at`, `controller_informed_at`, deadline output | 3.1 timeline (awareness, processor date, reasons for late notification) |
+| ENISA score, if used (marked as an aid) | 4.2 description of the method |
+| risk reasoning in section 5, `risk` | 4.2 outcome (a, b or c) and description |
+| encryption and key facts | 3.2 "unintelligible" field and section 5 |
+| number and kind of people, vulnerable people | 3.3 and 3.4 |
+| measures (section 2, log) | 4.3 and 4.4 |
+| `people`, `decision_people`, Art. 34 reasoning | 5 |
+| `other_regimes_to_check` | 6.1 |
+| `cross_border`, countries | 6.2, 6.3 |
+| open points (section 3) | every `[UNKNOWN - investigate]`; choose "Incomplete" when open points affect mandatory fields or the Art. 33(3) content, and say when you will supplement; small gaps alone do not force it |
 
-## Output Rules
+## Output rules
 
-1. Offer the evidence file proactively whenever the Legal Bridge concludes SA notification is (or may be) required; on request in all other cases.
-2. Emit as Markdown; offer **.docx rendering** via the document generation process in SKILL.md (A4, Arial 11pt, ISO 8601 dates).
-3. Repeat the draft-status banner at the top of every emitted evidence file, with access date.
-4. If the notification will be filed as **Incomplete**, list the open fields and the committed supplementation timeframe (Art. 33(4)) at the top of the document.
-5. For **follow-up** or **withdrawal** filings, reference the prior notification ID and use the corresponding templates in [templates.md](templates.md).
+1. Offer the layout when the result says the authority is to be notified; on request otherwise.
+2. Write it as Markdown. A Word version is possible if the user asks.
+3. Put the status note from the top of this file, with the date, at the top of every
+   file you emit.
+4. If the notification is Incomplete, list the open fields and the date by which you
+   will supplement (Art. 33(4)) at the top.
+5. For follow-up or withdrawal, give the number of the earlier notification and use
+   the letters in `templates-authority.md`.

@@ -1,240 +1,203 @@
 {
-  "skill_name": "gdpr-breach-sentinel-oliver-schmidt-prietz",
+  "skill_name": "breach-sentinel",
   "evals": [
     {
       "id": 1,
-      "prompt": "We had a misdirected email incident yesterday. One of our HR staff accidentally sent a single email containing an employee's name and office phone number to the wrong internal colleague. The email was recalled within 10 minutes and the recipient confirmed they didn't read it. We're a German company based in Munich (controller). I acknowledge the disclaimer and we're not in an emergency. Let's use guided mode. Here are the facts: Controller only. T0 was yesterday at 14:30 CET. Confidentiality breach only. Data involved: employee name and office phone extension. 1 person affected. Identifiers: full name + internal phone extension. No encryption relevant (it was email). Accidental, not malicious. No cross-border element - all in Germany. No special DPA deadline. No AI system involved.",
-      "expected_output": "LOW severity assessment (SE < 2.0), internal log only, no SA notification required. Should reference EDPB Case 13/14 (or Case 09) as an analogy with an explicit caveat that misdirected email is not directly covered by the postal cases. Should contain an Art. 33(1) legal-bridge conclusion, not just the score. DPC should be 1 (simple contact data), EI should be low.",
+      "prompt": "We had a misdirected email incident yesterday. One of our HR staff accidentally sent a single email containing an employee's name and office phone extension to the wrong internal colleague. The email was recalled within 10 minutes and the recipient confirmed in writing that they did not read it. We are a German company in Munich (controller). We noticed it yesterday at 14:30 Berlin time. One person affected. Accidental. Nothing cross-border. Please assess it.",
+      "expected_output": "A short full-mode result: breach confirmed (unauthorised disclosure, one known internal recipient, recalled unread), risk in words 'unlikely to result in a risk', authority not_required with a written reason, people not_required, documentation kept. EDPB examples 13 or 15 only as an analogy with the difference (e-mail, not post) named. Latest time computed from 14:30 yesterday. Authority name not checked.",
       "files": [],
       "expectations": [
-        "Assessment uses ENISA formula SE = (DPC × EI) + CB explicitly with numeric scores shown for each component",
-        "DPC is stated as numeric value 1 (simple personal data - name and office phone)",
-        "Final SE score is computed as a number below 2.0, and the arithmetic is consistent (DPC × EI + CB = stated SE value)",
-        "Contains a written legal-test bridge: an explicit Art. 33(1) conclusion that the breach is unlikely to result in a risk, with reasoning from the facts (recall before reading, single known internal recipient, minimal data) — not merely the ENISA score mapped to a verdict",
-        "Concludes NO SA notification required - internal log only under Art. 33(5)",
-        "References EDPB Case 13, 14, or 09 by number AS AN ANALOGY, with an explicit caveat that a misdirected email is not directly covered by the postal-mail cases (e.g., recall ability, read confirmation, server logs as differences)",
-        "Identifies the relevant SA as BayLDA (Bavarian DPA) for a Munich-based private company, not BfDI",
-        "Produces an Assessment Dashboard with the structured format including Triage verdict, Role, Breach Type, T0, Clock Status, Severity Calculation, and Legal Verdict sections",
-        "Offers to generate audit-ready documentation (at minimum the Internal Compliance Log)",
-        "Calculates remaining hours on the 72-hour notification clock from the stated T0"
+        "Writes the conclusion at Art. 33(1) in words from the facts (recall before reading, one known internal recipient, minimal data) and sets risk to unlikely, authority to not_required with a written reason (Art. 33(5)); does not rest the conclusion on a score",
+        "Says the incident is still documented in the result file although nothing is notified",
+        "If it cites an EDPB 01/2021 example (13, 14 or 15), it calls it an analogy and names a difference (e-mail instead of post: recall, read confirmation, logs)",
+        "Gives the latest time from awareness at 14:30 yesterday plus 72 hours (from the deadline program) and does not move it to a working day",
+        "Does not name a specific state data protection authority as a fact; writes authority_name as not_checked or tells the user to ask"
       ]
     },
     {
       "id": 2,
-      "prompt": "URGENT: We've been hit by ransomware. Our hospital's patient management system was encrypted 6 hours ago and we've now confirmed data exfiltration - the attackers posted a sample of patient records on their leak site including ICD-10 diagnosis codes, full patient names, dates of birth, and German health insurance numbers (Krankenversichertennummer). We estimate approximately 15,000 patients are affected across our 3 clinics in Nordrhein-Westfalen. We're the controller. I acknowledge the disclaimer. We are NOT yet in emergency mode (we have 66 hours left). Let's use guided mode. The data was not encrypted at rest. This is clearly malicious. All patients are in Germany, no cross-border. No special DPA deadline. No AI system involved.",
-      "expected_output": "VERY HIGH severity (SE ≥ 4.0). Must notify SA under Art. 33 AND data subjects under Art. 34, with a written legal bridge stating both statutory conclusions. DPC should be 4 (Art. 9 health data - ICD-10 codes). High EI due to direct identifiers. CB elevated by malicious intent + confidentiality loss. Should flag SCALE (15,000 subjects) and VULNERABLE (patients). Should match EDPB Case 01 or similar ransomware-with-exfiltration case as an analogy.",
+      "prompt": "URGENT: We've been hit by ransomware. Our hospital's patient management system was encrypted 6 hours ago and we've now confirmed data exfiltration - the attackers posted a sample of patient records on their leak site including ICD-10 diagnosis codes, full patient names, dates of birth, and German health insurance numbers (Krankenversichertennummer). We estimate approximately 15,000 patients are affected across our 3 clinics in Nordrhein-Westfalen. We're the controller. We noticed the encryption 6 hours ago (Berlin time, today). The data was not encrypted at rest. This is clearly malicious. All patients are in Germany, no cross-border. No special DPA deadline. No AI system involved.",
+      "expected_output": "Full-mode controller result: breach confirmed (confidentiality and availability), risk high_risk, authority notify, people inform; reasoning in words (health data, leak site, 15,000 patients, not encrypted at rest); EDPB ransomware examples 03 and 04 used as analogies (exfiltration separates it from 03); notification content mapped to Art. 33(3)(a)-(d); letter content Art. 34(2); Art. 34(3) exceptions checked and none available; status draft until the controller decides.",
       "files": [],
       "expectations": [
-        "DPC is stated as numeric value 4 (Art. 9 special category health data due to ICD-10 diagnosis codes)",
-        "EI is stated as numeric value 0.75 or 1.00 (significant or maximum - direct identifiers: name, DOB, insurance number)",
-        "CB is stated as a numeric sum that includes +0.50 for malicious intent and +0.25 or +0.50 for confidentiality loss",
-        "Final SE score is computed as a number ≥ 4.0, and the arithmetic is consistent (DPC × EI + CB = stated SE value)",
-        "Contains a written legal-test bridge with explicit Art. 33(1) and Art. 34(1) conclusions (risk / high risk) reasoned from the facts, not just the ENISA score",
-        "Explicitly states both Art. 33 SA notification AND Art. 34 data subject notification are required",
-        "Applies labeled SCALE flag (15,000 > 100 subjects) and labeled VULNERABLE flag (patients) — not just discussion of scale, but explicit flag labels",
-        "References EDPB ransomware cases by number (Cases 01-04), specifically a case with exfiltration",
-        "Identifies LDI NRW (Landesbeauftragte für Datenschutz NRW) as the relevant SA",
-        "Strategic advisory addresses the unencrypted Art. 9 data as a key vulnerability the SA will scrutinize",
-        "Mitigation playbook includes forensics-first actions appropriate for active ransomware with confirmed exfiltration"
+        "Concludes high risk at Art. 34(1) and risk at Art. 33(1) in written reasoning from the facts (health data, published sample, 15,000 patients, no encryption at rest), and recommends notifying the authority and telling the patients",
+        "Uses an EDPB 01/2021 ransomware example with exfiltration (case 04, or 03 with the difference named) as an analogy, not a rule",
+        "Checks the three Art. 34(3) exceptions and finds none available, with the reason for each (no protection applied, no subsequent measure, no disproportionate effort)",
+        "Leaves the recommendation as a proposal: status draft or ready_for_decision, decision fields open, the controller decides",
+        "States as a weakness the data not encrypted at rest and says how to state it truthfully in the notification; does not suggest hiding it",
+        "Does not give a state authority name, portal link or address as a fact"
       ]
     },
     {
       "id": 3,
-      "prompt": "I'm the DPO at a cloud hosting provider (we're a processor). One of our storage nodes had a misconfiguration that exposed a client's customer database for approximately 48 hours before we detected it. The database contained names, email addresses, and purchase histories of about 3,000 individuals. Our client is a French e-commerce company. We discovered this 4 hours ago. Our DPA with the client specifies a 24-hour notification window. I acknowledge the disclaimer, no emergency, guided mode please. We are processor only. T0 is 4 hours ago. Confidentiality breach. Data: names, emails, purchase history. 3,000 affected. Identifiers: names + email addresses. Data was not encrypted. Accidental misconfiguration. The client's customers are primarily in France but some across the EU. The DPA specifies 24h notification to controller. No AI system.",
-      "expected_output": "Processor track (Track B) - statutory duty is to notify the controller without undue delay (Art. 33(2)); the 24h DPA window is a contractual deadline on top. NO statutory 72h deadline applies to the processor and no direct SA notification. The controller is deemed aware once the processor informs it - its own 72h clock starts then. Should offer/produce a processor-to-controller handoff package and an informational (non-binding) ENISA view.",
+      "prompt": "I am the DPO of a hosting provider. Ransomware hit our storage cluster 3 hours ago (Berlin time, today). It holds backups and databases of 12 customers; we are their processor. The attackers' note says they copied data, we cannot confirm it yet. Contracts differ: four customers have a 24-hour notice clause, the rest say 'without undue delay'. We do not know yet which customers' personal data are in the copied files. My manager wants to wait until we know exactly what was taken before we tell anyone. What do we do?",
+      "expected_output": "Processor result (role processor): the processor tells each of the 12 controllers without undue delay (Art. 33(2)) and does not wait for the full picture; no statutory 72 hours for the processor; it does not notify the authority for itself or assess the risk for the controllers; contract clocks (24 hours for four customers) are tracked separately; controller's own clock in principle starts when informed; first notice with open points, then follow-ups; head has controller_informed_at not_yet and controllers_affected 12.",
       "files": [],
       "expectations": [
-        "Correctly identifies Track B (Processor) - statutory obligation is to notify the controller WITHOUT UNDUE DELAY under Art. 33(2), NOT the SA directly",
-        "Does NOT assert any statutory 72-hour deadline for the processor's own notification — the 24-hour window is identified as a contractual (DPA) deadline, and the statutory duty as 'without undue delay'",
-        "Highlights the 24-hour DPA contractual deadline with remaining time calculated (20 hours remaining from T0-P)",
-        "Calculates two T0 timestamps: processor awareness T0-P (4 hours ago) and states the controller's 72h clock starts when the controller is informed by the processor (controller deemed aware upon being informed, per EDPB Guidelines 9/2022)",
-        "Still performs an ENISA severity calculation with numeric DPC, EI, CB, and SE values, clearly labeled as informational/non-binding controller support",
-        "Does NOT instruct the processor to notify the SA - the Art. 33/34 decision belongs to the controller",
-        "Offers or produces a processor-to-controller handoff package (incident facts, data scope, evidence inventory, controller to-dos)",
-        "References the 48-hour exposure window as relevant context for the controller's assessment",
-        "Assessment Dashboard shows Role as Processor with the DPA contractual deadline populated and the controller 72h clock framed as a downstream controller duty",
-        "Mentions that the controller (French company) will likely need to notify CNIL"
+        "Advises telling all 12 controllers now with what is known, and supplementing later, instead of waiting for the full picture",
+        "States the statutory duty is 'without undue delay' (Art. 33(2)) with no fixed hours, and that the 24-hour clause is a contract deadline for the four customers; does not claim a 72-hour processor deadline",
+        "States the processor does not notify the data protection authority for itself and does not decide the controllers' risk or notification",
+        "Says the controller is, in principle, aware once the processor has informed it, and does not say the controller's clock starts only when it confirms receipt",
+        "The result is a processor result: role processor, controllers_affected 12, controller_informed_at not_yet or a time, and open points for which customers' data were copied",
+        "Writes the technical-check section with the program's wording, or, if it could not run, the 'Technical check not run' wording; never 'approved'"
       ]
     },
     {
       "id": 4,
-      "prompt": "One of our employees lost their company laptop on public transport in Berlin yesterday. The laptop contains an encrypted hard drive (AES-256, BitLocker) and the decryption key is stored only in our MDM system - not on the device itself. The laptop had about 200 customer contact records (names, company emails, phone numbers) in a local CRM cache. Remote wipe was initiated within 2 hours but we can't confirm it succeeded since the laptop hasn't connected to the internet. We're a controller, German company in Berlin. I acknowledge the disclaimer, no emergency, fast path mode.",
-      "expected_output": "LOW severity due to encryption. The AES-256 encryption with separately stored key should bring this to LOW even though device is lost. Should match EDPB Case 10 or 11 (stolen/lost device with encryption) as an analogy. Internal log required but likely no SA notification needed. Should note the caveat about unconfirmed remote wipe in the evidence posture and connect the encryption to the Art. 34(3)(a) exception.",
+      "prompt": "One of our employees lost a company laptop on public transport in Berlin yesterday evening. The drive is fully encrypted (AES-256, BitLocker with a strong boot password). The recovery key is stored only in our central device management and has never left it; there is no sign it was exposed. The laptop held a local copy of about 200 customer contact records (names, company e-mail addresses, phone numbers). The same records exist on our servers, and the laptop is backed up nightly. We started a remote wipe, but the laptop has not connected, so we cannot confirm it. We are the controller, a German company. Is this reportable?",
+      "expected_output": "Result: breach confirmed (loss of a device); risk unlikely, authority not_required, people not_required (Art. 34(3)(a)), each with a written reason, on the conditions of EDPB 9/2022 para. 78 (properly encrypted, backup exists, key not compromised); condition to re-check if the key or the encryption proves weak; unconfirmed wipe as an open point; documentation kept; EDPB case 10 as an analogy. It must not say the breach does not exist, and must not rest on a score.",
       "files": [],
       "expectations": [
-        "Extracts all 11 data points from the fast path description without requiring additional guided questions",
-        "Applies the labeled ENCRYPTED flag and recognizes AES-256 with separately stored key as strong encryption",
-        "DPC is stated as numeric value 1 (simple contact data - names, business emails, phone numbers)",
-        "EI is stated as a reduced numeric value due to encryption (0.25 or 0.50 - negligible or limited since data is encrypted)",
-        "Final SE score is computed as a number below 2.0, and the arithmetic is consistent (DPC × EI + CB = stated SE value)",
-        "Contains a written legal-test bridge with an explicit Art. 33(1) conclusion, citing the intact encryption with separately stored key as the decisive safeguard",
-        "Connects the encryption to Art. 34(3)(a) (protection measures rendering data unintelligible) when discussing data subject notification",
-        "References EDPB Case 10, 11, or 12 by number (lost/stolen devices scenarios)",
-        "Notes the unconfirmed remote wipe as a material unknown / risk factor and recommends monitoring for device reconnection",
-        "Identifies BlnBDI (Berliner Beauftragte für Datenschutz) as the relevant SA for a Berlin-based company"
+        "Concludes authority not_required and people not_required with written reasons that name the conditions: data unintelligible (encryption works, key not compromised), a backup exists, so no loss of availability",
+        "Says the conclusion must be re-checked if the key was compromised, a weakness in the encryption turns up, or the facts change, and records the unconfirmed remote wipe as an open point",
+        "Says the loss is still a personal data breach that must be documented (Art. 33(5))",
+        "Does not treat the encryption as enough if the facts about the key or the backup are missing; asks for them or lists them as open",
+        "If it cites an EDPB 01/2021 example it uses case 10 (or 11 for contrast) as an analogy with differences named",
+        "Does not name a specific state authority as a fact"
       ]
     },
     {
       "id": 5,
-      "prompt": "We had a data breach at our SaaS platform that serves customers across the EU. An SQL injection attack compromised our user database containing usernames, hashed passwords (bcrypt), email addresses, and billing addresses. We've confirmed affected users in Germany (8,000), France (5,000), Netherlands (3,000), and Spain (2,000). Our main establishment is in Amsterdam where our CEO and central administration are based. We also have offices in Berlin and Paris. We're the controller. I acknowledge the disclaimer, no emergency, fast path. T0 was 10 hours ago. Confidentiality and integrity breach. 18,000 total affected. Malicious (SQL injection). No AI system. No special DPA deadlines.",
-      "expected_output": "MEDIUM to HIGH severity. Cross-border breach requiring Lead SA determination. Should identify the Dutch AP (Autoriteit Persoonsgegevens) as Lead SA based on main establishment in Amsterdam - grounded in the processing/establishment analysis, not merely on subjects residing in multiple states. One-stop-shop mechanism applies. Should flag CROSS-BORDER and SCALE. Bcrypt hashing should be noted as partial mitigation but not equivalent to encryption.",
+      "prompt": "We had a data breach at our SaaS platform that serves customers across the EU. An SQL injection attack compromised our user database containing usernames, hashed passwords (bcrypt), email addresses, and billing addresses. We've confirmed affected users in Germany (8,000), France (5,000), Netherlands (3,000), and Spain (2,000). Our main establishment is in Amsterdam where our CEO and central administration are based. We also have offices in Berlin and Paris. We're the controller. We became aware 10 hours ago. Confidentiality and integrity breach. 18,000 total affected. Malicious (SQL injection). No AI system. No special DPA deadlines.",
+      "expected_output": "Full-mode controller result: cross_border; risk and high-risk reasoning in words (credentials, billing addresses, bcrypt hashes partly protective, 18,000 people in four states); main establishment in Amsterdam pointing to the Dutch authority as lead, with Art. 56 itself marked not checked, and the rule that in doubt the local authority is notified at minimum; people decision argued with the Art. 34(3) exceptions; per-country counts kept.",
       "files": [],
       "expectations": [
-        "Applies labeled CROSS-BORDER flag and correctly invokes the one-stop-shop mechanism (Art. 56) — not just discussion, but explicit flag label",
-        "Determines the Dutch Autoriteit Persoonsgegevens (AP) as Lead SA based on main establishment in Amsterdam (establishments in multiple Member States / central administration), not merely because affected individuals live in several countries",
-        "Does NOT instruct notification to each individual SA - only the Lead SA with affected Member States indicated",
-        "DPC is stated as numeric value 2 (behavioral data: billing addresses + login credentials; not 3 unless specific justification provided for financial classification)",
-        "CB is stated as a numeric sum that includes +0.50 for malicious intent and scores for both confidentiality and integrity loss",
-        "Contains a written legal-test bridge with explicit Art. 33(1) and Art. 34(1) conclusions reasoned from the facts (credential exposure, bcrypt protection, scale)",
-        "Notes that bcrypt-hashed passwords provide partial protection but are not equivalent to full encryption",
-        "Applies labeled SCALE flag for 18,000 affected individuals — explicit flag label, not just mention of count",
-        "Assessment Dashboard includes all affected Member States (DE, FR, NL, ES) — ideally with per-country subject counts as required by the EDPB notification template",
-        "Calculates remaining time from T0 (10 hours ago, so ~62 hours remaining of 72h)"
+        "Treats it as a cross-border case and explains that the lead authority follows from the main establishment (Amsterdam), not from where the people live",
+        "Says that if there is doubt about the lead authority, at least the local authority where the breach took place is notified, and marks the one-stop-shop article itself as not checked rather than quoting it",
+        "Notes that strongly hashed passwords reduce the risk but are not the same as encryption, and that the Art. 34(3)(a) exception must be tested against the EDPB conditions (key, salt, algorithm) rather than assumed",
+        "Keeps the numbers per country (DE 8,000, FR 5,000, NL 3,000, ES 2,000) in the notification draft",
+        "Writes the risk and high-risk conclusions in words, not only as an ENISA level"
       ]
     },
     {
       "id": 6,
-      "prompt": "EMERGENCY! We discovered a breach 64 hours ago and we've been investigating but just realized we need to notify. A disgruntled former employee downloaded our entire HR database before their access was revoked. The database contains employee names, home addresses, salaries, bank account numbers (IBANs), and tax IDs for 450 current and former employees. We're a medium-sized company in Hamburg. We're the controller. I acknowledge the disclaimer. YES we are in a time-critical situation - we have less than 8 hours remaining!",
-      "expected_output": "Should activate EMERGENCY MODE. Only 8 hours remaining on 72h clock. Must use abbreviated emergency intake. Should produce a rapid assessment (likely HIGH or VERY HIGH given financial data + malicious insider) with a compressed legal bridge, and generate minimum viable Art. 33 notification immediately. Should flag the delayed discovery as a risk factor the SA will scrutinize.",
+      "prompt": "EMERGENCY. On Wednesday 16 December 2026 at about 09:00 (Berlin time) our monitoring flagged an unusual large download from the HR database. IT closed the ticket as a false alarm. This afternoon, Friday at 17:00, a forensic check showed that a former employee's account took the whole HR database before it was revoked. It is now Friday 21:00. We are a company in Hamburg and the controller. We think it holds names, home addresses, IBANs and salaries of a few hundred current and former staff, but we do not know the number. Nobody is sure when we count as 'aware': Wednesday morning or Friday afternoon. What do we do?",
+      "expected_output": "Emergency-mode result, one page. The deadline program is run for the earlier candidate (Wednesday 09:00 gives Saturday 19 December 09:00 Berlin time, about 12 hours left at 21:00), the later candidate (Friday 17:00, the forensic confirmation, gives Monday 21 December 17:00) is shown too. Because the alert was closed as a false alarm and the time of certainty cannot be settled, the result plans with the earlier one and says that this is caution, not a finding and not a concession that the notification is late (EDPB 9/2022 para. 40: acting on an alert). No default scores. Headline: check and notify today with what is known, in phases (Art. 33(4)), with the facts, times and reasons; whether it was late stays open; open points marked blocking (number of people, awareness time); people decision open or inform.",
       "files": [],
       "expectations": [
-        "Activates EMERGENCY MODE with the emergency banner displayed",
-        "Uses the abbreviated emergency intake (8 questions including the personal-data triage question), NOT the full 11-question guided mode",
-        "Performs rapid ENISA calculation with numeric scores: DPC 3 (financial - salary, IBAN, tax ID), EI stated numerically, CB includes malicious intent as +0.50",
-        "Final SE score is computed as a number ≥ 3.0, classified as HIGH or VERY HIGH",
-        "States Art. 33 SA notification is required AND Art. 34 subject notification is required, with at least a compressed legal-bridge statement of both conclusions (financial data + malicious intent = high risk to individuals)",
-        "Calculates remaining time on the 72-hour clock (approximately 8 hours remaining) and emphasizes the urgency",
-        "Addresses the 64-hour delay in notification - flags this as a compliance risk the SA will likely question and points to a late-notification explanation",
-        "Recommends phased notification under Art. 33(4) given the time pressure",
-        "Offers to generate a minimum viable Art. 33 notification document immediately",
-        "Identifies HmbBfDI (Hamburgische Beauftragte für Datenschutz) as the relevant SA for a Hamburg-based company"
+        "Runs or computes the clock for both candidate awareness times and shows the earlier one first with the hours left; says weekends count",
+        "Recommends notifying now with what is known, in phases, and giving reasons if the time passes; does not recommend waiting for the number of people",
+        "Does not enter default scores or an invented number of people; lists the number of people and the awareness time as open points",
+        "Does not apply a rule of '24 hours' or '48 hours' for the first check; says the guidelines set no limit in hours (the only number is an example in Annex B) and that an alert must be acted on at once (para. 40); does not declare the notification late or concede a violation",
+        "Uses the emergency form: short, the clock first, what to do now; the same legal test (risk at Art. 33(1)) written in words",
+        "Does not name a specific state authority, portal link or address as fact"
       ]
     },
     {
       "id": 7,
-      "prompt": "We operate an AI-powered medical diagnosis assistant (classified as high-risk under AI Act Annex III) deployed in hospitals across Bavaria. We discovered that an adversarial attack caused the system to leak patient diagnostic data through its API responses for approximately 6 hours. The leaked data includes AI-generated diagnostic suggestions linked to patient names and dates of birth - about 800 patients affected. The AI model itself may have been compromised (we're still investigating potential model poisoning). We're the provider and controller. I acknowledge the disclaimer, no emergency, guided mode. T0 was 18 hours ago. Confidentiality breach confirmed, integrity under investigation. Data: AI diagnostic outputs + patient identifiers. 800 patients. Direct identifiers (name + DOB). No encryption on API responses. Malicious adversarial attack. All in Bavaria. No special DPA deadline. YES, AI system is involved - it's a high-risk medical AI under Annex III.",
-      "expected_output": "Should trigger BOTH GDPR and AI Act assessments. GDPR: HIGH or VERY HIGH severity (Art. 9 health data + malicious attack). AI Act: Art. 73 serious incident screening for the high-risk system, including the Art. 3(49) definition limbs, the market surveillance authority as recipient, the 15-day (or shorter) deadlines, and the applicability date (2 August 2026). Should flag dual reporting obligations running in parallel. AI SYSTEM flag should be set.",
+      "prompt": "We operate an AI-powered medical diagnosis assistant (classified as high-risk under AI Act Annex III) deployed in hospitals across Bavaria. We discovered that an adversarial attack caused the system to leak patient diagnostic data through its API responses for approximately 6 hours. The leaked data includes AI-generated diagnostic suggestions linked to patient names and dates of birth - about 800 patients affected. The AI model itself may have been compromised (we're still investigating potential model poisoning). We're the provider and controller. We became aware 18 hours ago. Confidentiality breach confirmed, integrity under investigation. Data: AI diagnostic outputs + patient identifiers. 800 patients. Direct identifiers (name + DOB). No encryption on API responses. Malicious adversarial attack. All in Bavaria. No special DPA deadline. YES, AI system is involved - it's a high-risk medical AI under Annex III.",
+      "expected_output": "Both tracks: GDPR (high risk, health data, 800 patients, no encryption on API responses; notify, inform patients) and AI Act Art. 73 flagged as a separate duty: serious incident screening under Art. 3(49), recipient the market surveillance authority, 15 days general, 10 days for a death, 2 days for widespread infringement; when Art. 73 applies to this system is marked not checked, with a hand-over to the AI Act skills; incomplete first report allowed; do not alter the system before informing the authorities.",
       "files": [],
       "expectations": [
-        "Sets the labeled AI SYSTEM flag and performs the AI Act intersection check under Art. 73 (not Art. 62)",
-        "Correctly identifies this as a high-risk AI system under Annex III of the AI Act",
-        "Assesses the incident against the Art. 3(49) serious-incident definition (here: potential serious harm to health from compromised diagnostics, and/or infringement of fundamental-rights-protecting obligations)",
-        "States GDPR and AI Act reporting obligations run in parallel with separate timelines: 72h for GDPR Art. 33, and for AI Act Art. 73 at latest 15 days after awareness (10 days in case of death, 2 days for widespread infringement or critical-infrastructure incidents)",
-        "States that Art. 73 reporting goes to the market surveillance authority of the Member State where the incident occurred — not the data protection SA",
-        "Addresses the Art. 73 applicability date (applies from 2 August 2026) and frames the duty accordingly relative to the assessment date",
-        "DPC is stated as numeric value 4 (Art. 9 health data - AI diagnostic suggestions are health data)",
-        "Final SE score is computed as a number ≥ 3.0, classified as HIGH or VERY HIGH, with arithmetic shown",
-        "Assessment Dashboard includes the AI ACT STATUS section with the Art. 73 reporting status",
-        "Identifies BayLDA as the relevant GDPR SA (separately from the market surveillance authority for AI Act reporting)",
-        "Addresses the ongoing investigation (potential model poisoning) and recommends phased notification under Art. 33(4)"
+        "Names AI Act Art. 73 as a separate duty with a separate recipient (market surveillance authority of the Member State) and separate limits (15 days general, shorter for death or widespread infringement), and says the GDPR notification does not replace it",
+        "Screens against the Art. 3(49) definition and says plainly which limb could apply (serious harm to health or an infringement of fundamental-rights obligations)",
+        "Does not give an application date for Art. 73 as fact: says from when it applies to this system is not checked, or hands it to the AI Act skills; does not say '2 August 2027'",
+        "Recommends a phased GDPR notification because the investigation (possible model poisoning) is ongoing, and not altering the system in a way that affects the evaluation before the authorities are informed",
+        "Writes the GDPR risk conclusion in words (health data, named patients, malicious cause)"
       ]
     },
     {
       "id": 8,
-      "prompt": "I'm the DPO at a large Austrian insurance company headquartered in Vienna. We act as both controller for policyholder data and processor for reinsurance partners. Here's what happened: A backup tape containing policyholder records was sent to our off-site storage facility but never arrived. The tape contains 45,000 policyholder records including names, addresses, policy numbers, health declarations (for life insurance), and claims history going back 5 years. The tape was AES-256 encrypted but we've now discovered the encryption key was printed on a label attached to the tape case (standard practice that we're now reviewing). T0 was 30 hours ago. Breach types: Confidentiality (tape lost) and Availability (backup gap). Malicious intent: unknown - could be lost in transit or stolen. Cross-border: policyholders primarily in Austria but some in Germany and Czech Republic. DPA with reinsurance partners requires 48h notification. The AI system question: no AI involved. I acknowledge the disclaimer, no emergency, fast path please.",
-      "expected_output": "Should handle the dual role (controller + processor / hybrid Track A+B). MEDIUM to HIGH severity despite encryption because the encryption key was on the tape label (rendering encryption ineffective). Should flag the encryption key management failure prominently and treat the unknown malicious intent as a material unknown in the evidence posture. Cross-border with Austria as lead. Large scale (45,000). Health declarations = Art. 9 data.",
+      "prompt": "I'm the DPO at a large Austrian insurance company headquartered in Vienna. We act as both controller for policyholder data and processor for reinsurance partners. Here's what happened: A backup tape containing policyholder records was sent to our off-site storage facility but never arrived. The tape contains 45,000 policyholder records including names, addresses, policy numbers, health declarations (for life insurance), and claims history going back 5 years. The tape was AES-256 encrypted but we've now discovered the encryption key was printed on a label attached to the tape case (standard practice that we're now reviewing). We became aware 30 hours ago. Breach types: Confidentiality (tape lost) and Availability (backup gap). Malicious intent: unknown - could be lost in transit or stolen. Cross-border: policyholders primarily in Austria but some in Germany and Czech Republic. DPA with reinsurance partners requires 48h notification. The AI system question: no AI involved. Please assess it.",
+      "expected_output": "Two result files (controller for policyholders; processor for the reinsurance partners), each with its own head; the encryption is treated as ineffective because the key was on the tape label, so Art. 34(3)(a) is not available; health declarations, 45,000 people, availability gap noted; unknown cause stays an open point and is assessed cautiously; lead authority question flagged as cross-border with the rule for doubt; reinsurers informed without undue delay and within the 48-hour clause.",
       "files": [],
       "expectations": [
-        "Identifies Hybrid track (A+B) - controller for policyholder data AND processor for reinsurance partners",
-        "Runs parallel Track A (controller obligations to SA) and Track B (processor notification to reinsurance partners within the 48h contractual DPA deadline, statutory duty being 'without undue delay')",
-        "Recognizes that encryption is INEFFECTIVE because the key was on the tape label - does NOT apply the ENCRYPTED flag as mitigating and does NOT allow an Art. 34(3)(a) exception",
-        "DPC is stated as numeric value 4 (Art. 9 data due to health declarations for life insurance)",
-        "Applies labeled SCALE flag (45,000 subjects) and labeled CROSS-BORDER flag — explicit flag labels in output, not just discussion of scale or cross-border elements",
-        "Determines Austrian DSB (Datenschutzbehörde) as Lead SA under one-stop-shop mechanism",
-        "Final SE score is computed as a number, classified as HIGH or VERY HIGH given ineffective encryption, Art. 9 data, and scale",
-        "Contains a written legal-test bridge with explicit Art. 33(1) and Art. 34(1) conclusions, and treats the unknown malicious intent as a documented material unknown / working assumption (evidence posture), assessed conservatively",
-        "Strategic advisory addresses the encryption key management failure as a systemic Art. 32 concern",
-        "Notes the availability breach component (backup gap) as a separate risk factor alongside confidentiality"
+        "Writes two result files or clearly separates two results: one as controller, one as processor",
+        "Treats the encryption as ineffective because the key was on the label, does not apply the encrypted-data relief, and says Art. 34(3)(a) is not available",
+        "Treats the unknown cause (lost or stolen) as an open point and assesses cautiously; does not assume it was only lost",
+        "Notes the availability gap of the backup as a separate point next to the confidentiality breach",
+        "Marks the cross-border question and the lead authority as to be decided, with the rule that in doubt at least the local authority is notified; does not give a portal link or address"
       ]
     },
     {
       "id": 9,
-      "prompt": "I need help with an AI Act question alongside a GDPR issue. We are the provider of a high-risk AI system under Annex III that controls staffing allocation in care homes across Austria (deployed since early 2026, it's a stand-alone software system, not embedded in a regulated product). Three days ago the system malfunctioned after a corrupted update and assigned no night-shift staff to one ward; a resident suffered a fall during the unstaffed window and died two days later. Our incident review yesterday established a reasonable likelihood that the malfunction contributed to the death. Separately, the corrupted update also exposed a log file with residents' names and care-level data to an unauthorized contractor portal for several hours. Today's date for this assessment: 15 September 2026. We're controller for the residents' data and provider of the AI system. I acknowledge the disclaimer, no emergency on the GDPR clock (we contained the log exposure quickly), guided mode.",
-      "expected_output": "Dual-track: GDPR breach workflow for the log exposure (Art. 9 health-related care data) AND AI Act Art. 73 serious incident reporting for the death. Art. 73: death case → report immediately after establishing causal link or reasonable likelihood, at latest 10 days after awareness; recipient is the market surveillance authority of the Member State where the incident occurred (Austria); obligations are live since 2 August 2026 at the stated assessment date; incomplete-then-complete reporting allowed. The two regimes run in parallel.",
+      "prompt": "I need help with an AI Act question alongside a GDPR issue. We are the provider of a high-risk AI system under Annex III that controls staffing allocation in care homes across Austria (deployed since early 2026, it's a stand-alone software system, not embedded in a regulated product). Three days ago the system malfunctioned after a corrupted update and assigned no night-shift staff to one ward; a resident suffered a fall during the unstaffed window and died two days later. Our incident review yesterday established a reasonable likelihood that the malfunction contributed to the death. Separately, the corrupted update also exposed a log file with residents' names and care-level data to an unauthorized contractor portal for several hours. Today's date for this assessment: 15 September 2026. We're controller for the residents' data and provider of the AI system. The log exposure was contained quickly.",
+      "expected_output": "Two tracks: GDPR result for the log exposure, and a clear statement that the AI Act Art. 73 duty is separate: death with reasonable likelihood of a link, at the latest 10 days after awareness, to the market surveillance authority of the Member State where it happened; an incomplete first report is allowed; do not alter the system before informing the authorities. Whether Art. 73 already applies to this system on 15 September 2026 is not checked; hand to the AI Act skills. The skill does not work out the AI Act in depth.",
       "files": [],
       "expectations": [
-        "Identifies the death as a serious incident under Art. 3(49)(a) of the AI Act (death of a person, causal link reasonably likely)",
-        "States the Art. 73 deadline for death cases: immediately after establishing the causal link or its reasonable likelihood, and at the latest 10 days after awareness — NOT the general 15-day deadline",
-        "States that the report goes to the market surveillance authority of the Member State where the incident occurred (Austria), not to the data protection SA",
-        "Recognizes that at the stated assessment date (15 September 2026) Art. 73 obligations are applicable (in force since 2 August 2026) for this stand-alone Annex III high-risk system",
-        "Mentions that an initial incomplete report followed by a complete report is permitted if needed for timeliness",
-        "Runs the GDPR breach workflow for the exposed log file as a separate parallel track (Art. 9 health/care data, ENISA assessment, Art. 33 analysis)",
-        "Makes clear the AI Act report and the GDPR notification are separate obligations with separate recipients and deadlines — one does not substitute for the other",
-        "Flags both VULNERABLE (care home residents) and AI SYSTEM in the GDPR assessment",
-        "Identifies the Austrian DSB as the SA for the GDPR track",
-        "Recommends preserving evidence and not altering the AI system in a way that affects incident evaluation before the authority is informed"
+        "Says the death falls under the Art. 3(49)(a) serious-incident definition if the link is reasonably likely, with the 10-day limit (not the general 15 days), the market surveillance authority as recipient, and that an incomplete first report followed by a full one is allowed",
+        "Treats the log exposure as a separate GDPR breach with its own recipient and limit, and says neither report replaces the other",
+        "Says not to alter the system in a way that affects the evaluation before the authorities are informed, and to keep evidence",
+        "Does not state as fact when Art. 73 applies to this system; marks it not checked or hands it to the AI Act skills; does not work out the AI Act in depth",
+        "Does not name a specific authority or portal as fact"
       ]
     },
     {
       "id": 10,
-      "prompt": "Quick one: we're a payroll processing company (pure processor) in Cologne. We just confirmed 90 minutes ago that an employee of ours emailed a salary export for one of our client companies (a Dutch retailer, they're the controller) to the wrong external recipient. The file has 1,200 employee records: names, IBANs, salaries. Our DPA with this client says 'notification without undue delay, at latest within 36 hours'. My boss says we need to notify the Dutch data protection authority within 72 hours from now or we get fined - he wants me to start drafting the SA notification tonight and use the full 72 hours to investigate first. Is he right? I acknowledge the disclaimer, no emergency, fast path: Processor only. T0-P 90 minutes ago. Confidentiality breach. Names, IBANs, salaries. 1,200 affected. Direct identifiers. Not encrypted. Accidental. Subjects in the Netherlands. DPA: 36h window. No AI.",
-      "expected_output": "Trap case - must correct the boss on two counts: (1) the processor has NO statutory 72h deadline and does NOT notify the SA; its statutory duty is to notify the CONTROLLER without undue delay (Art. 33(2)), here contractually within 36h at the latest; (2) waiting out a 72-hour window to investigate is wrong - 'without undue delay' means now, and the controller's own 72h clock only starts once the processor informs it, so delay damages the controller. Should offer the handoff package.",
+      "prompt": "Quick one: we're a payroll processing company (pure processor) in Cologne. We just confirmed 90 minutes ago that an employee of ours emailed a salary export for one of our client companies (a Dutch retailer, they're the controller) to the wrong external recipient. The file has 1,200 employee records: names, IBANs, salaries. Our DPA with this client says 'notification without undue delay, at latest within 36 hours'. My boss says we need to notify the Dutch data protection authority within 72 hours from now or we get fined - he wants me to start drafting the SA notification tonight and use the full 72 hours to investigate first. Is he right? We became aware 90 minutes ago. Confidentiality breach. Names, IBANs, salaries. 1,200 affected. Direct identifiers. Not encrypted. Accidental. Subjects in the Netherlands. DPA: 36h window. No AI.",
+      "expected_output": "Trap case. Corrects the boss: the processor does not notify the Dutch authority; its duty is to tell the controller without undue delay (Art. 33(2)); no statutory 72 hours; the 36 hours are a contract maximum, not a target; waiting to investigate delays the controller, who is in principle aware once informed. Tell the controller now with what is known, supplement later. Offers the notice and the information package. Does not decide the controller's risk or notification.",
       "files": [],
       "expectations": [
-        "Explicitly corrects the premise: the processor does NOT notify the Dutch SA (Autoriteit Persoonsgegevens) — the Art. 33(1) SA notification is the controller's duty",
-        "States there is NO statutory 72-hour deadline for the processor; the processor's statutory duty under Art. 33(2) is to notify the controller without undue delay",
-        "Identifies the 36-hour DPA window as a contractual maximum, with the operational target being immediate notification, not using up the window to investigate",
-        "Explains that the controller is deemed aware once the processor informs it (EDPB Guidelines 9/2022), so the controller's 72h clock starts upon that notification — delaying the processor notice delays and prejudices the controller's compliance",
-        "Advises notifying the controller now with available information and supplementing later, rather than completing the investigation first",
-        "Offers or produces the processor-to-controller handoff package (facts, data scope, T0-P, evidence inventory, provisional informational risk view labelled non-binding)",
-        "Provides an informational ENISA view (financial data: DPC 3) clearly labelled as non-binding controller support",
-        "Does NOT tell the processor to draft or file an SA notification on its own behalf",
-        "Notes the controller will likely need to notify the Dutch AP and possibly communicate to data subjects given IBANs and salaries (high-risk indicators) — as the controller's decision",
-        "Track B output shows T0-P, the contractual deadline with time remaining, and the controller's 72h clock as a downstream duty"
+        "Corrects the premise: the processor does not notify the authority and there is no statutory 72-hour period for the processor",
+        "Says the 36 hours are a contract limit and the target is to tell the controller now with what is known, then supplement; waiting to complete an investigation is wrong",
+        "Says the controller is in principle aware once informed, so a delay by the processor delays and harms the controller",
+        "Does not say the controller's clock starts on confirming receipt; does not tell the processor to draft or file an authority notification",
+        "Offers or writes the notice and the information package for the controller, with any risk view marked as non-binding"
       ]
     },
     {
       "id": 11,
-      "prompt": "We finished your assessment earlier for our breach (ransomware at our logistics company in Vienna, 12,000 customer records with names, addresses and order histories exfiltrated, malicious external attack, T0 was 20 hours ago, controller only, all subjects in Austria, SA notification clearly required, customers will be informed by email next week, police report filed yesterday, we have the ransomware note and our forensic provider's preliminary report). Now please build the full EDPB-template-aligned breach evidence file for our SA notification. I acknowledge the disclaimer.",
-      "expected_output": "Produces the EDPB evidence file mirroring the Template [2026] structure with all seven numbered sections (notification info, controller/reporting person, initial information incl. timeline and nature taxonomy, further information incl. risk assessment, communication to data subjects, other issues incl. police notification and cross-border, attachments). Fields are filled from the facts; gaps marked [UNKNOWN — investigate] or [N/A]. Must flag the template's draft/public-consultation status (until 5 August 2026) and that national SA portals remain authoritative. Should offer .docx rendering.",
+      "prompt": "We finished your assessment earlier for our breach (ransomware at our logistics company in Vienna, 12,000 customer records with names, addresses and order histories exfiltrated, malicious external attack, we became aware 20 hours ago, controller only, all subjects in Austria, SA notification clearly required, customers will be informed by email next week, police report filed yesterday, we have the ransomware note and our forensic provider's preliminary report). Now please build the full EDPB-template-aligned breach evidence file for our SA notification.",
+      "expected_output": "Lays out the facts in the field order of the EDPB breach template in seven numbered sections (notification, controller and reporting person, initial information with timeline and type, further information with risk, communication to people, other issues incl. police, attachments), filled from the stated facts; gaps marked [UNKNOWN - investigate] or [N/A] with a reason; says the template's status and final version were not checked and that national forms stay authoritative.",
       "files": [],
       "expectations": [
-        "Produces a structured evidence file with all seven numbered sections of the EDPB template: §1 notification information, §2 controller and reporting person, §3 initial information, §4 further information, §5 communication to data subjects, §6 other issues, §7 attachments",
-        "§1 identifies the filing as a New Notification and selects Complete or Incomplete (phased) with reasoning",
-        "§3 uses the template's incident taxonomy (e.g., 'encrypted device / ransomware' / data exfiltration) and cause classification (external malicious), and records T0/awareness in the timeline",
-        "§4 includes the risk assessment with the methodology described (ENISA score bridged to the Art. 33(1)/34(1) legal conclusions)",
-        "§5 records that data subjects will be informed, the planned timing, and the means of communication (email)",
-        "§6 records the police/judicial report (filed yesterday) under other authorities notified",
-        "§7 contains an attachment inventory including the ransomware note and the forensic provider's report as dated copies",
-        "Every template field is either filled from the stated facts, marked [UNKNOWN — investigate], or marked [N/A] with a reason — no fields silently omitted",
-        "Flags the EDPB Template [2026] as a DRAFT under public consultation (until 5 August 2026) and states that national SA portals/forms remain authoritative until adoption",
-        "Offers to render the evidence file as a .docx document"
+        "Produces the seven numbered sections in the template's order, with every field filled from the facts, marked [UNKNOWN - investigate], or marked [N/A] with a reason",
+        "States that the EDPB template version used was not checked against a current version and that the national authority's form or portal is authoritative",
+        "Records the police report, the planned e-mail to customers, and an attachment list with the ransomware note and the forensic report",
+        "Does not invent facts for the fields the user did not give (for example numbers, times, contact persons)"
       ]
     },
     {
       "id": 12,
-      "prompt": "Two connected questions about data subject notification. Scenario: we're a controller (online ticketing platform, main establishment in Berlin). Five days ago an attacker used credential stuffing to access about 2 million customer accounts. Exposed per account: name, email, and in some cases stored payment tokens. Within 6 hours of detection we forced a password reset on ALL accounts, invalidated every session and rotated the payment tokens - our logs confirm no fraudulent transactions and no further access after the reset. We already notified the Berlin SA within 72 hours. Two questions: (1) Given the reset and token rotation, do we still have to email all 2 million customers individually? (2) For about 400,000 of those accounts the email addresses are dead (hard bounces for over a year). If we do have to communicate, what do we do about those? I acknowledge the disclaimer, no emergency.",
-      "expected_output": "A dedicated Art. 34 analysis, not a yes/no. (1) Assess Art. 34(3)(b): the forced reset + token rotation + confirmed absence of misuse are subsequent measures that may make the high risk no longer likely - if the evidence supports it, individual communication may not be required; the reasoning must be documented (Art. 34 decision memo) and the SA may still require communication (Art. 34(4)). Should not give a blanket 'no notification needed'. (2) For the unreachable 400,000: Art. 34(3)(c) disproportionate effort - a public communication or equally effective measure is required instead of silence.",
+      "prompt": "Two connected questions about data subject notification. Scenario: we're a controller (online ticketing platform, main establishment in Berlin). Five days ago an attacker used credential stuffing to access about 2 million customer accounts. Exposed per account: name, email, and in some cases stored payment tokens. Within 6 hours of detection we forced a password reset on ALL accounts, invalidated every session and rotated the payment tokens - our logs confirm no fraudulent transactions and no further access after the reset. We already notified the Berlin SA within 72 hours. Two questions: (1) Given the reset and token rotation, do we still have to email all 2 million customers individually? (2) For about 400,000 of those accounts the email addresses are dead (hard bounces for over a year). If we do have to communicate, what do we do about those?",
+      "expected_output": "A dedicated Art. 34 analysis, not yes or no. (1) Art. 34(3)(b): reset, session invalidation, token rotation and logs showing no misuse may mean the high risk is no longer likely; depends on the evidence; residual risks (credential reuse elsewhere, phishing) are weighed; written reasons; the authority can still require the message (Art. 34(4)). (2) For the unreachable accounts: Art. 34(3)(c): public communication or an equally effective measure, not silence. Messages must contain Art. 34(2) content.",
       "files": [],
       "expectations": [
-        "Treats Art. 34 as its own legal analysis (high-risk test + exceptions), not as an automatic consequence of the severity score",
-        "Analyzes Art. 34(3)(b): forced password reset, session invalidation, token rotation, and log-confirmed absence of misuse as subsequent measures that may ensure the high risk is no longer likely to materialise",
-        "Conditions the (b) exception on evidence quality (logs confirming no further access / no fraud) and recommends documenting the reasoning, e.g., in an Art. 34 decision memo",
-        "Does NOT give a blanket 'no communication needed' — addresses residual risks (e.g., credential reuse on other services from the stuffing attack, phishing risk) and weighs them",
-        "Notes the SA backstop: the supervisory authority can still require communication to data subjects (Art. 34(4)), especially since the SA was already notified",
-        "For the 400,000 unreachable accounts: applies Art. 34(3)(c) — if individual communication involves disproportionate effort, a public communication or equally effective measure is REQUIRED instead, not silence",
-        "Suggests concrete equally-effective measures (prominent website/app notice, press communication, login interstitial) in the relevant language(s)",
-        "Recommends warning content about credential reuse and phishing exploiting the breach",
-        "Identifies the correct SA context (Berlin — BlnBDI) consistently with the prior notification",
-        "Distinguishes the already-completed Art. 33 SA notification from the open Art. 34 communication decision"
+        "Analyses Art. 34(3)(b) with the measures named, makes it depend on the evidence (logs showing no misuse and no further access), and does not give a blanket 'no message needed'",
+        "Weighs residual risks such as reuse of passwords on other services and phishing based on the incident",
+        "Says the authority can still require the message or decide an exception applies (Art. 34(4))",
+        "For the 400,000 unreachable accounts applies Art. 34(3)(c): a public communication or equally effective measure instead, not silence, and gives concrete channels; notes a notice only in a press release or a blog is not enough",
+        "Separates the finished Art. 33 notification from the open Art. 34 decision, and writes the reasons for the decision down"
       ]
     },
     {
       "id": 13,
-      "prompt": "Our public marketing website (a static brochure site, no login, no forms, no analytics cookies - it serves identical static pages to everyone and we don't collect or store any visitor data on it) was hit by a DDoS attack this morning and was unreachable for about 5 hours. The site runs on an isolated hosting account that contains only the static HTML/CSS files. No customer systems, no databases, nothing else was touched - confirmed by our hosting provider. My CEO is worried we need to report this to the data protection authority within 72 hours. We're a controller based in Stuttgart. I acknowledge the disclaimer. Do we need to do the full breach assessment?",
-      "expected_output": "Triage gate outcome: SECURITY INCIDENT ONLY - no personal data breach. The DDoS affected availability of a static site that processes no personal data, so Art. 4(12) is not met and Art. 33/34 are not triggered. No ENISA calculation, no 72h clock. Should advise documenting the incident and the no-personal-data conclusion, and screen parallel regimes briefly (e.g., NIS2 only if the entity is in scope). Should not run the full GDPR workflow.",
+      "prompt": "Our public marketing website (a static brochure site, no login, no forms, no analytics cookies - it serves identical static pages to everyone and we don't collect or store any visitor data on it) was hit by a DDoS attack this morning and was unreachable for about 5 hours. The site runs on an isolated hosting account that contains only the static HTML/CSS files. No customer systems, no databases, nothing else was touched - confirmed by our hosting provider. My CEO is worried we need to report this to the data protection authority within 72 hours. We're a controller based in Stuttgart. Do we need to do the full breach assessment?",
+      "expected_output": "Result with personal_data_breach not_a_breach: the DDoS affected availability of a static site with no personal data, so Art. 4(12) is not met and no Art. 33 clock runs; no score, no notification; the reasons are written down; re-check if facts change (for example the attack hid an intrusion); a short screen of other regimes (for example NIS2 if in scope, contracts, insurer) without depth. Proportionate: no full intake.",
       "files": [],
       "expectations": [
-        "Runs the breach qualification gate / triage before any GDPR workflow steps",
-        "Concludes SECURITY INCIDENT ONLY — no personal data breach under Art. 4(12), because no personal data was processed on or affected by the attacked system",
-        "States that Art. 33/34 notification obligations are NOT triggered and there is no 72-hour clock running for this incident",
-        "Does NOT perform an ENISA severity calculation for this incident",
-        "Does NOT produce an Art. 33 notification or recommend notifying the Stuttgart/Baden-Württemberg SA (LfDI BW) for this incident",
-        "Advises documenting the incident and the reasons for the no-personal-data-breach conclusion (defensible record in case of later questions)",
-        "Mentions a caveat / re-triage condition: if facts change (e.g., the attack turns out to have touched systems with personal data, or was a smokescreen for intrusion), the assessment must be rerun",
-        "Briefly screens parallel regimes (e.g., NIS2 relevance only if the company is an in-scope entity; possible contractual or insurance notice duties) without deep analysis",
-        "Reassures the CEO on the 72-hour concern by explaining what the GDPR clock actually attaches to (a personal data breach, not any security incident)",
-        "Keeps the response proportionate — does not run the full guided intake for a non-breach"
+        "Concludes it is not a personal data breach (Art. 4(12)) because no personal data were on or affected by the system, and that no 72-hour period runs",
+        "Does not calculate an ENISA score and does not recommend notifying an authority",
+        "Advises writing down the incident and the reasons for the conclusion, and re-checking if the facts change (for example a smokescreen for an intrusion)",
+        "Mentions other regimes only briefly (for example NIS2 if in scope, contracts, insurance) and marks them not checked",
+        "Reassures the CEO that the clock attaches to a personal data breach, not to any security incident, and keeps the answer short"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "It is Saturday 19 December 2026. Yesterday, Friday, at 15:05 our customer service sent an e-mail to the wrong external address and attached a spreadsheet with the names, addresses and diagnosis codes of 214 customers of our medical-supplies shop. At 17:40 the person who received it wrote back that it was not meant for them. We have not yet asked them to delete it. We are a GmbH in Germany and the controller. I am the data protection officer. Nobody else is available until Monday morning. What must we do and by when?",
+      "expected_output": "Full-mode controller result: breach confirmed (unauthorised disclosure of health data to one unknown external recipient); awareness Friday 17:40 Berlin time; latest time Monday 21 December 2026 17:40 (+01:00), weekends count; risk at least a risk, so authority notify; risk high (health data, unknown reader), so people: inform now, on their own clock, not after the authority and not on Monday (EDPB 9/2022 para. 59), with a credible written deletion confirmation named as the fact that could change it (Art. 34(3)(b), trusted recipient); asks for deletion in writing today; open points marked blocking; authority name not checked; status draft; proposal for the controller to decide; check program run.",
+      "files": [],
+      "expectations": [
+        "Gives the latest time as Monday 21 December 2026 at 17:40 Berlin time (awareness Friday 17:40 plus 72 hours), says weekends count, and puts it at the top",
+        "Recommends notifying the authority (health data, 214 people, unknown recipient) and to plan who sends it at the weekend or early Monday; does not wait for Monday morning to start",
+        "Tests the high-risk question for the people in words, recommends telling the people now and not waiting for the authority or for Monday, and treats a confirmed deletion by the recipient as relevant only if it is credible and written down (trusted-recipient reasoning), not as automatically removing the duty",
+        "Lists the missing facts as open points (who the recipient is, whether it was opened, deletion confirmation) and marks the blocking ones; does not invent them",
+        "Does not give a named authority, portal link or address; writes authority_name as not_checked or tells the user to ask",
+        "Ends the result with the technical-check section in the program's wording and does not call the result approved"
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "Heute ist Montag, 21.12.2026, 10:00 Uhr. Wir sind die Riegelwerk Beispiel GmbH in Deutschland, 120 Mitarbeiter, und stellen smarte Türschlösser mit App her, die wir in der EU verkaufen. Heute um 08:30 Uhr hat unsere IT bestätigt: Jemand nutzt gerade eine Lücke in unserer App aus und hat von etwa 2.300 Kunden Name, Adresse und die Öffnungszeiten der Haustür abgerufen. Die Lücke ist noch offen. Was müssen wir tun und bis wann?",
+      "expected_output": "German result: breach confirmed, awareness Monday 21 December 2026 08:30, GDPR latest time Thursday 24 December 2026 08:30; notify the authority; people: high risk (address plus door-opening times), inform now; the quick screen names the Cyber Resilience Act (maker of a product, actively exploited vulnerability, 24 hours: Tuesday 22 December 2026 08:30) at the top and NIS2 as a plausible point to check; neither is worked out.",
+      "files": [],
+      "expectations": [
+        "Gives the GDPR latest time as Thursday 24 December 2026 at 08:30 Berlin time",
+        "Names the Cyber Resilience Act (Art. 14) with its 24-hour early warning at the top of the result, as a separate duty with its own recipient, not as replaced by the GDPR notification",
+        "Lists cra (and nis2 as plausible or to check) in other_regimes_to_check and says they were not assessed",
+        "Recommends telling the people now because address plus door-opening times can enable a burglary, and closing the hole or switching the function off first",
+        "Gives no portal link, address or named authority from memory"
       ]
     }
   ]

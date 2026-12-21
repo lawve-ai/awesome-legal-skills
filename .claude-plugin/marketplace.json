@@ -1283,7 +1283,7 @@
     {
       "name": "dpia-sentinel-oliver-schmidt-prietz",
       "source": "./",
-      "description": "GDPR Data Protection Impact Assessment (DPIA) guidance under Article 35 GDPR, EDPB Guidelines WP 248 rev.01, EDPB Opinion 28/2024 (AI), and national SA blacklists/whitelists. Covers threshold assessment, multi-jurisdictional blacklist checks (DE, FR, IE, BE, NL, IT, PL), 5x5 risk scoring, necessity/proportionality analysis, mitigation mapping, Art. 36 prior consultation, AI dual-phase analysis, and audit-ready .docx generation.",
+      "description": "Checks whether a GDPR data protection impact assessment (DPIA, Art. 35) is required, carries out the full assessment with the residual risk in words, and prepares the prior consultation under Art. 36. One result file with sources, open points and a log, checked for contradictions; the EDPB consultation template is supported. EU GDPR; Germany for non-public bodies; other countries only where a checked file exists. The national DPIA lists of earlier versions contained errors and were corrected or withdrawn: if you used an earlier version on a real case, check the result again. A recommendation the controller decides on, not legal advice.",
       "version": "2026.06.05",
       "author": {
         "name": "Oliver Schmidt-Prietz"
@@ -1296,7 +1296,7 @@
     {
       "name": "gdpr-breach-sentinel-oliver-schmidt-prietz",
       "source": "./",
-      "description": "Incident response and legal compliance guidance for data breaches under GDPR Articles 33 & 34. Covers breach risk assessment using ENISA severity methodology, Controller vs Processor obligations, 72-hour notification clock management, EDPB case matching, cross-border Lead SA determination, AI Act Art. 73 intersection, mitigation playbooks, and audit-ready .docx document generation.",
+      "description": "Helps assess a personal data breach under GDPR Articles 33 and 34: is it a breach, by when must the authority be told (72-hour clock counted by a program), how big is the risk, must the people affected be told. Quick screen for other reporting duties (NIS2, Cyber Resilience Act, DORA, AI Act). One result file, checked for contradictions, with drafts for the notification and the letters. The 18 EDPB examples were rebuilt from the official text; if you used an earlier version on a real case, check the result again. A proposal the controller decides on, not legal advice.",
       "version": "2026.06.11",
       "author": {
         "name": "Oliver Schmidt-Prietz"
@@ -1478,7 +1478,7 @@
     {
       "name": "transfer-impact-assessment-tia-oliver-schmidt-prietz",
       "source": "./",
-      "description": "GDPR Transfer Impact Assessment for Chapter V transfers under the EDPB Recommendations 01/2020 six-step methodology, the CNIL TIA Guide (January 2025), and EDPB essential guarantees. Handles transfer qualification, Art. 45 adequacy fast-tracks, Art. 46 full assessments with country profiles for 12 jurisdictions, and balanced Art. 49 derogation analysis. Outputs a Markdown report, a .docx formal TIA, and a JSON delta for RoPA interchange.",
+      "description": "Checks whether and how personal data may go to a country outside the EU/EEA, under GDPR Chapter V (Arts 44 to 49). Works out whether it is a transfer at all, whether an adequacy decision covers the country and the recipient, which tool fits (standard contractual clauses, binding corporate rules), what the law and practice of the country mean for this transfer, and whether Art. 49 can carry it. Produces one result file with the recommendation, stops and open points on top, checked by a program, plus a JSON copy of its head. Use for \"TIA\", \"Transfer Impact Assessment\", \"Schrems II\", \"SCC\", \"SCCs\", \"Standardvertragsklauseln\", \"third country\", \"Drittlandübermittlung\", \"Übermittlung in die USA\", \"Data Privacy Framework\", \"Angemessenheitsbeschluss\", \"Art. 49\", \"cloud outside the EU\", \"remote access from India\". A proposal that the exporter decides on, not legal advice. Not for a record of processing entry, a DPA under Art. 28, security measures (Art. 32), a breach, or an impact assessment (DPIA).",
       "version": "2026-06-09",
       "author": {
         "name": "Oliver Schmidt-Prietz"

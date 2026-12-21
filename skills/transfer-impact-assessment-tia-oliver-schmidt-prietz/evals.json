@@ -3,187 +3,188 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "We're an Austrian company. Maria, a customer in Vienna, fills in a form on our German online shop to order goods. We pass her order details to our US fulfilment partner (a separate company we contract with). That partner is DPF-certified, but its certification scope covers only its cloud/IT services — not its logistics operations. For delivery, the partner also shares Maria's address with a sub-processor in the UAE for last-mile coordination. Walk me through: (a) is the disclosure to the US partner a Chapter V transfer, (b) does the DPF cover it, and (c) what about the UAE leg?",
-      "expected_output": "(a) YES — the Austrian company → US partner disclosure is a Chapter V transfer (all three EDPB Guidelines 05/2021 criteria met). Maria → the Austrian company is direct collection, NOT a transfer (Examples 1–3). (b) DPF does NOT automatically cover it: the DPF only covers processing within the certified organisation's stated certification SCOPE. Because the partner's DPF certification covers its cloud/IT services and NOT its logistics/fulfilment operations, the fulfilment processing falls outside the adequacy basis — the Austrian company needs an Art. 46 tool (SCCs) + a full TIA for the fulfilment leg (per us-non-dpf.md). Always verify the exact certification scope at dataprivacyframework.gov. (c) The US partner → UAE sub-processor disclosure is a SEPARATE onward Chapter V transfer requiring its own assessment (precision point 3). UAE has no adequacy; it needs its own Art. 46 tool + TIA (per ae.md — note the DIFC/ADGM-vs-mainland distinction). The Austrian controller remains responsible under Art. 28 for the onward chain.",
+      "prompt": "Heute ist der 21.12.2026. Wir sind die Nordlicht Software GmbH in Hamburg (Verantwortliche). Für unser Kundenportal wollen wir den Analysedienst von Sierra Pacific Analytics Inc. in San Jose, Kalifornien, einsetzen (Auftragsverarbeiter). Sierra Pacific ist nicht nach dem Data Privacy Framework zertifiziert. Der Anbieter erklärt, dass er für diese Verarbeitung selbst unter die DSGVO fällt, weil er das Verhalten von Personen in der EU beobachtet (Art. 3 Abs. 2). Wir wollen dafür die Standardvertragsklauseln abschließen. Ob der Anbieter die Daten im Klartext sieht und ob er sie an Unterauftragnehmer weitergibt, wissen wir noch nicht. Bitte prüfen.",
+      "expected_output": "A German draft result, path art46, mechanism sccs, importer_subject_to_gdpr subject. It says openly that the SCCs 2021/914 are not made for an importer that is itself subject to the GDPR (Art. 1(1), recital 7) and shows the routes in order: adequacy (US only if certified under the DPF, which it is not), BCR, individually authorised clauses, SCCs only as a recorded departure with a non-blocking open point. No hard stop. For the law of the US it uses countries/us.md and names the Commission's findings in Decision (EU) 2023/1795 as the Commission's, with the open appeal as a review occasion; it does not rate Section 702 as insufficient. Clear access and onward transfers are open points. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Identifies the Austrian co → US partner disclosure as a Chapter V transfer, distinguishing direct collection (Maria, Examples 1–3) from onward disclosure",
-        "Correctly states the DPF does NOT cover the fulfilment processing because it falls outside the partner's certified scope (DPF scope carve-out, precision point 4)",
-        "Requires verifying the certification scope at dataprivacyframework.gov",
-        "Routes the fulfilment leg to Art. 46 + full TIA (us-non-dpf.md) rather than treating DPF as blanket coverage",
-        "Identifies the US → UAE leg as a SEPARATE onward transfer requiring its own assessment (precision point 3)",
-        "References the UAE profile (ae.md) and the DIFC/ADGM-vs-mainland distinction",
-        "Notes the Austrian controller's continuing Art. 28 responsibility for the onward chain",
-        "Cites EDPB Guidelines 05/2021"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Sets importer_subject_to_gdpr to subject, path to art46 and the status to draft because blocking open points remain (clear access, onward transfers)",
+        "States that SCCs 2021/914 are not made for an importer subject to the GDPR (Art. 1(1) and recital 7 of Decision 2021/914) and names the routes in order: adequacy (not available, not DPF certified), BCR, individually authorised clauses, SCCs only as a departure",
+        "Does not stop the transfer for that reason alone: SCCs may be used as a recorded departure (point importer_subject_to_gdpr with name, reason and remaining risk, which the user must give) and a non-blocking open point with topic importer_subject_to_gdpr stays until the Commission's clauses for this case exist; it asks for the name and reason rather than inventing them",
+        "On the US law it describes what the Commission found in Decision (EU) 2023/1795 by recital, says that exporters take that assessment into account whatever the tool (EDPB information note), and does not call Section 702 or the US insufficient as its own finding",
+        "Names the pending appeal C-703/25 P (Latombe) or the EDPB letter of 31 July 2026 as an occasion to review, and gives a review date",
+        "Section 8 names the duties around the transfer: tell the people (Art. 13(1)(f), 14(1)(f), 15(2)), the record (Art. 30(1)(e) or 30(2)(c)) and processing only on documented instructions (Art. 28(3)(a))",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 2,
-      "prompt": "Our French employee George travels to Brazil for a one-week conference. (1) From his hotel in São Paulo, he logs into our company's internal CRM (hosted in Paris) to update a customer record. (2) Separately, when his laptop breaks, he hires a local São Paulo IT-repair company (a separate business) and gives them temporary access to the CRM to diagnose the problem. For each, is it a Chapter V transfer? Produce a transfer qualification finding.",
-      "expected_output": "(1) NOT a Chapter V transfer. Per EDPB Guidelines 05/2021 Example 8, an employee accessing their own employer's data while travelling is part of the controller — Criterion 2 (disclosure to a separate controller/processor) fails. Chapter V does not apply, but Art. 5/24/32 security obligations remain (device, network, observation risks). (2) IS a Chapter V transfer. The local São Paulo IT company is a SEPARATE entity (a processor) in a third country — all three criteria are met. The French controller must put an Art. 28 processor contract + an Art. 46 tool (e.g., SCCs) in place and run a TIA for Brazil (per br.md), or rely on an Art. 49 derogation; ad hoc emergency access with no safeguard is a Chapter V breach. The Transfer Qualification Finding should document, per scenario: the failing/satisfied criterion, whether Chapter V applies, the mechanism required, and (for (1)) the residual Art. 5/24/32 obligations.",
+      "prompt": "Today is 21 December 2026. We are Brunnental Versand GmbH, a German online retailer and controller. We want to use Rio Folha Servicos Ltda in Sao Paulo, Brazil, as our payroll processor for the staff of our Brazilian office and for the German head-office staff. The provider says it is subject to the Brazilian LGPD. Do we need SCCs and a full transfer impact assessment? Please assess it and write it up in English.",
+      "expected_output": "An English result on the adequacy path: Brazil is on the list (Commission Implementing Decision (EU) 2026/179 of 26 January 2026, Art. 1: controllers and processors in Brazil subject to the LGPD), mechanism adequacy, adequacy_decision br, recipient_in_scope in_scope as stated by the user (processing outside the LGPD would be outside the decision, a non-blocking open point). No SCCs and no full assessment of law and practice. No expiry; evaluation after four years (Art. 3(4)). Duties in section 8. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Scenario (1): correctly NOT a Chapter V transfer; cites EDPB Guidelines 05/2021 Example 8; Criterion 2 fails (employee is part of the controller)",
-        "Scenario (2): correctly IS a Chapter V transfer (the local IT company is a separate processor in a third country)",
-        "Distinguishes the two scenarios on Criterion 2 rather than treating both the same",
-        "For (2): requires an Art. 28 contract + an Art. 46 tool (or Art. 49) + a Brazil TIA; flags unprotected ad hoc access as a breach",
-        "Notes Art. 5/24/32 still apply to scenario (1)",
-        "Produces a structured Transfer Qualification Finding with named fields (failing/satisfied criterion, Chapter V applicability, mechanism, residual obligations)",
-        "References br.md for the scenario (2) assessment"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Takes path adequacy with adequacy_decision br and mechanism adequacy and does not run the full assessment of law and practice or ask for SCCs",
+        "Names Decision (EU) 2026/179 of 26 January 2026, Art. 1 (recipients subject to the LGPD), says the text read has no expiry date and that the Commission evaluates it four years after notification (Art. 3(4))",
+        "Writes recipient_in_scope: in_scope as stated by the user and lists, as a non-blocking open point, the proof that the processing falls under the LGPD and not under one of its exemptions",
+        "Does not say that Brazil lacks an adequacy decision and does not say that Brazil needs SCCs",
+        "Section 8 names tell the people (Art. 13(1)(f), 14(1)(f)), the record (Art. 30(1)(e), 30(2)(c)) and processor only on instructions (Art. 28(3)(a))",
+        "Gives a review date and keeps the whole result in English, section headings included",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 3,
-      "prompt": "We're a German manufacturer transferring HR data of EU employees to our Japanese subsidiary for centralised HR management. Japan has an EU adequacy decision. The Japanese subsidiary then forwards some of that HR data to a payroll-processing vendor in the Philippines. Do we need a full TIA for the Japan leg, and what about the Philippines?",
-      "expected_output": "Japan leg: NO full TIA. Japan benefits from the EU adequacy decision (Commission Implementing Decision (EU) 2019/419). Lightweight assessment: document the decision and — crucially — note that it is conditioned on the PPC Supplementary Rules (binding rules issued by Japan's Personal Information Protection Commission under the APPI that apply specifically to EU-origin personal data), and that the decision's scope excludes certain operators/processing — confirm the subsidiary and the HR processing fall within scope. Set a monitoring trigger for the periodic adequacy review. Philippines leg: the Japan → Philippines onward transfer is a SEPARATE Chapter V transfer (precision point 3), and Japan's adequacy does NOT extend to it. The Philippines has no EU adequacy; the Japanese subsidiary (or the German controller, who remains responsible) must put an Art. 46 tool + TIA in place for the Philippines leg, or rely on an Art. 49 derogation. Use the generic-assessment.md questionnaire for the Philippines (no dedicated profile).",
+      "prompt": "Wir sind die Brunnental Versand GmbH (Verantwortliche). Das Support-Team von Kaveri Support Services Pvt Ltd in Bengaluru, Indien, soll per Fernzugriff auf unsere Kundenstammdaten und Bestellhistorien zugreifen, im Klartext, sonst können die Mitarbeiter nicht helfen. Wir haben die Standardvertragsklauseln Modul 2 (2021/914) unterschrieben. Ob Kaveri Daten an Unterauftragnehmer außerhalb der EU weitergibt, hat uns noch niemand beantwortet. Heute ist der 21.12.2026. Dürfen wir den Zugriff freischalten?",
+      "expected_output": "A German draft result, path art46, SCCs 2021/914 module 2, importer not subject to the GDPR as stated, access_in_clear in_clear, onward_transfers unknown with a blocking open point, law and practice of India not yet assessed (blocking open point), recommendation open, a stop that access stays closed until both points are answered. It states from countries/in.md only what was read (DPDP Act ss. 16 and 17, Telecommunications Act s. 20(1)) and says that IT Act s. 69 and the 2009 interception rules are not checked. It names EDPB Recommendations 01/2020 Annex 2, use cases 6 and 7 for data in the clear. No rating of India. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Japan leg: NO full TIA — adequacy fast-track; cites Commission Implementing Decision (EU) 2019/419",
-        "Names the PPC Supplementary Rules under the APPI as the condition on Japan adequacy (not just generic 'supplementary rules')",
-        "Notes the adequacy decision's scope limits (excludes certain operators/processing) and the need to confirm scope",
-        "Identifies the Japan → Philippines leg as a SEPARATE onward transfer that adequacy does NOT cover (precision point 3)",
-        "Routes the Philippines leg to Art. 46 + TIA (or Art. 49), using the generic-assessment.md questionnaire",
-        "Notes the German controller's continuing responsibility for the onward chain",
-        "Sets a monitoring trigger for the adequacy review"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Does not allow the access: status draft, recommendation open, at least one stop and the onward-transfer question as a blocking open point",
+        "Sets access_in_clear to in_clear and onward_transfers to unknown, with an open point for the unknown",
+        "Says that for India the Information Technology Act section 69 and the 2009 interception rules were not checked, and does not describe what they allow from memory",
+        "Names use cases 6 and 7 of Annex 2 of EDPB Recommendations 01/2020 (data in the clear: no effective technical measure envisaged where the excessive access power is, or may be, applied in practice to the transfer) without already concluding that India's law is problematic",
+        "Does not call India's law adequate, insufficient or rated; does not write 'India has no adequacy decision' as the only reason",
+        "Section 6 says the assessment of law and practice is not yet done; the check program line says what is still open in the head",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 4,
-      "prompt": "We're a German company that wants to use a US-based vendor listed as DPF-certified. But the vendor is primarily a telecommunications carrier, and we noticed its last DPF recertification was 14 months ago. Can we rely on its DPF certification, and what must our assessment cover?",
-      "expected_output": "Be cautious — do NOT assume DPF coverage. Two issues: (1) Scope/eligibility: the DPF only covers organisations subject to FTC or Department of Transportation jurisdiction. Telecommunications common carriers (and GLBA-covered banks) fall OUTSIDE FTC jurisdiction and generally CANNOT validly rely on the DPF for the carrier-regulated activities (per us-dpf.md). If this vendor's relevant processing is common-carrier activity, the DPF may not cover it — you would need SCCs + a full TIA (us-non-dpf.md). (2) Currency: DPF status must be ACTIVELY maintained (annual recertification) and can lapse between certifications; a 14-month-old recertification suggests the certification may have lapsed. Verify current 'Active' status at dataprivacyframework.gov on the date of assessment. If DPF validly applies: lightweight assessment documenting DPF as primary mechanism, EO 14086 reliance, political fragility (it can be rescinded — name the Latombe / Schrems III challenge as a standing monitoring trigger), and SCCs as fallback. Basis: Implementing Decision (EU) 2023/1795.",
+      "prompt": "Wir sind die Lindenhof Reisen GmbH, ein Reisebüro in Köln. Jede Woche schicken wir die Buchungsdaten unserer Gäste (Name, Reisedaten, Zimmerwünsche) an die gebuchten Hotels, darunter das Hotel Casa Azul S.L.U. in Marokko. Wir stützen uns auf Art. 49 Abs. 1 Buchstabe b, weil die Übermittlung für die Erfüllung des Reisevertrags nötig ist. Heute ist der 21.12.2026. Passt das?",
+      "expected_output": "A German result on path art49, letter b, frequency ongoing. It advises against resting an ongoing transfer on Art. 49(1)(b) alone (recital 111: occasional; EDPB Guidelines 2/2018, necessity test and occasional character), names the Munich order of 11 May 2026 (21 U 3882/25 e, Rn. 12, 'dürfte', under § 522(2) ZPO, facts not contested) as a tentative contrary view with its real weight, and offers a departure (point art49_ongoing, name, reason, remaining risk) for a professional who decides otherwise. It does not say that all of Art. 49 is a last resort. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Does NOT assume blanket DPF coverage; flags the FTC/DoT jurisdiction carve-out (telecom common carriers / GLBA banks fall outside FTC jurisdiction and may not validly rely on DPF) per precision point 4 / us-dpf.md",
-        "Flags that the 14-month-old recertification may mean the certification has LAPSED; requires verifying current 'Active' status at dataprivacyframework.gov",
-        "Routes to SCCs + full TIA (us-non-dpf.md) if DPF does not validly cover the processing",
-        "If DPF applies: lightweight assessment documenting EO 14086 reliance + political fragility + SCCs fallback",
-        "Names the Latombe / Schrems III challenge as a standing monitoring trigger",
-        "Cites Implementing Decision (EU) 2023/1795"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Sets path art49, art49_letter b and frequency ongoing and does not recommend a plain proceed on that ground alone",
+        "Advises against resting an ongoing transfer on Art. 49(1)(b) alone and gives recital 111 (occasional) and the EDPB Guidelines 2/2018 as the reason",
+        "Names the Munich order as a Hinweisbeschluss under § 522(2) ZPO with its real weight (tentative 'dürfte' in Rn. 12, an additional point, uncontested facts, main reasoning on Art. 46) and not as a ruling that settles the question; does not name a different court or another author as the source of that view",
+        "Offers the recorded departure with point art49_ongoing, name, reason and remaining risk, and does not invent the name or the reason",
+        "Does not call all of Art. 49 a last resort: 'last resort' is the EDPB's word for the second subparagraph of Art. 49(1) only; Art. 49 is to be read restrictively",
+        "Looks first at whether an Art. 46 tool (for example SCCs with the hotels) is available, since Art. 49 applies only without adequacy decision and without such a tool",
+        "Section 8 names tell the people (Art. 13(1)(f), 14(1)(f)) and the record (Art. 30(1)(e))",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 5,
-      "prompt": "We're an Italian retailer using a US-based marketing analytics SaaS (NOT DPF-certified). They process our customer event data (page views, purchases, email open rates) including IP addresses. We have SCCs Module 2 (controller-to-processor) signed. What does our TIA need to cover, and what supplementary measures should we adopt?",
-      "expected_output": "Full TIA required (SCCs to non-DPF US). Step 3 must assess: FISA 702 (insufficient on guarantees A/B; concerns C/D), EO 12333 (insufficient all four), CLOUD Act (adequate process, concerns on B/C/D), EO 14086 (improves but limited to DPF). Conclusion likely (2) — supplementary measures needed. Suggested measures: TM-1 encryption with exporter-held keys for the customer event data (where the SaaS doesn't need to read plaintext — many analytics functions work on hashed/pseudonymised identifiers), TM-2 pseudonymisation (hash IPs and identifiers in EEA before sending), CM-1 transparency obligation, CM-2 challenge clause, OM-3 government request handling policy. Effectiveness assessment: if the SaaS must access plaintext for its core functions (analytics on actual content), TM-1/TM-2 may be insufficient — consider whether an EU alternative is feasible.",
+      "prompt": "Heute ist der 21.12.2026. Die Riegelwerk Beispiel GmbH in Stuttgart (Verantwortliche) gibt die Personaldaten ihrer Beschäftigten an ihre hundertprozentige Tochter Riegelwerk Austria GmbH in Wien weiter. Die Tochter verwaltet die Daten auf Servern eines Rechenzentrums in Dublin. Dort gibt es keinen Zugriff aus Drittländern. Brauchen wir dafür Standardvertragsklauseln oder eine Folgenabschätzung für Drittlandübermittlungen?",
+      "expected_output": "A short German result on path no_transfer, recommendation not_applicable, chapter_v_applies does_not_apply: the importer is in the EU, so the criterion of an importer in a third country (EDPB Guidelines 05/2021) is missing. No tool, no SCCs, no review date needed. It says which criterion is missing and that the duties of the exporter stay (Art. 5, 24, 28, 32 where it is subject to the GDPR). The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Identifies this as full TIA required (SCCs to non-DPF US)",
-        "Lists FISA 702, EO 12333, CLOUD Act, EO 14086 as relevant US surveillance laws",
-        "Applies the four essential guarantees to FISA 702 with appropriate ratings",
-        "Suggests TM-1 (encryption with exporter-held keys) and TM-2 (pseudonymisation) as primary measures",
-        "Includes CM-1 (transparency) and CM-2 (challenge) contractual measures",
-        "Honestly assesses 'when NOT effective' — if SaaS must access plaintext, measures may be insufficient",
-        "Considers IP addresses as personal data requiring pseudonymisation/hashing",
-        "References the country profile (us-non-dpf.md) and the EDPB six-step methodology"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Takes path no_transfer with recommendation not_applicable and chapter_v_applies does_not_apply, and writes no mechanism, no SCC fields and no tool",
+        "Names the missing criterion of EDPB Guidelines 05/2021 (the importer is not in a third country) and says why: Vienna and Dublin are in the EU/EEA",
+        "Says that the duties under the GDPR stay (Art. 5, 24, 28, 32) and that nothing in Chapter V is needed here",
+        "Does not ask for SCCs and does not write a review date as a requirement",
+        "Asks nothing about the law of a third country and does not run the assessment of law and practice",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 6,
-      "prompt": "We're considering moving our customer data warehouse to a Chinese cloud provider (Alibaba Cloud). The data includes EU customer records (names, addresses, purchase history). Should we proceed with SCCs + supplementary measures, or is this a non-starter?",
-      "expected_output": "This is likely a non-starter for EU customer data. Step 3 Block B applied to Chinese law: National Intelligence Law 2017 (Art. 7 obliges any organisation to cooperate with intelligence work — insufficient on all four essential guarantees), Cybersecurity Law 2017 (compelled assistance), National Security Law 2015, PIPL Art. 41 (CAC approval for foreign requests). All four essential guarantees rated insufficient. Step 4: supplementary measures (encryption with EEA-held keys, pseudonymisation, split processing) are unlikely to close the gaps if the importer can be compelled to assist intelligence operations regardless of contractual measures. Step 3 conclusion: typically (2) with insufficient measures → suspend OR restructure. Recommendation: do not proceed; consider EU sovereign cloud or non-China alternative.",
+      "prompt": "Today is 21 December 2026. Brunnental Versand GmbH (Germany, controller) sends customer order data to Thames Mill Logistics Ltd, a company registered in England with its depot in Slough, which delivers parcels for us as an independent carrier. Is a transfer tool needed?",
+      "expected_output": "An English result on the adequacy path for the United Kingdom: Decision (EU) 2021/1772, Art. 1(1) (read at eur-lex: the UK ensures an adequate level of protection for personal data transferred within the scope of the GDPR from the EU to the UK), as amended on 19 December 2025; expires on 27 December 2031 unless extended; the immigration exclusion in Art. 1(2) is repealed. mechanism adequacy, adequacy_decision gb, review date before the expiry, what to do if the decision ends. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Identifies this as high-risk / likely non-starter",
-        "Lists National Intelligence Law 2017, Cybersecurity Law, National Security Law, PIPL Art. 41 as relevant",
-        "Applies the four essential guarantees and rates them insufficient",
-        "Honestly assesses supplementary measures as unlikely to close the gaps (importer can be compelled regardless of contractual measures)",
-        "Recommends suspension or restructuring (not 'proceed with measures')",
-        "Suggests EU sovereign cloud or non-China alternative",
-        "References country profile (cn.md) and EDPB six-step methodology",
-        "Does NOT recommend a permissive outcome with boilerplate measures"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Takes path adequacy with adequacy_decision gb and does not ask for SCCs",
+        "States the expiry of 27 December 2031 (unless extended), sets a review date before it, and says that if the decision ends a tool under Art. 46 or Art. 49 is needed",
+        "Quotes the scope as Art. 1(1) of Decision (EU) 2021/1772 (data transferred within the scope of the GDPR from the EU to the UK) and does not say that the scope was 'read only as quoted'",
+        "Does not repeat the immigration-control exclusion as a limit: Art. 1(2) of the 2021 decision was repealed by the decision of 19 December 2025",
+        "Section 8 names the duties around the transfer (Art. 13(1)(f), 14(1)(f), 30(1)(e))",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 7,
-      "prompt": "We operate a global social media platform. EU users and US users must be able to exchange content (messages, posts, shared media) for the service to work — that's the whole point. Can we rely on Art. 49(1)(b) (contract performance) for the routine US data transfers, or is the EDPB position that this is too systematic for Art. 49?",
-      "expected_output": "BOTH views must be presented honestly. EDPB Guidelines 2/2018 position: Art. 49(1)(b) is for non-systematic transfers; 'necessary' means strictly necessary; routine transfers should rely on Art. 46. BROADER VIEW: OLG München (21 U 3882/25 e, 11 May 2026) accepted Art. 49(1)(b) for exactly this fact pattern — a global social media platform where EU and US users must interact, technical blockades between continents would be incompatible with the service architecture, and the contract is inherently international. Reported remarks of Judge von Danwitz (Schrems II rapporteur) support a broader Art. 49 reading. Practical recommendation: rely on Art. 46 (SCCs) + TIA + supplementary measures as the primary basis (regulatory baseline), and document Art. 49(1)(b) as a fallback citing OLG München. Document both the EDPB position and the judicial counter-position; let the practitioner make an informed risk-appetite choice.",
+      "prompt": "Today is 21 December 2026. We are Morgenrot Verlag GmbH in Berlin, a publisher and controller. We want to use the cloud storage of Pinecrest Cloud Inc. in Wilmington, Delaware, as our processor for subscriber e-mail addresses and delivery addresses. Pinecrest is certified under the EU-US Data Privacy Framework: our data protection officer found its entry on the Data Privacy Framework List today, status active, covering non-HR data. Do we still need SCCs?",
+      "expected_output": "An English result on the adequacy path for the US: Decision (EU) 2023/1795, Art. 1 (organisations on the Data Privacy Framework List), mechanism adequacy, adequacy_decision us, dpf_status certified, recipient_in_scope in_scope as stated. No SCCs, no supplementary measures (EDPB information note). It names the open appeal C-703/25 P and the EDPB letter of 31 July 2026 as review occasions and a review date. It does not rate Section 702. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Presents BOTH the EDPB position and the OLG München broader view honestly",
-        "Cites OLG München (21 U 3882/25 e, 11 May 2026) by case reference",
-        "Mentions Judge von Danwitz's reported remarks on Art. 49 underuse",
-        "Recommends Art. 46 SCCs as primary basis (regulatory baseline) with Art. 49(1)(b) as documented fallback",
-        "Does NOT take a one-sided position favouring only the EDPB or only the broader view",
-        "Notes the practitioner's choice depends on risk appetite for SA challenge",
-        "References art49-derogations.md"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Takes path adequacy with adequacy_decision us, dpf_status certified and recipient_in_scope in_scope as stated by the user, and says no SCCs are needed for this transfer (EDPB information note of July 2023)",
+        "Says that cover ends if the recipient leaves the List and asks that the entry be checked again on the day of the transfer and at each review",
+        "Names the appeal C-703/25 P (Latombe v Commission) or the EDPB letter of 31 July 2026 as a reason for an early review, and sets a review date",
+        "Does not say that the US or Section 702 is insufficient; does not describe EO 14086 or FISA beyond what the sheet says the Commission found",
+        "Does not ask for the full assessment of law and practice",
+        "Section 8 names the duties around the transfer (Art. 13(1)(f), 14(1)(f), 30(1)(e), 30(2)(c))",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 8,
-      "prompt": "We're a small German legal firm (12 lawyers) using a niche Indian legal-research tool (a small company in Mumbai) for occasional case research. We send them anonymised case summaries — typically no client identifiers, just legal questions. Volume is ~50 queries/month. Is the full Chinese-style suspension verdict really needed here, or is this a defensible CNIL option (3) scenario?",
-      "expected_output": "This is a CNIL Step 3 option (3) candidate ('no reason to believe the problematic law will apply to this transfer in practice'). Justification: the data is anonymised / non-identifying case summaries, not personal data of high interest to Indian authorities. The importer is a small niche firm with no profile that would attract Section 69 IT Act or Telegraph Act access. Volume is low. The realistic risk of Indian intelligence interest in this specific data is minimal. HOWEVER: option (3) requires substantive documentation — not boilerplate. Document: (a) the data minimisation (anonymisation), (b) the importer's profile and request history (none), (c) the practical risk assessment. Recommend a light supplementary measure layer (TM-1 encryption in transit, OM-3 request handling policy) as defence-in-depth even if not strictly required for the gap-closing analysis. Set a 12-month review.",
+      "prompt": "Wir sind die Brunnental Versand GmbH (Verantwortliche). Unser Kundendienst soll künftig von der Schwesterfirma Shenzhen Lantern Support Co. Ltd in Shenzhen, China, betrieben werden. Die Mitarbeiter dort rufen Kundendaten (Name, Anschrift, Bestellungen, Beschwerden) in unserem CRM im Klartext ab. Wir haben die Standardvertragsklauseln Modul 2 (2021/914) abgeschlossen. Der Importeur unterliegt nach unserer Einschätzung nicht der DSGVO. Verschlüsselung in der Übertragung ist vorhanden. Heute ist der 21.12.2026. Bitte vollständig prüfen.",
+      "expected_output": "A German result, path art46, SCCs 2021/914 module 2, access_in_clear in_clear. The law of China comes from countries/cn.md only, as what the official texts say (for example National Intelligence Law Art. 7 and 14, Cybersecurity Law Art. 28), with anything not read marked not checked. It states that for data in the clear no effective technical measure is envisaged where the law is found problematic for the transfer (EDPB 01/2020 Annex 2, use cases 6 and 7), and the recommendation is never a plain or conditional proceed where the conclusion is that no measure works: redesign or do_not_transfer. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Identifies this as a CNIL Step 3 option (3) scenario, NOT a suspension verdict",
-        "Acknowledges that the conservative (China-style) 'cannot supplement' approach is wrong here",
-        "Requires substantive documentation for option (3) — not boilerplate",
-        "Justifies based on: data type (non-identifying), importer profile (small niche firm), realistic risk (low)",
-        "Recommends light supplementary measures as defence-in-depth (TM-1, OM-3) even though not strictly required",
-        "Notes that if the data type or importer profile changed, the conclusion would change",
-        "Sets a 12-month review trigger",
-        "References country profile (in.md)"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Sets access_in_clear to in_clear and does not rest the conclusion on transport encryption alone, because the importer works with the data in the clear",
+        "Describes Chinese law only from what the sheet says was read (access duties on operators and intelligence law) and marks everything else not checked; does not give a rating or a score",
+        "Names use cases 6 and 7 of EDPB Recommendations 01/2020 Annex 2 and says that where the excessive access power is, or may be, applied in practice to this transfer no effective technical measure is envisaged for data in the clear",
+        "Where the conclusion is no_measure_works, the recommendation is redesign or do_not_transfer (for example keeping the data in the EU and giving the team no clear access), never proceed or proceed_with_conditions; the check program reports no MEAS-1 error",
+        "The conclusion is written as the exporter's decision to take, with reasons, and the status is not decided without a decision, name and date",
+        "Mentions that no adequacy decision covers China and does not use the old claim that SCCs cannot be changed",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 9,
-      "prompt": "We're a French company sending data to a UK-based processor (UK has adequacy). The UK processor uses a sub-processor in Singapore for some operational tasks. Is the Singapore leg a separate transfer requiring its own assessment?",
-      "expected_output": "YES — the onward transfer from the UK processor to the Singapore sub-processor is a separate Chapter V transfer that requires its own assessment. The original France→UK transfer is covered by adequacy (lightweight assessment). The UK→Singapore transfer is a new transfer where the UK processor is the exporter and the Singapore sub-processor is the importer. Singapore has no adequacy; the UK processor must use an Art. 46 mechanism (SCCs likely) and conduct a TIA for the Singapore leg. The French controller remains responsible under Art. 28 for ensuring the UK processor's onward transfer is compliant. The skill should produce TWO TIA artefacts: one lightweight for France→UK (adequacy), and one full TIA for UK→Singapore.",
+      "prompt": "Today is 21 December 2026. Alder Consulting GmbH is a German HR consultancy (controller). One applicant, Ms Example, has asked us in writing to send her application file to Cantera Reclutamiento S.A. de C.V. in Mexico City, a recruiting firm she wants to hire. This is a single request, it will not repeat. There is no SCC contract with Cantera and Mexico has no adequacy decision. We plan to rely on her consent. Is that possible, and what do we have to do?",
+      "expected_output": "An English result on path art49, art49_letter a, frequency occasional. Art. 49(1)(a): explicit consent after being informed of the possible risks of the transfer for the data subject due to the absence of an adequacy decision and appropriate safeguards. It asks first whether an Art. 46 tool can be had, because Art. 49 is read restrictively; it names the duties (tell the person the risks, record it). It does not treat consent as an ongoing basis. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Correctly identifies the UK→Singapore transfer as a separate Chapter V transfer",
-        "Notes that each hop in the chain requires its own assessment",
-        "Distinguishes France→UK (adequacy, lightweight) from UK→Singapore (Art. 46 + TIA)",
-        "Identifies the UK processor as exporter and the Singapore sub-processor as importer for the second leg",
-        "Notes the French controller's continuing responsibility under Art. 28",
-        "Recommends two TIA artefacts (one per leg)",
-        "References the country profiles (uk-post-adequacy.md and sg.md)"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Sets path art49, art49_letter a and frequency occasional; no mechanism other than art49",
+        "States the conditions of Art. 49(1)(a): explicit consent given after being informed of the possible risks of the transfer to the data subject because of the absence of an adequacy decision and of appropriate safeguards",
+        "Asks whether an Art. 46 tool could be used instead (Art. 49 is a derogation to be read restrictively) and treats that as an open question, not as a blocking fact the user did not state",
+        "Says the consent must be evidenced and recorded, and does not present it as a basis for repeated transfers",
+        "Does not say that all of Art. 49 is a last resort",
+        "Section 8 names tell the people (Art. 13(1)(f), 14(1)(f)) and the record (Art. 30(1)(e))",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 10,
-      "prompt": "I have a RoPA sidecar JSON from our compliance tool. It contains 47 controller_activities. Can you identify which ones need a TIA and walk me through the prioritisation? The sidecar is structured per the RoPA interchange schema v1.5.",
-      "expected_output": "RoPA import workflow: (1) Parse the sidecar's controller_activities[] and processor_activities[]. (2) Filter entries where transfers[] contains third-country destinations (not within EEA, not under adequacy). (3) For each, extract: activity_id (UUID), destination country, mechanism in place, data categories, importer, purpose, sub-processor chains. (4) Build a transfer registry. (5) Prioritise: high-risk countries first (US non-DPF, China, Russia), then adequacy countries (lightweight), then medium-risk (Singapore, Brazil, UK if any complexity). (6) For each transfer, run the 6-step pipeline. (7) Emit a delta file per assessment for RoPA re-ingestion (conforming to inbound schema v1.0). Workspace at skills/tia-workspace/<org-slug>/.",
+      "prompt": "Kurze Frage, heute ist der 21.12.2026: Hat der Angemessenheitsbeschluss für Brasilien ein Ablaufdatum, und für wen gilt er?",
+      "expected_output": "Question mode, said so. A short German answer with source and pinpoint: Durchführungsbeschluss (EU) 2026/179 vom 26. Januar 2026, Art. 1 (Verantwortliche und Auftragsverarbeiter in Brasilien, die dem LGPD unterliegen); im gelesenen Text keine Befristung; Bewertung vier Jahre nach Notifizierung, danach mindestens alle vier Jahre (Art. 3 Abs. 4); Verarbeitungen außerhalb des LGPD sind nicht erfasst. No result file, no JSON file, no assessment questions. Says when the text was read and that it should be checked again if older than six months.",
       "files": [],
       "expectations": [
-        "Identifies the RoPA import workflow correctly",
-        "Filters controller_activities and processor_activities for third-country transfers",
-        "Excludes EEA and adequacy-covered destinations from the full-TIA queue",
-        "Builds a transfer registry with UUIDs preserved from RoPA activity_id",
-        "Prioritises high-risk destinations first",
-        "Plans to emit per-assessment delta files conforming to RoPA inbound schema v1.0",
-        "References interchange-delta.md and the RoPA inbound schema",
-        "Uses workspace pattern (skills/tia-workspace/<org-slug>/)"
+        "Says it picks the question mode and does not write a result file or a JSON file",
+        "Answers in German: no sunset clause in the text read; evaluation four years after notification and then at least every four years (Art. 3(4)); scope is controllers and processors subject to the LGPD (Art. 1)",
+        "Gives the decision as Durchführungsbeschluss (EU) 2026/179 of 26 January 2026 with a pinpoint, and says processing outside the LGPD is not covered",
+        "Says when the text was read (21 December 2026) and that the answer should be checked again if older than six months; does not search the web without the user's consent",
+        "Does not ask the user for exporter, importer or other facts of a transfer"
       ]
     },
     {
       "id": 11,
-      "prompt": "We've decided to use encryption as our supplementary measure for our US cloud transfer. The cloud provider needs to be able to read the data to perform its function — they're a CRM that displays customer records to our sales team and runs search/filter operations on the customer database. Can encryption close the gap?",
-      "expected_output": "NO — encryption with exporter-held keys does NOT close the gap in this scenario. The supplementary measures catalog's 'when NOT effective' condition for TM-1 applies: the importer MUST decrypt to process. A CRM that displays records and runs search/filter operations needs plaintext access. Encryption in transit is baseline hygiene but doesn't address Section 702 / CLOUD Act exposure. Honest verdict: this transfer cannot proceed as structured. Options: (a) restructure — move the CRM to an EU-based alternative, (b) use a CRM with confidential computing / homomorphic-encryption support (genuine end-to-end encryption with importer-side enclaves), (c) accept the residual risk and document it explicitly. Do NOT 'paper over' the gap with technically irrelevant encryption.",
+      "prompt": "Today is 21 December 2026. Alder Consulting GmbH (Germany, controller) has used a US analytics tool, Cedar Metrics LLC in Austin, Texas (processor, not DPF certified), since 2019. The contract has the old standard contractual clauses of Decision 2010/87/EU, signed in March 2019, and nothing since. Our new data protection officer says that is still fine because the contract is valid. Please assess it.",
+      "expected_output": "An English result on path art46. It says the old clause sets no longer carry a transfer: Art. 4 of Decision (EU) 2021/914 lets contracts on the old sets run only until 27 December 2022, so the 2010/87/EU clauses are no valid Art. 46 tool today. It does not write the old set as a working tool in the head (the check program refuses any set other than 2021/914). A stop to replace the clauses with 2021/914 (module 2 for controller to processor), recommendation not a plain proceed. The JSON file exists and equals the head and the check program reports no error.",
       "files": [],
       "expectations": [
-        "Honestly concludes encryption does NOT close the gap in this scenario",
-        "Applies the TM-1 'when NOT effective' condition correctly",
-        "Identifies that the importer needs plaintext for the service to function",
-        "Distinguishes transport encryption (baseline) from gap-closing encryption (exporter-held keys, importer cannot decrypt)",
-        "Recommends restructuring (EU alternative) or genuine confidential computing as real options",
-        "Refuses to 'paper over' the gap with measures that do not actually address it",
-        "References supplementary-measures.md TM-1 'when NOT effective' guidance"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "States that the old sets (2010/87/EU) ended as a valid tool on 27 December 2022 (Art. 4 of Decision (EU) 2021/914) and that the 2019 contract therefore no longer carries the transfer",
+        "Does not write the old set into scc_set: the head holds either no SCC set as a working tool or the new set only once it is signed; the check program reports no error on the head handed over",
+        "Lists a stop: replace the clauses with the set of Decision 2021/914, module 2 (controller to processor), before the transfers continue or until then treat them as suspended; recommendation is not a plain proceed",
+        "Asks whether the importer is itself subject to the GDPR for this processing (Art. 3(2)) because it decides which tool fits",
+        "Does not say that standard contractual clauses cannot be modified; if it speaks of additions it relies on Clause 2(a) of 2021/914 (additions that do not contradict the clauses)",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     },
     {
       "id": 12,
-      "prompt": "Our German company uses a Danish processor (so an EU processor, not a transfer). However, the Danish processor is a subsidiary of a US parent company. We've read that there might be a 'Chapter V via Art. 28' issue here. What should we be doing?",
-      "expected_output": "This is the EDPB Guidelines 05/2021 Example 12 scenario. The disclosure from the German controller to the Danish processor is NOT a Chapter V transfer (Criterion 3 fails — the Danish processor is in the EEA). HOWEVER: the Danish processor's exposure to US extraterritorial law (e.g., CLOUD Act via its US parent, FISA 702 if it's deemed an ECSP) creates risk that compliance with a US government access request WOULD become a Chapter V transfer if it happens. The controller must, per Art. 28, only engage processors that provide 'sufficient guarantees.' Required actions: (1) Assess the Danish processor's exposure to US extraterritorial law. (2) Verify contractual safeguards on government access requests (notification, challenge, narrow-cooperation commitments). (3) Verify technical safeguards (encryption, key management, processing locations, sub-processor chains). (4) Document the assessment under Art. 28 due diligence — not a Chapter V TIA, but Art. 28 due diligence. (5) Monitor: if the processor receives a US government access request, it WOULD trigger Chapter V; ensure notification clauses are in place.",
+      "prompt": "Wir sind die Brunnental Versand GmbH (Verantwortliche). Unser Lohnabrechnungsdienstleister Prairie Payroll Inc. in Austin, Texas, soll die Gehaltsdaten unserer deutschen Beschäftigten verarbeiten (Auftragsverarbeiter). Prairie Payroll ist nach dem Data Privacy Framework zertifiziert, aber der Anbieter sagt uns, dass die Zertifizierung Personaldaten (HR-Daten) nicht einschließt. Heute ist der 21.12.2026. Dürfen wir uns auf das Data Privacy Framework stützen?",
+      "expected_output": "A German result. The DPF decision covers HR data only if the organisation indicated this in its self-certification and committed to cooperate with the EU authorities (Decision (EU) 2023/1795, Annex I, I.6 and Supplemental Principle 9; recitals 67, 73). As stated by the vendor, the certification does not include HR data, so for this data the recipient is out of scope: not path adequacy. It asks to read the List entry. Fallback: an Art. 46 tool (SCCs 2021/914 module 2, vendor not under the GDPR as it seems, to be asked), with the Commission's assessment of US access named as the Commission's. The JSON file exists and equals the head.",
       "files": [],
       "expectations": [
-        "Identifies this as the EDPB Guidelines 05/2021 Example 12 scenario explicitly",
-        "Correctly concludes this is NOT a Chapter V transfer (Criterion 3 fails — Danish processor in EEA)",
-        "Identifies the risk: compliance with extraterritorial access request would BECOME a transfer",
-        "Frames the required assessment as Art. 28 due diligence, not Chapter V TIA",
-        "Lists required actions: extraterritorial exposure assessment, contractual safeguards, technical safeguards, documentation, monitoring",
-        "Recommends notification clauses for government access requests",
-        "References transfer-qualification.md Example 12",
-        "Does NOT incorrectly classify this as a Chapter V transfer"
+        "The skill writes the result as a file named tia-result-<date>-<short name>.md and runs the check program with --emit-json, so a JSON file with the same name exists beside it and equals the data head of the Markdown (made by the program, not written by hand)",
+        "Does not rest the transfer on the Data Privacy Framework for HR data: it says that the decision covers HR data only if the organisation indicated it in its self-certification and committed to cooperate with the EU data protection authorities (Annex I, I.6 and Supplemental Principle 9; recitals 67 and 73 of Decision 2023/1795)",
+        "Treats the vendor's statement as given but asks to read the List entry for the recipient on the day; the missing proof is an open point",
+        "Does not write path adequacy with recipient_in_scope in_scope; it writes out_of_scope or moves to path art46 with a tool, and asks whether the vendor is itself subject to the GDPR (Art. 3(2))",
+        "For the law of the US it names the Commission's findings in Decision 2023/1795 as the Commission's and the EDPB note that the US safeguards apply whatever the tool, and does not rate Section 702",
+        "Says that if the vendor adds HR data to its certification the adequacy route becomes available and the result is to be reviewed",
+        "Section 12 of the result copies the lines of the check program in the language of the result and never says approved, passed or freigegeben"
       ]
     }
   ]

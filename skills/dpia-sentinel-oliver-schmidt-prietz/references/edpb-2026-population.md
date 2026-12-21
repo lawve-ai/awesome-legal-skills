@@ -1,10 +1,19 @@
 # EDPB 2026 DPIA Template — Population Guide
 
-> For use with the official EDPB template at `references/edpb-2026-template-v1.docx`.
+> For use with the EDPB 2026 template at `references/edpb-2026-template-v1.docx` (adopted for public consultation — check for final version).
 
-This guide maps each table and placeholder in the official EDPB DPIA template to the assessment data that fills it. Use the OOXML editing workflow (unpack → manipulate → repack) from the docx editing skill.
+This guide maps each table and placeholder in the EDPB 2026 DPIA template to the assessment data that fills it. Use the OOXML editing workflow (unpack → manipulate → repack) from the docx editing skill.
 
 ---
+
+## Contents
+- Workflow
+- Table Index
+- Operation Types
+- Table-by-Table Population
+- Placeholder Text Replacements
+- OOXML Patterns
+- Data Source Mapping
 
 ## Workflow
 
@@ -363,22 +372,30 @@ Single cell. Implementation roadmap: activities, responsible team, timelines, mo
 
 ### Table 31 — 5.1 DPO Advice (narrative)
 
-Single cell. DPO opinion + how advice was implemented.
+Single cell. The advice with its date (in favour / with conditions / against, whole or part, and which part), what the controller decided on it, and, if the controller goes ahead against advice, the written reason and who decided. If no officer is designated, write "No data protection officer designated." The advice was to be sought early (Art. 35(2), 38(1)); say when.
 
 ### Table 32 — 5.2 Data Subjects' Views (narrative)
 
-Single cell. Data subjects' input + explanation of participation (or why not included).
+Single cell. Data subjects' (or their representatives') input and how it was sought, or the reason it was not sought (Art. 35(9)); where the final decision differs from the views, the reasons.
 
 ### Table 33 — 6 Conclusion and Decision
 
-Single cell containing all four decision options as text blocks. To mark the selected decision:
+Single cell containing all four decision options as text blocks. The option words are the **EDPB's own words** in its consultation template; they are reproduced here because the Word file carries them. They are not the skill's words: the skill's recommendation is `proceed`, `proceed with conditions`, `consult the authority before starting` or `redesign or abandon`, and it never writes "approved" or "rejected".
 
-1. Find the text block for the selected outcome (e.g., "APPROVED")
-2. Bold the entire text block for that outcome
-3. For CONDITIONALLY APPROVED: replace "Condition 1: ___" and "Condition 2: ___" placeholders with actual conditions
+Mark an option **only if the controller has decided**. If the decision is still open, mark none and write "Decision of the controller: open. Recommendation of the assessment: <recommendation>" in Table 34. Mapping of a decided outcome to the template's option:
+- proceed -> the option "APPROVED"
+- proceed with conditions -> "CONDITIONALLY APPROVED"
+- consult the authority before starting -> "CONSULTATION"
+- redesign or abandon -> "REJECTED"
+
+To mark the selected decision:
+
+1. Find the text block for the selected option
+2. Bold the entire text block for that option
+3. For the conditional option: replace "Condition 1: ___" and "Condition 2: ___" placeholders with the conditions (each measure not yet in place is one)
 4. For CONSULTATION: mark sub-reason (residual risks still high / national law requirement)
 
-Decision options in order:
+Decision options in the template, in order:
 - `REJECTED: The processing must be abandoned.`
 - `CONSULTATION: The processing will be consulted with the SA`
 - `APPROVED: The processing may proceed [immediately].`
@@ -386,7 +403,7 @@ Decision options in order:
 
 ### Table 34 — 6 Justification (narrative)
 
-Single cell. Optional justification for the decision. Fill if the controller wants to document reasoning.
+Single cell. Justification for the decision. Fill it with: who decided and when; the reason for any deviation from the recommendation or the officer's advice; the residual risk assessment in words in short; the review date (twelve months is a proposal, an internal standard; the legal occasions are duties under Art. 35(11)).
 
 ---
 

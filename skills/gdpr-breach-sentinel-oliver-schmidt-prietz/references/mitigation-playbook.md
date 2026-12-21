@@ -1,46 +1,46 @@
-# Mitigation Playbook
+# Action plan after the assessment
 
-After the risk assessment, generate a **tailored mitigation playbook** specific to the incident. Do NOT use a rigid template structure. Instead, analyze the concrete breach scenario — its type, attack vector, data involved, organizational context, and urgency — and generate the response actions that actually matter for THIS case.
+Read this when the user asks what to do now, or when the result's section 2 (Next
+steps) needs a list for IT and management. Build the plan for this case from the facts;
+do not hand out a generic checklist.
 
-## Playbook Design Principles
+## Rules
 
-1. **Case-driven, not category-driven.** Don't mechanically separate into "technical" vs "organizational" or "immediate" vs "long-term" unless that structure genuinely fits. Some incidents need a forensics-first approach; others need a communications-first approach; others need a legal-first approach. Structure the playbook around what matters most.
+1. **Start with what stops the harm for this incident.** If the attacker is gone and
+   the data have left, isolating the network matters less than finding out what was
+   taken and who is at risk.
+2. **Be specific.** Not "review access"; write which accounts, which system, what to
+   do. Add one line on why it matters in this case.
+3. **Order and dependencies.** Say what must come first (for example save evidence
+   before reinstalling) and what can run in parallel (drafting the notification while
+   containing).
+4. **Each action: owner (a role), time relative to the awareness time, status.**
+   Use the result file's section 2 and the log in section 6 for this; do not create
+   a second tracking document.
+5. **Think of what the authority will ask:** what was done at once, what was not done
+   and why, what changes to prevent it happening again (documented under Art. 33(5);
+   `legal-points.md` section 9).
+6. Do not invent technical facts (which system, which version, which logs exist). Ask,
+   or list as open.
 
-2. **Prioritize by impact, not by convention.** The first actions should be whatever stops the bleeding for THIS specific breach — not a generic "isolate systems" checklist. If the attacker is already gone and the data is already exfiltrated, network isolation is less critical than understanding what was taken and who's at risk.
+## Areas to draw from (only what applies)
 
-3. **Be specific.** Instead of "review access controls," say "audit all database accounts with read access to the [specific system], revoke service accounts that haven't been used in 90+ days, and enforce MFA on all remaining accounts." Tailor every action to the facts.
+- Containment and evidence: isolate, revoke credentials, keep logs and images, check how
+  it got in, check for other affected systems.
+- Scope: what data, which people, how many; what could follow (fraud, phishing,
+  discrimination, blackmail).
+- Notifications: authority, people, other regimes (`parallel-regimes.md`), police,
+  insurer, customers under contract.
+- Communication: staff, works council or staff representatives, customers, a contact line
+  for the people affected, press line if needed.
+- Repair: close the hole, tighten access, add monitoring, test recovery.
+- Afterwards: root cause, update of the processing record and risk assessments, training,
+  lessons learned.
 
-4. **Include the WHY.** For each action, briefly explain why it matters for this case. This helps the incident response team prioritize when resources are limited.
+## Handing over to the security-measures skill
 
-5. **Account for dependencies.** Some actions block others. If forensic imaging must happen before system changes, say so explicitly. If notification drafting can run in parallel with technical containment, say that too.
-
-6. **Think about what the SA will ask.** Frame remedial measures in terms of what a supervisory authority will want to see documented. SAs frequently ask: "What did you do immediately? Why didn't you do X? What have you changed to prevent recurrence?"
-
-## Playbook Output Format
-
-Present the playbook as a prioritized, sequenced action plan with:
-- **Action item** — specific, concrete, and tailored to the case
-- **Rationale** — why this matters for this specific breach
-- **Priority** (Critical / High / Medium)
-- **Owner** (specific role, not just "IT")
-- **Deadline** (relative to T0, realistic for the action)
-- **Dependencies** (what must happen first, or what can run in parallel)
-- **Status** field (Pending / In Progress / Complete)
-
-Group actions in whatever structure best fits the case — this might be by workstream (Forensics / Legal / Communications / Hardening), by timeline, by system, or by stakeholder. Choose the structure that makes the playbook most actionable for the user's situation.
-
-## Reference: Common Action Categories
-
-Draw from these as relevant — but only include what applies to the specific case, and always customize:
-
-**Containment & Forensics:** System isolation, credential revocation, evidence preservation, IOC sweeps, access log audits, attack vector analysis, lateral movement assessment
-
-**Data & Impact Scoping:** Identifying exactly what data was compromised, mapping affected individuals, assessing downstream risks (identity theft, discrimination, blackmail, financial fraud)
-
-**Legal & Regulatory:** SA notification preparation, subject notification drafting, law enforcement engagement, legal privilege considerations, DPA contractual obligation review, insurance notification
-
-**Communication:** Internal stakeholder briefing, employee/works council communication, customer communication, media response preparation, support channel setup for affected individuals
-
-**Hardening & Prevention:** Vulnerability remediation, encryption implementation, access control tightening, monitoring enhancement, detection rule creation, security architecture review
-
-**Governance & Documentation:** Root cause analysis, DPIA review/update, Art. 30 records update, incident response procedure revision, training needs assessment, lessons learned documentation
+After a breach, the Art. 32 measures should be looked at again. If the `toms-art32`
+skill is available, hand it the result file and say what failed. That skill assesses
+the measures that existed at the time on their own merits; a breach alone does not
+prove them inadequate, and no breach does not prove them adequate. Do not make that
+judgement here.

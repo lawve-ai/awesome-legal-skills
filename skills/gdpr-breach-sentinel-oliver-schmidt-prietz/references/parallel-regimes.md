@@ -1,60 +1,77 @@
-# Parallel Reporting Regimes — Screening Reference
+# Other regimes that may apply to the same incident
 
-A personal data breach frequently triggers reporting or involvement duties **outside** the GDPR. This reference supports the Sectoral Parallel-Regime Screen in SKILL.md: identify candidate regimes, state them in the output, and analyse in depth **only on request**. Standard output line:
+Read this when the facts point to a second duty next to the GDPR: telecoms, NIS2, DORA,
+the Cyber Resilience Act (CRA), trust services, an AI system, or contracts. The rule: **name the regime, give the one
+fact that was read, say what was not checked. Do not work a regime out.** The sources
+are in `legal-points.md` section 13 (read on 21 December 2026).
 
-> **Potential parallel regimes identified:** [list] — not assessed in detail unless requested.
+## Contents
+1. How to use this in the result
+2. Screening table
+3. AI Act, Art. 73 in more detail
+4. Not checked
 
----
+## 1. How to use this in the result
 
-## 1. EU AI Act — Art. 73 Serious Incident Reporting (in depth)
+- Ask the one question of step 7 in every `full` and `emergency` case, also when nothing
+  points to it; then name only plausible hits from the table.
+- **Each regime has its own clock, its own recipient and its own test.** A GDPR
+  notification does not replace the others, and the others do not replace it. A plan
+  for one common entry point (Digital Omnibus) is not law.
+- Write them in the head as `other_regimes_to_check` (telecoms, nis2, cra, dora,
+  eidas, ai_act, other; medical devices go under `other`) and in section 5 of the result in one line each.
+- Several of these time limits are **shorter than 72 hours**. If a hit is plausible, say
+  so at the top of section 1.
+- Say plainly: "Not assessed in detail. Not checked: ...". Offer to go deeper only when
+  the user asks, or point to the skill for that regime (`nis2-navigator`; the AI Act
+  skills).
 
-**Who:** Providers of **high-risk AI systems** (Annex III stand-alone systems; Annex I product-embedded systems). Deployers have a duty to inform the provider (and, where the provider cannot be reached, take over reporting duties per Art. 73(4)).
+## 2. Screening table
 
-**Trigger — "serious incident", Art. 3(49):** an incident or malfunctioning of an AI system that directly or indirectly leads to:
-- (a) the **death of a person, or serious harm to a person's health**;
-- (b) a **serious and irreversible disruption of the management or operation of critical infrastructure**;
-- (c) the **infringement of obligations under Union law intended to protect fundamental rights**;
-- (d) **serious harm to property or the environment**.
+| Regime | Ask | What was read | Not checked |
+|---|---|---|---|
+| Telecoms (Germany) | Is the service a public telecommunications service? | TKG s. 169(1): notify, without delay, **both** the Bundesnetzagentur **and** the Federal Commissioner for Data Protection (BfDI), with no risk threshold in the text (read with GDPR Art. 95 and EDPB 9/2022 para. 75); the people too if seriously affected; sentence 3 (recognised encryption shown in the security concept) read with sentence 4 concerns telling the people. The register need not cover breaches older than five years (s. 169(3)) | Reg. 611/2013; TDDDG; which rules apply to non-public services |
+| NIS2 | An organisation in a sector of the national NIS2 law (in Germany roughly from 50 staff, BSIG s. 28)? A significant incident? | **24 hours** early warning, **72 hours** notification, one month after it the final report (Art. 23(4)); Germany: BSIG s. 32(1), the same steps, to the joint reporting office of BSI and BBK | whether the organisation is in scope (BSIG s. 28(5) to (8) has exceptions, for example telecoms, energy networks and DORA firms); what is "significant"; other states |
+| CRA (Reg. 2024/2847) | Does the organisation **make** software or devices sold in the EU? Is there an actively exploited vulnerability in the product, or a severe incident hitting its security? | Art. 14, **applies since 11 September 2026**, also to products placed on the market before (Art. 69(3)): **24 hours** early warning, **72 hours** notification; final report 14 days after a fix is available (vulnerability) or one month after the notification (incident); to the CSIRT and ENISA through the single reporting platform; the users of the product are told too (Art. 14(8)) | whether the thing is a "product with digital elements"; exceptions in Art. 2 (for example medical devices); a mere user of the product has no duty under Art. 14 |
+| DORA | A financial entity? A major ICT-related incident? | Art. 19 with Art. 5 of Delegated Reg. 2025/301: first notification **4 hours** after classifying it as major, at the latest **24 hours** after awareness; intermediate report 72 hours after that; final report one month later; clients too if their financial interests are affected | the classification criteria; the weekend rule in Art. 5(4) to (6) |
+| Trust services (eIDAS) | A trust service provider? | Art. 19 of Reg. 910/2014 was deleted from 18 October 2024 (NIS2 Art. 42). Qualified providers: Art. 24(2)(fb) as inserted by Reg. 2024/1183, 24 hours "of the incident". Non-qualified: new Art. 19a(1)(b), 24 hours "of having become aware". Both: to the supervisory body **and the identifiable people affected** | the consolidated text; which body is the recipient |
+| AI Act | Provider of a high-risk AI system? Serious incident (Art. 3(49))? | section 3 below | when Art. 73 applies to a given system |
+| Medical devices | Does the organisation make the device? A serious incident with it? | MDR Art. 87: at the latest **15 days**, **10 days** (death or serious deterioration), **2 days** (serious public health threat) | in vitro devices (Reg. 2017/746); duties of hospitals |
+| Police | A crime (hacking, blackmail, theft)? | A report is the controller's choice; the EDPB breach template has a field for it | whether a report is required in the country |
+| Insurance, contracts, works council | Does a policy or contract require notice? Staff data? A works council? | not read | all of it: ask the user to check the documents now; notice windows can be short |
 
-Note (c): a significant GDPR breach caused by a high-risk AI system can itself constitute a serious incident — assess this limb whenever the AI SYSTEM flag is set.
+Named from common knowledge, not read: listed companies (ad-hoc disclosure, Market Abuse
+Regulation Art. 17) and laws outside the EU, for example Switzerland. Name them when the
+facts fit and write "not checked".
 
-**To whom:** the **market surveillance authority of the Member State(s) where the incident occurred** — not the data protection SA (unless the Member State designated the same body).
+## 3. AI Act, Art. 73 in more detail
 
-**Deadlines (Art. 73(2)–(5)):**
+- Who: providers of high-risk AI systems. Deployers: Art. 26(5) says they inform the
+  provider first, then importer or distributor and the market surveillance
+  authorities; if the provider cannot be reached, Art. 73 applies "mutatis mutandis".
+  (The duty to report is not in Art. 73(4); that paragraph is the 10-day limit for a
+  death.)
+- What: a serious incident, Art. 3(49): (a) death or serious harm to health; (b) serious
+  and irreversible disruption of critical infrastructure; (c) infringement of Union law
+  that protects fundamental rights; (d) serious harm to property or environment.
+  A significant GDPR breach caused by such a system can fall under (c): check it.
+- To whom: the market surveillance authorities of the Member States where it happened
+  (Art. 73(1)), not the data protection authority by default.
+- When (Art. 73(2) to (4)): immediately after a causal link is established or
+  reasonably likely, **at the latest 15 days** after the provider or deployer becomes
+  aware; **2 days** for a widespread infringement or Art. 3(49)(b); **10 days** for a
+  death. An incomplete first report is allowed (73(5)). Do not change the system in a
+  way that affects the assessment before telling the authorities (73(6)).
+- Dates: Reg. (EU) 2026/1744 sets **2 December 2027** (Annex III systems) and **2 August
+  2028** (Annex I products) for Chapter III Sections 1 to 3, and adds Art. 75(1a):
+  providers of systems under AI Office competence report there. Art. 73 is outside
+  those Sections; from when it bites for a given system is **not checked**. Do not say
+  "2 August 2027"; that date was the original one for Annex I and no longer applies.
+- Art. 73(9) and (10): for some systems equivalent EU rules (for example for medical
+  devices) limit the AI Act report to Art. 3(49)(c).
 
-| Situation | Deadline |
-|-----------|----------|
-| General rule | Immediately after establishing a **causal link** between the AI system and the incident (or the reasonable likelihood of one); at the latest **15 days** after the provider/deployer becomes aware |
-| **Widespread infringement**, or serious incident under Art. 3(49)(b) (critical infrastructure) | Immediately; at the latest **2 days** after awareness |
-| **Death** of a person | Immediately after the causal link is established/suspected; at the latest **10 days** after awareness |
-| Incomplete information | An **initial incomplete report followed by a complete report** is permitted where necessary to ensure timely reporting |
+## 4. Not checked
 
-After reporting: the provider performs the necessary investigations (incl. risk assessment of the incident and corrective action) and must not alter the system or evidence in a way that affects the evaluation before informing the authority.
-
-**Applicability:** Art. 73 obligations apply from **2 August 2026**. High-risk systems that are products (or safety components) under the Annex I sectoral legislation follow the **2 August 2027** application date, and Art. 73(9)–(10) defer to equivalent sectoral incident-reporting regimes (e.g., MDR/IVDR for medical devices) for some categories — for those, only limb (c) fundamental-rights incidents are reported under the AI Act. **Before the applicable date, present the duty as "applies from", never as live.**
-
-**Relationship to GDPR:** fully parallel — separate trigger, recipient, deadline, and content. A breach can require GDPR Art. 33 notification (72h, data protection SA) AND Art. 73 reporting (15/10/2 days, market surveillance authority) simultaneously.
-
----
-
-## 2. Screening Table — Other Regimes
-
-| Regime | Who / Trigger | Screen Questions | Note |
-|--------|---------------|------------------|------|
-| **NIS2** (Directive 2022/2555 + national implementation) | Essential/important entities (energy, transport, health, digital infrastructure, ICT services, etc.) with a **significant incident** | Is the organisation in scope of NIS2 / its national implementation? Does the incident significantly affect service provision? | Separate track with its own early-warning (24h) / incident-notification (72h) / final-report cadence to the CSIRT or national cyber authority — **if the `nis2-navigator` skill is available, use it for this track**; the GDPR and NIS2 reports are parallel, not substitutes |
-| **DORA** (Regulation 2022/2554) | Financial entities (banks, insurers, investment firms, crypto, ICT third-party providers) with **major ICT-related incidents** | Is the entity financial-sector regulated? Does the incident meet DORA's classification criteria? | Reporting to the financial supervisor on its own timeline; client notification duties may also arise |
-| **eIDAS** (Regulation 910/2014, as amended) | Trust service providers | Is the organisation a (qualified) trust service provider? Does the incident significantly impact the trust service or its data? | Notify the supervisory body (and affected parties where relevant) without undue delay, in any event within 24h of awareness |
-| **ePrivacy / telecoms** | Providers of publicly available electronic communications services | Is the breached service a public ECS? | Sector-specific breach notification (in DE via TDDDG/TKG; BfDI competence) runs alongside GDPR |
-| **Criminal law** | Any victim of a criminal act (hacking, extortion, theft) | Malicious external/internal actor? Ransom demand? | Police/judicial report is voluntary but is an explicit EDPB template field (§6.1); coordinate timing with counsel; preserves evidence chain |
-| **Insurance** | Cyber / D&O policies | Does a policy cover the incident? | Notification clauses often have **short windows and forfeiture risk**; check immediately, even before coverage analysis |
-| **Contracts** | Customer / partner agreements beyond DPAs | Do MSAs, SLAs, or security addenda require incident notice? | Contractual notice duties are independent of GDPR thresholds — a non-notifiable breach can still be contractually notifiable |
-| **Employment / works council** | Employee data affected (esp. Germany) | Is employee personal data involved? Is there a works council? | Co-determination and information rights (e.g., BetrVG) may attach to the incident response and monitoring measures; involve HR/labour counsel |
-
----
-
-## 3. Output Discipline
-
-1. Screen all rows above in every assessment; list only the plausible hits.
-2. Add the result to the Assessment Dashboard ("Parallel Regimes" row) and to **§6.1 of the EDPB evidence file** (other authorities notified — name the authority and its case ID once notified).
-3. Do **not** assess any parallel regime in depth unless the user asks — state that explicitly.
-4. Deadlines under parallel regimes can be **shorter** than the GDPR's 72h (NIS2 early warning 24h, eIDAS 24h, insurance windows) — when a hit is plausible, say so prominently.
+Everything in the right-hand column of the table; also the recitals of the acts and any
+national law not named. Write "not checked" for each regime you mention without having
+read it.

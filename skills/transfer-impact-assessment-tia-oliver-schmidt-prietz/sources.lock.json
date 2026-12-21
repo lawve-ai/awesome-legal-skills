@@ -1,0 +1,741 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21",
+  "files": {
+    "references/adequacy.json": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+      "last_verified": "2026-12-21",
+      "sha256": "ba0bec36969e2b8ea38bfb844308d3e5523ea12af56b0260997b70382d944c9a",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Adequacy decision: Andorra 2010/625/EU",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010D0625",
+          "sha256": "215835624f0fd32295573abf030be12bbd8e4dd5dd964846bbae13ba88a099c9",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32010D0625"
+        },
+        {
+          "name": "Adequacy decision: Argentina 2003/490/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0490",
+          "sha256": "636ccdf6c74f3c6c451d042077173dcc05ef14513e1b6207b072a6e3f7d0b5b0",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32003D0490"
+        },
+        {
+          "name": "Adequacy decision: Canada 2002/2/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002D0002",
+          "sha256": "d6157acc3fadc91a66510c9645980a803b63b35a44e37f5cd146375b17f8ee8c",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32002D0002"
+        },
+        {
+          "name": "Adequacy decision: Faroe Islands 2010/146/EU",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010D0146",
+          "sha256": "ca8ddd0a590b7c7766a9f6bd6440a39ad4f19cfc4d30ffc0ae6fc7e2f0993fa5",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32010D0146"
+        },
+        {
+          "name": "Adequacy decision: Guernsey 2003/821/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0821",
+          "sha256": "ac4897f4b88adf8708a03a1aa176f55bbfbec95329c797d20900b36cb32248d1",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32003D0821"
+        },
+        {
+          "name": "Adequacy decision: Israel 2011/61/EU",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D0061",
+          "sha256": "534016ffa6a14d0f820b54396d983a42177ada0e16be737e774df8b0e057a755",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32011D0061"
+        },
+        {
+          "name": "Adequacy decision: Isle of Man 2004/411/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004D0411",
+          "sha256": "c3753bf333ba1fe7c268de5dfedc9c73d3b6e003139967f8b42d7d716f5fb632",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32004D0411"
+        },
+        {
+          "name": "Adequacy decision: Japan 2019/419",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019D0419",
+          "sha256": "b340e26efb45cabb830458e88a1f22e48e84106175a7751e7da416eabe1a8098",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32019D0419"
+        },
+        {
+          "name": "Adequacy decision: Jersey 2008/393/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008D0393",
+          "sha256": "30e22169bc24e9a949c2c72ef96cb1b0b21dd409958a38a927d5a2ed24a0262f",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32008D0393"
+        },
+        {
+          "name": "Adequacy decision: New Zealand 2013/65/EU",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013D0065",
+          "sha256": "c5cf8f13888790fdb7405c45f746f74cf3f1eececc9666a1049853284f0b0556",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32013D0065"
+        },
+        {
+          "name": "Adequacy decision: Korea 2022/254",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022D0254",
+          "sha256": "c217ab99fe10ec99b693aff5d2742b112ae6f37f3cb32b101216ea23d2c1735e",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32022D0254"
+        },
+        {
+          "name": "Adequacy decision: Switzerland 2000/518/EC",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000D0518",
+          "sha256": "e545919089ee7b2b06e6636c3734b123bb09e51d9e39dc90677d8e3b9853f93d",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32000D0518"
+        },
+        {
+          "name": "Adequacy decision: Uruguay 2012/484/EU",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012D0484",
+          "sha256": "6b74b29aaf173fa2a7d2e9b6c413f36919e75ae8314c06ad1bd74a44299ba2d3",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32012D0484"
+        },
+        {
+          "name": "Adequacy decision: Brazil 2026/179",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D0179",
+          "sha256": "0c8eaeeda165f5ebe2fc747520961f3a2d600d81398d83fb293ddab6d6f97a40",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32026D0179"
+        },
+        {
+          "name": "Implementing Decision (EU) 2023/1795 (EU-US DPF)",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj",
+          "sha256": "3a10c7e679fe1370b06d0812218984ed4b928dde6c7bc6247ee30aeba9963396",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32023D1795"
+        },
+        {
+          "name": "Implementing Decision (EU) 2021/1772 (UK)",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1772/oj",
+          "sha256": "db39957dd5eed5928292c153bdc7ccced5a9c51427333f64382b68b49c7b772b",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32021D1772"
+        },
+        {
+          "name": "Commission Implementing Decision C(2025) 8771 amending 2021/1772",
+          "url": "https://commission.europa.eu/document/download/b36eedab-43b8-46eb-ac30-a8d1e6e69f51_en?filename=Renewal%20UK%20adequacy%20GDPR.pdf",
+          "sha256": "1326540de2499bdb8be5ff4fbc435a5abd90c2b0e55a6114c97a324fe5c55d69",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "Adequacy decision of 2025 for the European Patent Organisation (C(2025) 4626)",
+          "url": "https://commission.europa.eu/document/download/2687dc39-5217-4165-8db6-b1294dc5b591_en?filename=EPO%20Adequacy%20Decision%20July%202025.pdf",
+          "sha256": "076c80b6e59fb8d09a49c180b1b3571ff31022525bd4f4793c1e8bd0913a865c",
+          "hash_of": "official file as fetched 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "The list of adequacy decisions as it stood on the Commission page on 2026-12-21, with the text of each decision read for its operative articles (scope, expiry, review). Each entry in the list says what was read; 'not checked' fields were not read. The Commission page is dynamic: its hash is that of the page as fetched that day."
+    },
+    "references/art49.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU/DE",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679",
+      "last_verified": "2026-12-21",
+      "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "EDPB Guidelines 2/2018",
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_2_2018_derogations_en.pdf",
+          "sha256": "74882062cdcdb1e003399604524e76d88ad857b6aa1b7a6b4afd459cb55773b6",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "OLG Muenchen, Hinweisbeschluss 21 U 3882/25 e (BAYERN.RECHT)",
+          "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-10016",
+          "sha256": "0919c49102e38d248886e97060446e9cbf60c4eb2e03940d7e6b76307e631069",
+          "hash_of": "passage file saved when read 2026-12-21 (the official page is not byte-stable or refuses plain download)"
+        },
+        {
+          "name": "Commission Q&A on the SCCs, questions 23, 24, 29, 30, 44",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+          "sha256": "a4676f061052bbdd4182ccd5ca43d39e6ebdc76751721500066cd7c7ab4ef3d8",
+          "hash_of": "page as fetched 2026-12-21 (the file read; the official page is not byte-stable, so a later download may differ)"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Art. 49 and Arts 4(11), 7 GDPR in the Cellar text, EDPB Guidelines 2/2018 (section headings; no paragraph numbers; necessity test, 2.1, 2.2, 2.8), the Commission Q&A question 23 (Thai travel agency example) and the Munich order of 11 May 2026 (Rn. 12, 14, 15) read on 2026-12-21 (passage files 11, 12, 13; Q&A page as passage file 65). 'Last resort' is the EDPB's word for the second subparagraph only."
+    },
+    "references/assessment-steps.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "36d34fe340cc140fc38919cdaea2710042c0e6cb48f8d7cecd6819d75de937b4",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "EDPB Recommendations 02/2020",
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_recommendations_202002_europeanessentialguaranteessurveillance_en.pdf",
+          "sha256": "db41e123c778aef6d83169c6683b7ea1973fc24647a7be89af5251a78f528fff",
+          "hash_of": "official file as fetched 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "The six steps, the outcomes (paras 38, 43.1 to 43.3, 49), paras 47 and 57 and Annex 2 of EDPB Recommendations 01/2020 v2.0, and the essential guarantees of Recommendations 02/2020, read on 2026-12-21 (passage files 14, 59, 61)."
+    },
+    "references/countries/ae.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "AE",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1972/download",
+      "last_verified": "2026-12-21",
+      "sha256": "3f7c42d3c3db2246832071231e012e0895697b8b20286b2b41e3cd7a5112f5ad",
+      "hash_of": "passage file saved when read 2026-12-21",
+      "also": [
+        {
+          "name": "Decree-Law 34/2021",
+          "url": "https://uaelegislation.gov.ae/en/legislations/1526/download",
+          "sha256": "76d4fb9b3bb1d96f063568169f37d0feb6ad8026fd7d8dc1aa67e3ace27b9c72",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "ADGM Data Protection Regulations 2021",
+          "url": "https://www.adgm.com/operating-in-adgm/office-of-data-protection",
+          "sha256": "803c03d9f130d69f1428615df638cf5684bdc846d454b2d5c47ce9269b24f836",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "DIFC Commissioner of Data Protection pages",
+          "url": "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+          "sha256": "d80ba79012f520fa45a28d8c147dca2560469778c60da69c899d7173f271a071",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official passages on 2026-12-21 (files 30-ae-*; the official PDF refuses a plain download, so the hash is that of the passage file; some passages are search excerpts). Facts that could not be read are marked not checked in the sheet."
+    },
+    "references/countries/au.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "AU",
+      "url": "https://www.legislation.gov.au/C2004A03712/latest",
+      "last_verified": "2026-12-21",
+      "sha256": "263f8d1ab7cef757f4fa0aee61190b05770aa113dce2294fb831c350177a3355",
+      "hash_of": "passage file saved when read 2026-12-21",
+      "also": [
+        {
+          "name": "Home Affairs: assistance and access administrative guidance",
+          "url": "https://www.homeaffairs.gov.au/nat-security/files/assistance-access-administrative-guidance.pdf",
+          "sha256": "f96179319847a9339d12da9d4b44330ff46a01004fd1523ba9e7530ad92f3860",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Hansard 2018 (TOLA assessors; search excerpt)",
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display",
+          "sha256": "d951350841018bce86f648d0fa2b21a4eda96391d3ce4dcf6682fecf524e19a2",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official passages on 2026-12-21 (files 31-au-*, mostly search excerpts, so the hash is that of the passage file)."
+    },
+    "references/countries/br.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "BR",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D0179",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32026D0179",
+      "last_verified": "2026-12-21",
+      "sha256": "0c8eaeeda165f5ebe2fc747520961f3a2d600d81398d83fb293ddab6d6f97a40",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Commission press release IP/26/229",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_229",
+          "sha256": "97736d58f0d9913b4bad74747ebac430b1ec61de9a787a2a5061f8a8afa25b40",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Decision (EU) 2026/179, Art. 1, Art. 3(4) and the scope, read on 2026-12-21 (passage file 04); the sheet points to the adequacy list."
+    },
+    "references/countries/cn.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "CN",
+      "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116_2.htm",
+      "last_verified": "2026-12-21",
+      "sha256": "dc961e2324284323bc5a3d42092bc460adb5b5ff51201de3b9b2c0c016123e85",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Data Security Law Arts 35, 36 (NPC English site)",
+          "url": "http://en.npc.gov.cn.cdurl.cn/2021-06/10/c_689311.htm",
+          "sha256": "0342ed346585a0b2b5c6dd6f96f359a3643dd1277fed75843450d198bc693359",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "National Intelligence Law Arts 7, 14, 16",
+          "url": "https://www.pdsjjw.gov.cn/sitesources/hbsjcj/page_pc/ztzl/gjaqjy/articlea3345f9f0a364bf1a4737eba1aaa3c7d.html",
+          "sha256": "af8a5e6525757d8fe40aa8f21ddb737e4af5f992c2e853f8b10bc70571b7dba6",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "PIPL Art. 41 (CAC page)",
+          "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+          "sha256": "0e7690a1307c233c756e5ed0fe22e8c47c2b855bf3ee6e163e8f5f9d799d09ce",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official passages on 2026-12-21 (files 32-cn-*; English texts are marked 'for reference only'; the Cybersecurity Law amendment of 2025 is described in file 32-cn-cybersecurity-law)."
+    },
+    "references/countries/gb.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "UK",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1772/oj",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32021D1772",
+      "last_verified": "2026-12-21",
+      "sha256": "db39957dd5eed5928292c153bdc7ccced5a9c51427333f64382b68b49c7b772b",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Commission Implementing Decision C(2025) 8771 amending 2021/1772",
+          "url": "https://commission.europa.eu/document/download/b36eedab-43b8-46eb-ac30-a8d1e6e69f51_en?filename=Renewal%20UK%20adequacy%20GDPR.pdf",
+          "sha256": "1326540de2499bdb8be5ff4fbc435a5abd90c2b0e55a6114c97a324fe5c55d69",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "Commission press release IP/25/3059",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_3059",
+          "sha256": "03699ef9b51ce427efdec9d9c906b5bc341003169cb5cac8cac8984f546df417",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Art. 1 and Art. 4 of Decision 2021/1772 read at eur-lex on 2026-12-21 (passage file 72), the 2025 amendment (Arts 1, 2, recitals 1, 3, 8, 37; passage file 56) and the press release."
+    },
+    "references/countries/generic.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "How to find the law of a country without a sheet (official sites only, ask before research). The skill's own method; it reproduces no official text."
+    },
+    "references/countries/in.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "IN",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Telecommunications Act, 2023 (Gazette of India); only an excerpt of s. 20(1) was read",
+          "url": "https://egazette.gov.in/WriteReadData/2023/250880.pdf",
+          "sha256": "302df7ba4ed69e9054202d55248f604d32d8568a22a2e5489ac3041478635577",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "DPDP Rules 2025: MeitY and PIB pages",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014",
+          "sha256": "904eae8fbaa14326bee9ba18614d8648d3e67fc6e8935b3d12f87f0a804588c7",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Telecommunications Act 2023 s. 20(1) excerpt and the failed attempts for IT Act s. 69",
+          "url": "https://egazette.gov.in/WriteReadData/2023/250880.pdf",
+          "sha256": "e5b04f475f9d2a82841c2de7876d697ef62ff383a9a63338cc1ba90443693ff5",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "DPDP Act ss. 1, 16, 17, 36 read in the Gazette (passage file 62); DPDP Rules 2025 from the MeitY and PIB pages (file 19); Telecommunications Act 2023 s. 20(1) from an excerpt only (file 73). IT Act s. 69 and the 2009 interception rules were NOT read (five attempts on 2026-12-21); they stay 'not checked' in the sheet."
+    },
+    "references/countries/ru.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "RU",
+      "url": "http://www.kremlin.ru/acts/bank/24154/print",
+      "last_verified": "2026-12-21",
+      "sha256": "858c6646e10ec4b6ca7c7c9f0b01dd66e1823873d5e705e78afc2f23267391f2",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "126-FZ Art. 64 and 144-FZ Art. 8",
+          "url": "http://www.kremlin.ru/acts/bank/49053/print",
+          "sha256": "98876ead6cfc7a4819cc353eb4e614b511f8d116c8e76da59df09b129a63aa69",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Council of Europe: Russia ceases to be a party to the ECHR",
+          "url": "https://www.coe.int/en/web/portal/-/russia-ceases-to-be-a-party-to-the-european-convention-of-human-rights-on-16-september-2022",
+          "sha256": "69de845bebe6e298633f940b51b5e86f857e47ef3c435b4a6dafe66bd74339ab",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "ECtHR Zakharov v. Russia, Grand Chamber, press release",
+          "url": "https://hudoc.echr.coe.int/",
+          "sha256": "12ec491a22852c233ee24a5469e4f3bc1950edbb2e657349311cf1d43cbfa17a",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official passages on 2026-12-21 (files 33-ru-*; the texts are in Russian; titles and numbers of 242-FZ and 90-FZ only were confirmed)."
+    },
+    "references/countries/sg.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "SG",
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012?ViewType=Pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "4f2cc8e92a7d3d3ab1e8c6156753ba269283ff32cc0c550140613d8c1bda0f21",
+      "hash_of": "passage file saved when read 2026-12-21",
+      "also": [
+        {
+          "name": "Criminal Procedure Code s. 20",
+          "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=P14-",
+          "sha256": "d1259471719ef6bf412fbbe1f7b1d849bcc26ac3309e93dd61f10a64359411ac",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Online Criminal Harms Act 2023",
+          "url": "https://sso.agc.gov.sg/Act/OCHA2023",
+          "sha256": "ae4b702ce9e8af4ed29ffe9bcf86ee9962a9a6a69f207db2023fba296b4a03dd",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "PDPA Amendment Act 2020",
+          "url": "https://sso.agc.gov.sg/Acts-Supp/40-2020/",
+          "sha256": "3378bfe20a7b12ee9c9ed652d3de431ebc2428e54a54db1c677a52b223f067d1",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official passages on 2026-12-21 (files 34-sg-*; the official site refuses a plain download, so the hash is that of the passage file)."
+    },
+    "references/countries/tr.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "TR",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "1ad27253b0068d4c3d991b92b68c6bc1104439430160f4350a3f04fbb211f2b5",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "MIT Law 2937 (mevzuat.gov.tr)",
+          "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2937.pdf",
+          "sha256": "2476d436de87f773d546727f74b16d03a0a2db90d60ec45344a6446b87e7f351",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "KVKK transfer regulation and four standard contracts",
+          "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/13711235-abb6-4b17-9a6b-0a68c1ad86c5.pdf",
+          "sha256": "c05bdb8374b9eebd6c93b524dec64e04cb67c4f1b8c8a2c5fce58b90a70a9a16",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Constitutional Court decision on CMK Art. 134",
+          "url": "https://www.anayasa.gov.tr/",
+          "sha256": "b2203b866f4f28602ff8486bc2ae0c484cc3ec606067586e77d59692480b6614",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official texts on 2026-12-21 (files 35-tr-*); CMK Art. 134 annulment effective 25 Feb 2027 per the Official Gazette of 25 May 2026."
+    },
+    "references/countries/us.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "US",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32023D1795",
+      "last_verified": "2026-12-21",
+      "sha256": "3a10c7e679fe1370b06d0812218984ed4b928dde6c7bc6247ee30aeba9963396",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "EDPB information note on the US adequacy decision (July 2023)",
+          "url": "https://www.edpb.europa.eu/system/files/2023-07/edpb_informationnoteadequacydecisionus_en.pdf",
+          "sha256": "7fcad7256cf78f7df9fc64234a65e8b75e593e1ea31e6d9af44336ba916872bd",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB letter of 31 July 2026 on Trump v. Slaughter",
+          "url": "https://www.edpb.europa.eu/system/files/2026-08/edpb_letter_20260731_us_supremecourt_judgment_trump_v_slaughter_en.pdf",
+          "sha256": "5afb4e5e32c78d6fca26c129f853b051f48e6c7d804a46867d53b7340dc7b57b",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "Latombe appeal C-703/25 P, OJ C/2025/6610",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0703",
+          "sha256": "aeac890105b29c20b6254cb471ee5702eafc875eeeef7fc749f8848e19dc99ec",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Congress: S. 1353 All Actions and Congressional Record (Section 702 extension)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353/all-actions",
+          "sha256": "2ec67031191f2c36ac722f7de659ea2d72eb97838a388b261b6056922039dea0",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "PCLOB board page",
+          "url": "https://www.pclob.gov/Board/Index",
+          "sha256": "14bc708a3e16bbed1fcaf46ace115b464b05d96e877d8978bc803a36722e1c7c",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Decision (EU) 2023/1795 read in full on 2026-12-21 (all recitals, Arts 1 to 3, extracts of Annex I; passage files 70 and 71), the EDPB note, the EDPB letter, the Latombe appeal notice, congress.gov and the PCLOB page. Only the Commission's description of EO 14086, FISA and EO 12333 was read, not those texts."
+    },
+    "references/countries/za.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "1f5d09b0bcb5e02b24b6b12e1f39bc1ff39606e949ace89e343639f2fc32d154",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Cybercrimes Act 2020 commencement notice",
+          "url": "https://www.justice.gov.za/legislation/notices/2021/20211130-gg45562re11363proc42-CyberCrimes.pdf",
+          "sha256": "fff2d5d420d28d03675875c017fa9711ed3402d6423a6944416ed46c11e6d1fe",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "amaBhungane v Minister of Justice (RICA), media summary",
+          "url": "https://www.saflii.org/za/cases/ZACC/2021/3media.pdf",
+          "sha256": "88c8041dbbcd97a7c22ec2acb05b2465fedcecc24660f2d9fbdbd6120e4bea6f",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "RICA Bill order paper 8 Dec 2026",
+          "url": "https://www.parliament.gov.za/storage/app/media/Docs/order_pap/01vchl7hgtm65hdj3vencyfkcd4ahtbga3.pdf",
+          "sha256": "1f40717944cd7548aaee1022f95f8d67a98c6a92e147493eac56cd99c25c3b42",
+          "hash_of": "passage file saved when read 2026-12-21"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Sheet checked against official texts on 2026-12-21 (files 36-za-*)."
+    },
+    "references/legal-points.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU/DE/US/UK",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679",
+      "last_verified": "2026-12-21",
+      "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "Implementing Decision (EU) 2021/914 (SCCs)",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
+          "sha256": "85d76f03ea30e1cc739311df8f362b03c35cf9c3350f6d7f6e012c65c042872d",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32021D0914"
+        },
+        {
+          "name": "Implementing Decision (EU) 2023/1795 (EU-US DPF)",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj",
+          "sha256": "3a10c7e679fe1370b06d0812218984ed4b928dde6c7bc6247ee30aeba9963396",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32023D1795"
+        },
+        {
+          "name": "Implementing Decision (EU) 2021/1772 (UK)",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1772/oj",
+          "sha256": "db39957dd5eed5928292c153bdc7ccced5a9c51427333f64382b68b49c7b772b",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32021D1772"
+        },
+        {
+          "name": "Commission Implementing Decision C(2025) 8771 amending 2021/1772",
+          "url": "https://commission.europa.eu/document/download/b36eedab-43b8-46eb-ac30-a8d1e6e69f51_en?filename=Renewal%20UK%20adequacy%20GDPR.pdf",
+          "sha256": "1326540de2499bdb8be5ff4fbc435a5abd90c2b0e55a6114c97a324fe5c55d69",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB Guidelines 05/2021 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf",
+          "sha256": "ad8f627202ea9c4f12ce33093754db304a7a6f1611a771bb872489daacbda562",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB Guidelines 2/2018",
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_2_2018_derogations_en.pdf",
+          "sha256": "74882062cdcdb1e003399604524e76d88ad857b6aa1b7a6b4afd459cb55773b6",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB Recommendations 01/2020 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf",
+          "sha256": "36d34fe340cc140fc38919cdaea2710042c0e6cb48f8d7cecd6819d75de937b4",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB Recommendations 02/2020",
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_recommendations_202002_europeanessentialguaranteessurveillance_en.pdf",
+          "sha256": "db41e123c778aef6d83169c6683b7ea1973fc24647a7be89af5251a78f528fff",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB information note on the US adequacy decision (July 2023)",
+          "url": "https://www.edpb.europa.eu/system/files/2023-07/edpb_informationnoteadequacydecisionus_en.pdf",
+          "sha256": "7fcad7256cf78f7df9fc64234a65e8b75e593e1ea31e6d9af44336ba916872bd",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "EDPB letter of 31 July 2026 on Trump v. Slaughter",
+          "url": "https://www.edpb.europa.eu/system/files/2026-08/edpb_letter_20260731_us_supremecourt_judgment_trump_v_slaughter_en.pdf",
+          "sha256": "5afb4e5e32c78d6fca26c129f853b051f48e6c7d804a46867d53b7340dc7b57b",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "OLG Muenchen, Hinweisbeschluss 21 U 3882/25 e (BAYERN.RECHT)",
+          "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-10016",
+          "sha256": "0919c49102e38d248886e97060446e9cbf60c4eb2e03940d7e6b76307e631069",
+          "hash_of": "passage file saved when read 2026-12-21 (the official page is not byte-stable or refuses plain download)"
+        },
+        {
+          "name": "Latombe appeal C-703/25 P, OJ C/2025/6610",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0703",
+          "sha256": "aeac890105b29c20b6254cb471ee5702eafc875eeeef7fc749f8848e19dc99ec",
+          "hash_of": "passage file saved when read 2026-12-21"
+        },
+        {
+          "name": "Commission Q&A on the SCCs, questions 23, 24, 29, 30, 44",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+          "sha256": "a4676f061052bbdd4182ccd5ca43d39e6ebdc76751721500066cd7c7ab4ef3d8",
+          "hash_of": "page as fetched 2026-12-21 (the file read; the official page is not byte-stable, so a later download may differ)"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Every legal point with a pinpoint, read in the official texts on 2026-12-21: GDPR Arts 3, 4(11), 7, 13 to 15, 28, 30, 40(3), 42(2), 44 to 49, recitals 111 to 115; the Commission Q&A on the SCCs (23, 24, 29, 30, 44); Decisions 2021/914, 2023/1795 (in full), 2021/1772 (Arts 1 and 4) and the 2025 amendment; EDPB 05/2021, 2/2018, 01/2020, 02/2020, the US information note, the letter of 31 July 2026; the Munich order. Not read: see section 9 of the file."
+    },
+    "references/measures.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "36d34fe340cc140fc38919cdaea2710042c0e6cb48f8d7cecd6819d75de937b4",
+      "hash_of": "official file as fetched 2026-12-21",
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Annex 2 of EDPB Recommendations 01/2020 v2.0 (use cases 1 to 7, in particular 6 and 7; paras 82, 94 to 97) read on 2026-12-21 (passage files 14 and 61)."
+    },
+    "references/result-format.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The result format of this skill (head fields, twelve sections, wording of the technical check). The skill's own format; the schema is references/tia-result-schema.json."
+    },
+    "references/sccs-and-tools.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32021D0914",
+      "last_verified": "2026-12-21",
+      "sha256": "85d76f03ea30e1cc739311df8f362b03c35cf9c3350f6d7f6e012c65c042872d",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "GDPR (Reg. 2016/679)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+          "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679"
+        },
+        {
+          "name": "EDPB Guidelines 05/2021 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf",
+          "sha256": "ad8f627202ea9c4f12ce33093754db304a7a6f1611a771bb872489daacbda562",
+          "hash_of": "official file as fetched 2026-12-21"
+        },
+        {
+          "name": "Commission page on standard contractual clauses",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en",
+          "sha256": "b6aca89ddae0ca006e605d5b9d6aa4f701831464e9113669a146edfbcbe47d64",
+          "hash_of": "passage file saved when read 2026-12-21 (the official page is not byte-stable or refuses plain download)"
+        },
+        {
+          "name": "Commission Q&A on the SCCs, questions 23, 24, 29, 30, 44",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+          "sha256": "a4676f061052bbdd4182ccd5ca43d39e6ebdc76751721500066cd7c7ab4ef3d8",
+          "hash_of": "page as fetched 2026-12-21 (the file read; the official page is not byte-stable, so a later download may differ)"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Decision (EU) 2021/914 (Art. 1(1), Art. 4, recitals 7, 9, 16, Clauses 2(a), 8.7, 8.8, 9, 14, 15), Arts 3(1), 40(3), 42(2), 46, 47, 48 GDPR, EDPB 05/2021 section 3 and fn. 29, 30, the Commission's SCC page ('in the process of developing' further sets) and its Q&A (23 with the Thai travel agency example, 24, 29, 30, 44) read on 2026-12-21 (passage files 09, 10, 63, 64; Q&A page as passage file 65)."
+    },
+    "references/tia-result-schema.json": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "JSON Schema of the result head (format 2.0). The skill's own format."
+    },
+    "references/transfer-qualification.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "ad8f627202ea9c4f12ce33093754db304a7a6f1611a771bb872489daacbda562",
+      "hash_of": "official file as fetched 2026-12-21",
+      "also": [
+        {
+          "name": "GDPR (Reg. 2016/679)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+          "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+          "hash_of": "official file as fetched 2026-12-21",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "EDPB Guidelines 05/2021 v2.0 (three criteria, examples, section 4) read in the official PDF on 2026-12-21 (passage files 17 and 60), with Art. 3 and Chapter V of the GDPR. The rule that Art. 5, 24, 32 stay only where criterion 1 is met follows the 2026-10-02 check of Section 4 of the Guidelines."
+    },
+    "references/web-research.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "When and how outside research is allowed (only with consent, official sites, no names of the case). The skill's own rule."
+    },
+    "references/word-export.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "How to turn a result into a Word file on request. The skill's own method."
+    }
+  }
+}

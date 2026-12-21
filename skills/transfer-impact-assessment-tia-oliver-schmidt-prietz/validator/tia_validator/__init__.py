@@ -1,0 +1,1 @@
+"""tia structural validator package."""

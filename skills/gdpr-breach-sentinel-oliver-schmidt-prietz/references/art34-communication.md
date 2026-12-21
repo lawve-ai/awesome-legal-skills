@@ -1,76 +1,94 @@
-# Art. 34 Decision Framework — Communication to Data Subjects
+# Art. 34: telling the people affected
 
-Art. 34 is its own legal decision, not a footnote to Art. 33. Run this framework whenever the facts or the ENISA score suggest possible high risk, and record the outcome in an **Art. 34 Decision Memo** (see [templates.md](templates.md)).
+Read this when the result must say whether the people are told, or when the user
+asks about an Art. 34(3) exception. Art. 34 is its own decision, separate from Art. 33.
+The wording of the letters is in `templates-people.md`; the sources are in
+`legal-points.md` sections 4, 5 and 8.
 
----
+## Contents
+1. The test
+2. Timing
+3. The three exceptions, in this order
+4. What the message must contain
+5. How to tell them
+6. If the controller does not tell them
+7. What goes in the result file
 
-## 1. Trigger — Art. 34(1)
+## 1. The test
 
-Communicate the breach to data subjects when it is **"likely to result in a high risk to the rights and freedoms of natural persons"**.
+Art. 34(1): tell the people without undue delay when the breach "is likely to result
+in a high risk to the rights and freedoms of natural persons". High risk is a higher
+bar than the "risk" of Art. 33(1); every Art. 34 case is also an Art. 33 case
+(EDPB 9/2022 para. 82). Write the conclusion in words from the facts: what data, which
+people, what could happen to them, how likely. Factors the EDPB lists (paras 105 to
+118): type of breach, sensitivity and volume of data, ease of identification, severity
+of consequences, vulnerable people, number of people. One person can be enough
+(para. 118). An ENISA score is only an aid (`enisa-methodology.md`); it creates no
+presumption either way. If in doubt, take the cautious side (para. 119).
 
-- "High risk" is a higher threshold than the Art. 33(1) "risk" trigger — every Art. 34 case is also an Art. 33 case, never the reverse.
-- Factors raising risk to "high": special-category or financial data, identity-theft or fraud potential, vulnerable subjects, scale, malicious actor with intent to misuse, irreversibility of consequences, possibility of physical or psychological harm.
-- This is a normative legal test: bridge the ENISA score to the conclusion in writing (Legal Bridge in SKILL.md). SE ≥ 3 creates a presumption of high risk — it does not decide it.
+## 2. Timing
 
-## 2. Timing — "Without Undue Delay"
+"Without undue delay" means as soon as possible; the aim is that people can protect
+themselves (EDPB 9/2022 para. 83). There is no hour limit. The people are told on their
+own clock: not "after the authority", and not on the day the 72 hours end. Do not wait for
+a complete investigation to start. EDPB 9/2022 para. 59: with an immediate threat of
+identity theft, or special categories of data disclosed online, contain the breach and
+tell the people without undue delay; "in exceptional circumstances, this might even take
+place before notifying the supervisory authority". Notifying the authority is no reason
+to hold back a message that is required.
 
-- No fixed 72h deadline, but urgency scales with the protective value of the communication: where subjects can act (change passwords, block cards, watch for phishing), every hour of delay transfers risk to them.
-- Coordination with law enforcement may justify a short delay; document the request.
-- The SA can be notified first and subject communication follow — but do not hold subject communication hostage to a complete investigation; phased communication is acceptable.
+Law enforcement can justify a delay of the message to **the people only** (not of the
+notification to the authority), on its advice, and it ends when the reason ends: then the
+people must be told promptly (para. 95). Write down who asked and when.
 
-## 3. Exceptions — Art. 34(3) (assess ALL three, in order)
+## 3. The three exceptions (Art. 34(3)): check all three, in order
 
-### (a) Appropriate protection measures applied — *before* the breach
+Not required if any one is met:
 
-Technical and organisational measures were in place **and applied to the affected data**, in particular measures rendering the data unintelligible to unauthorised persons (e.g., state-of-the-art encryption).
+- **(a) Protection applied before.** Measures that make the data unintelligible to
+  unauthorised people, for example encryption. It must really work and the key must be
+  safe (EDPB 9/2022 paras 77 to 80; `legal-points.md` section 5). Compromised key, no
+  backup, weak or standby encryption: not available.
+- **(b) Later measures.** Measures taken afterwards ensure the high risk "is no longer
+  likely to materialise". "Reduced" is not enough. Write down the measure, the evidence
+  that it worked, and why the risk is no longer likely. If you cannot yet confirm it
+  (for example a remote wipe not acknowledged by the device), the exception is not yet
+  available: keep the decision open and check again (para. 98).
+- **(c) Disproportionate effort.** Then "there shall instead be a public communication
+  or similar measure whereby the data subjects are informed in an equally effective
+  manner". The duty stays; only the form changes. Cost alone rarely makes effort
+  disproportionate if contact data exist (own working view; the text gives no test).
 
-- Run the encryption logic tree in [enisa-methodology.md](enisa-methodology.md) §5 — do not duplicate it here. Key compromised or stored with the data → exception NOT available.
-- The EDPB template asks for this directly ("was the data unintelligible…"); answer (a)-intact, (b)-likely-subvertible, or (c)-no — claim the exception only for (a).
+The EDPB lists the same three conditions (para. 97). Whoever relies on an exception
+must be able to show it later (para. 98). Whether the controller says so or not, the
+authority can decide that a condition is met, or require the message (para. 99).
 
-### (b) Subsequent measures — *after* the breach
+## 4. What the message must contain
 
-The controller has taken subsequent measures which **ensure that the high risk is no longer likely to materialise**.
+Art. 34(2): clear and plain language; the nature of the breach; and at least the
+contact point (Art. 33(3)(b)), the likely consequences (c) and the measures taken or
+proposed, including to reduce harm (d). Plus advice on how to protect themselves
+(EDPB 9/2022 paras 85 to 87). Drafts: `templates-people.md`.
 
-- Examples: forced credential reset + session invalidation before any misuse; remote wipe confirmed; recipient of a misdirected message verifiably and credibly deleted the data before reading/use; stolen device recovered intact with forensic confirmation of no access.
-- The bar is "no longer likely to materialise" — not "reduced". Document the measure, the evidence it worked, and why residual risk is no longer high.
-- If the measure's effectiveness is unconfirmed (e.g., remote wipe not acknowledged by the device), the exception is **not yet** available — keep the decision open and re-assess.
+## 5. How to tell them
 
-### (c) Disproportionate effort → public communication instead
+Directly, in a dedicated message (paras 88, 89). A notice only in a press release or
+corporate blog is not effective (para. 90). Use the languages of the people, and accessible formats where needed (para. 91);
+not a channel the attacker may control (para. 92). With too little contact data, tell
+people when it becomes possible (para. 96). Own working points: warn them that
+criminals may use the incident for fake messages; have a contact line ready; start with
+those most at risk.
 
-Where individual communication would involve **disproportionate effort** (e.g., contact details lost in the breach itself, very large populations with no usable channel), the controller must instead make a **public communication or similar measure** informing subjects in an **equally effective manner**.
+## 6. If the controller does not tell them
 
-- This exception changes the *form*, not the duty: silence is not an option under (c).
-- Equally effective means: prominent website notice, press release, social channels the subjects actually use, in the relevant languages — combined where needed.
-- Cost alone rarely makes effort "disproportionate" when channels exist; document the comparison.
+Art. 34(4): the authority may require it, or decide that an exception is met
+(EDPB 9/2022 para. 99). A weak exception claim invites an order. Notifying the
+authority also lets the controller ask for advice on whether and how to tell people
+(paras 58, 94).
 
-## 4. Content — Art. 34(2) (referencing Art. 33(3)(b)–(d))
+## 7. What goes in the result file
 
-In clear and plain language, at minimum:
-
-1. **Nature of the breach** — what happened, in words a non-lawyer understands.
-2. **Name and contact details of the DPO** or other contact point.
-3. **Likely consequences** — honest, specific to the data involved (e.g., "phishing emails that appear to come from us", "fraudulent payment attempts").
-4. **Measures taken or proposed** — containment, mitigation, prevention.
-5. **Concrete self-protection steps** — actionable, prioritised: password changes (and everywhere reused), card blocking, fraud alerts, scepticism toward unexpected contact referencing the breach.
-
-Avoid: minimising language ("out of an abundance of caution"), burying the action steps, legalese, blaming the subject.
-
-## 5. Communication Strategy
-
-| Dimension | Guidance |
-|-----------|----------|
-| **Channel** | Direct (letter/email/in-app) is the default; public only under (c) or as a supplement. Do not use the breached channel alone if it may be attacker-controlled |
-| **Phasing** | Notify confirmed-affected subjects first; widen as the investigation scopes. Document the phasing rationale |
-| **Vulnerable subjects** | Minors (via holders of parental responsibility where appropriate), patients, elderly — prioritise and adapt language |
-| **Languages** | Communicate in the languages of the affected Member States / the languages used to provide the service |
-| **Support channel** | For scale or sensitive data: dedicated contact line / mailbox / FAQ; brief the staff answering it |
-| **Fraud/phishing warning** | Warn that criminals may exploit the breach itself ("we will never call you to ask for your password"); give the only legitimate contact route |
-| **Record** | Keep the dated content actually sent — the EDPB template (§5) and the attachment inventory both require it |
-
-## 6. Backstop — Art. 34(4)
-
-If the controller has not communicated, the SA may — after considering the likelihood of high risk — **require** communication or decide that an exception applies. Factor this in: a weak exception claim invites an SA order plus scrutiny of the delay.
-
-## 7. Decision Memo
-
-Record in the Art. 34 Decision Memo ([templates.md](templates.md)): the high-risk analysis (Legal Bridge), each Art. 34(3) exception considered with reasons, the timing decision, the strategy choices above, and approval (DPO/counsel). This memo populates §5 of the EDPB evidence file 1:1.
+Section 5: the high-risk reasoning, each exception with its reasons and evidence, the
+timing. In the head: `people: inform|public_communication|not_required|open`.
+The controller's decision goes in `decision_people` and section 4. "Not required" needs
+a written reason (EDPB 9/2022 para. 125).

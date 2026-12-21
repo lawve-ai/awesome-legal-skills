@@ -1,6 +1,16 @@
 # DPIA Risk Scoring Methodology
 
-5×5 semi-quantitative risk assessment matrix. Risks are assessed from the **data subject's perspective** per Recital 75 GDPR, EDPB Guidelines WP 248 rev.01, and the EDPB DPIA Template v1.0 (March 2026).
+5×5 semi-quantitative risk assessment matrix. Risks are assessed from the **data subject's perspective** per Art. 35(1) and (7)(c) GDPR, EDPB Guidelines WP 248 rev.01, and the EDPB DPIA Template v1.0 (March 2026).
+
+**The matrix is a working aid. A score never decides whether a high risk remains or whether the authority is consulted.** That decision is made in words, after the matrix: see "Residual risk assessment in words" below.
+
+## Contents
+- Likelihood and severity scales
+- Risk level matrix and thresholds
+- Modulating factors, the two tracks, the register format
+- Recommendation (four values)
+- Residual risk assessment in words
+- Scoring discipline
 
 ---
 
@@ -84,10 +94,14 @@ Risk Score = Likelihood × Severity
 
 | Score Range | Level | Implication |
 |-------------|-------|-------------|
-| **1–3** | **Low** | Acceptable. Document and monitor. No specific action required beyond existing safeguards. |
+| **1–3** | **Low** | Document and monitor. No specific action beyond existing safeguards. |
 | **4–6** | **Medium** | Action recommended. Implement additional safeguards. Monitor effectiveness. |
-| **7–12** | **High** | Action required. Significant mitigation needed before processing can proceed. Document justification if residual risk remains at this level. |
-| **13–25** | **Very High** | Processing may not be permissible without fundamental redesign. Art. 36 prior consultation with the SA is likely required if residual risk remains at this level after all feasible mitigations. |
+| **7–12** | **High** | Action required. Mitigation needed before the processing starts. The residual risk assessment in words (below) still has to be made: "High" is covered by it. |
+| **13–25** | **Very High** | Fundamental redesign likely needed. The residual risk assessment in words (below) still has to be made: "Very High" is covered by it, not settled by it. |
+
+These level names and ranges are this skill's own working scale. They are not
+legal terms and do not map one to one onto the "high risk" of Art. 35(1) and
+Art. 36(1); no official text defines such a mapping.
 
 **Acceptability caveat (EDPB 2026, fn. 9):** A risk may be deemed non-acceptable even at low likelihood if the potential severity is very high. Extremely serious consequences for data subjects can make a risk unacceptable regardless of how rarely the event is expected to occur.
 
@@ -162,16 +176,47 @@ Both tracks feed into a single inherent risk assessment table (EDPB Section 4.1.
 
 ---
 
-## DPIA Verdict
+## Recommendation (four values)
 
-Four outcomes per EDPB 2026 template (Section 6):
+The skill proposes one of four recommendations. The decision is the
+controller's (Art. 24(1), 35(1)). Never write "approved" or "rejected".
 
-| Verdict | Meaning |
-|---------|---------|
-| **APPROVED** | All residual risks are acceptable. No Art. 36(5) consultation requirement. Processing may proceed. |
-| **CONDITIONALLY APPROVED** | Processing may proceed only after specified conditions are met. List each condition with a cross-reference to the relevant mitigation in the action plan. |
-| **CONSULT SA** | Residual risk remains high despite all feasible mitigations (Art. 36(1)), or national law requires SA consultation/prior authorization (Art. 36(5)). Processing must not begin until SA response is received or the statutory period has elapsed. |
-| **REJECTED** | Processing must be abandoned. Risks are unacceptable, required tests cannot be passed, or the DPO/SA has advised against proceeding. |
+| Recommendation (`result-format.md` code) | Meaning |
+|---|---|
+| **Proceed** (`proceed`) | The legal basis is shown (Art. 6, and Art. 9(2) or Art. 10 where needed), no high risk remains once the measures are taken into account, every measure the assessment relies on is in place, no stop or blocking open point is left, and no national law requires consultation or authorisation (Art. 36(5)). |
+| **Proceed with conditions** (`proceed_with_conditions`) | The legal basis is shown and no high risk remains if the measures are taken. List each measure not yet in place as a condition before the start, with a reference to the measure. Not while a national law requires consultation or authorisation (Art. 36(5)). |
+| **Consult the authority before starting** (`consult_authority`) | A high risk remains, or national law requires consultation or prior authorisation (Art. 36(5)); the latter holds whatever the residual risk. The processing does not start before the controller has consulted (Art. 36(1)), or has the authorisation where one is required; silence of the authority is no approval (`consultation-art36.md`). |
+| **Redesign or abandon** (`redesign_or_abandon`) | The risks are not acceptable, a required test cannot be passed, or the controller chooses to stop. |
+
+The advice of the data protection officer does not produce a recommendation by
+itself. If the officer advises against the processing, record the advice (date,
+whole or part) and what the controller decides on it (`full-assessment.md`
+section 3). "Abandon on the officer's advice" may be offered as one possible
+decision; the EDPB explainer to its template (para. 49, a consultation text, not
+law) lists it among the reasons to abandon.
+
+## Residual risk assessment in words
+
+After the matrix, answer in words: **does a high risk remain once the measures
+are taken into account, including a rare but very grave harm?**
+
+1. Name the measures the answer rests on and say in words what each one changes
+   (which risk; likelihood, severity or both). A link or code is not enough.
+2. Each measure not yet in place, including each one the skill proposes, is a
+   **condition before the start**; the recommendation is then at most "proceed
+   with conditions". `measures_not_in_place` equals the number of conditions.
+3. If a high risk remains: "consult the authority before starting" or "redesign
+   or abandon".
+4. If this cannot be said yet: `high_risk_remains: open`, status `draft`, the
+   recommendation written as provisional and never plain `proceed`.
+5. No level name decides: "High" and "Very High" both go through this question.
+6. The skill proposes; the user confirms. The skill never certifies that a
+   measure is implemented.
+
+Law: Art. 35(7)(d) and Art. 36(1) (read 2026-12-20); WP 248 rev.01, section
+III.E, pp. 18-19 (the sentence is on p. 19): "Whenever the data controller cannot find sufficient measures to
+reduce the risks to an acceptable level (i.e. the residual risks are still
+high), consultation with the supervisory authority is required."
 
 ---
 
@@ -179,7 +224,7 @@ Four outcomes per EDPB 2026 template (Section 6):
 
 1. **Always justify scores with reference to the anchor descriptions.** "Likelihood 3 because precedent exists in the sector (X incident at comparable organization) and current access controls are standard but not hardened."
 
-2. **Score inherent risk first, then re-score as residual risk after additional mitigations.** This shows the effect of safeguards and makes the DPIA defensible. Inherent risk assumes the baseline set of planned measures; residual risk reflects the level after additional mitigations have been applied.
+2. **Score inherent risk first, then re-score as residual risk after additional mitigations.** This shows the effect of safeguards and makes the DPIA defensible. Inherent risk assumes the baseline set of measures already in place; residual risk reflects the level after additional measures. A measure that is only planned is a condition before the start, not an effect already achieved.
 
 3. **Mitigations primarily reduce likelihood.** Encryption, access controls, and pseudonymization reduce the probability of the risk materializing. They rarely reduce severity — if the risk does materialize despite safeguards, the impact on the data subject is often unchanged. Note: mitigations that are already part of the baseline design are reflected in the inherent risk score; only *additional* mitigations (Section 4.2) affect the residual risk score.
 

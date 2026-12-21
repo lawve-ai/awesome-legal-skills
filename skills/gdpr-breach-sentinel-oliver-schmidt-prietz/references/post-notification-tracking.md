@@ -1,47 +1,31 @@
-# Post-Notification Tracking
+# After the notification: keeping the case in order
 
-After the initial assessment and notification, the skill supports ongoing case management.
+Read this when the user comes back to a case after the first notification, or asks
+what is still open. The result file is the record; update it, do not start a new
+document.
 
-## Tracking Dashboard
+## What to track (as lines in the log, section 6, and in the head)
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║              POST-NOTIFICATION TRACKER                        ║
-╠══════════════════════════════════════════════════════════════╣
-║ Incident Reference: [ID]                                     ║
-║ Date of Initial Assessment: [Date]                           ║
-╠══════════════════════════════════════════════════════════════╣
-║ SA NOTIFICATION                                              ║
-║ ☐ Initial notification submitted    Due: [Date] Status: [ ]  ║
-║   Type: [New — Complete / New — Incomplete (phased)]         ║
-║ ☐ SA acknowledgment received        Status: [ ]              ║
-║ ☐ Follow-up notification sent       Due: [Date] Status: [ ]  ║
-║   (completing/amending — reference prior notification ID)    ║
-║ ☐ Withdrawal filed (if applicable)  Date: [ ] Reason: [ ]    ║
-║ ☐ SA inquiry response (if any)      Due: [Date] Status: [ ]  ║
-╠══════════════════════════════════════════════════════════════╣
-║ DATA SUBJECT NOTIFICATION                                    ║
-║ ☐ Communication drafted             Status: [ ]              ║
-║ ☐ Communication sent                Date: [ ]                ║
-║ ☐ Subject inquiries tracked         Count: [ ]               ║
-╠══════════════════════════════════════════════════════════════╣
-║ MITIGATION EXECUTION                                         ║
-║ ☐ Phase 1 (Immediate) complete      Due: T0+4h   Status: [ ]║
-║ ☐ Phase 2 (Technical) complete      Due: T0+72h  Status: [ ]║
-║ ☐ Phase 3 (Organizational) complete Due: T0+30d  Status: [ ]║
-╠══════════════════════════════════════════════════════════════╣
-║ DOCUMENTATION                                                ║
-║ ☐ Internal Compliance Log finalized Status: [ ]              ║
-║ ☐ Root cause analysis completed     Status: [ ]              ║
-║ ☐ Lessons learned documented        Status: [ ]              ║
-║ ☐ DPIA update (if required)         Status: [ ]              ║
-║ ☐ Art. 30 records updated           Status: [ ]              ║
-╚══════════════════════════════════════════════════════════════╝
-```
+- Authority: first notification sent (time, reference given by the authority); the
+  authority's questions and our answers (dates); follow-up notifications
+  (`templates-authority.md`, templates 2 to 4); an update (no breach occurred, or a duplicate), if any.
+- People: letter drafted, sent (date, channel, how many, how many bounced); questions
+  received; the Art. 34 decision and its reasons (`art34-communication.md`).
+- Other regimes: each notification with date and reference (`parallel-regimes.md`).
+- Measures: each action from the plan with the date it was done.
+- Records: root cause written down; processing record and risk assessments updated if
+  the breach changes them; lessons learned.
 
-## Follow-Up Prompts
+## When something changes
 
-At the end of each session, remind the user:
-- "Would you like me to generate any documentation as .docx files?"
-- "Do you need me to research your specific SA's notification portal and requirements?"
-- "Would you like to update the post-notification tracker?"
+If new facts change the risk, the numbers or the awareness time: update the head
+(`status`, `risk`, `authority`, `people`), add a log line with the time and the reason,
+run the check program again, and decide whether a follow-up notification is due
+(Art. 33(4): without undue further delay). Do not overwrite old log lines.
+
+## Closing the case
+
+Close it when the authority has no open questions, the people were told or the reasons
+for not telling are written, the measures are done or scheduled with owners, and the
+log is complete. Set `status: decided` only when the controller has taken the decisions
+(`decision_authority`, `decision_people`).

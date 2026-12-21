@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21",
+  "files": {
+    "references/art34-communication.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679",
+      "last_verified": "2026-12-21",
+      "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+      "also": [
+        {
+          "name": "EDPB Guidelines 9/2022 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf",
+          "sha256": "063f63d2b78a669b9af4b45fec2e16c7e6e1442989bf7d70c756361824306e6e"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Art. 34 GDPR and EDPB Guidelines 9/2022 paras 77 to 99, read in the official texts on 2026-12-21; working points marked as own in the file."
+    },
+    "references/edpb-cases.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2022-01/edpb_guidelines_012021_pdbnotification_adopted_en.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "3a488520ab3a14500911ae44ac9cc5bcc3aa2242b2457f87bcd5286a10ae5949",
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "The 18 examples of EDPB Guidelines 01/2021 v2.0: facts, outcome (from the 'Actions necessary' boxes) and paragraph numbers read in the official PDF on 2026-12-21."
+    },
+    "references/edpb-template-evidence-file.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Field map built from the EDPB consultation template [2026] v1.0 (https://www.edpb.europa.eu/system/files/2026-06/edpb_template_2026_data_breach_notification_v1.0_en.docx). The template was not re-read on 2026-12-21 and its final status is not checked, so this file is carried as own work, not as a verified copy."
+    },
+    "references/enisa-methodology.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.enisa.europa.eu/sites/default/files/publications/Data%20breach%20severity%20methodology_1.0.pdf",
+      "last_verified": "2026-12-21",
+      "sha256": "5595c3269f8a3da6b232260081dfc86f027122e5a67ca1140156d461058c5750",
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "ENISA working document v1.0 (December 2013): tables and formula read in the official PDF on 2026-12-21; the paper's own web page is https://www.enisa.europa.eu/publications/dbn-severity. Own additions are marked as own in the file."
+    },
+    "references/legal-points.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU/DE/UK",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32016R0679",
+      "last_verified": "2026-12-21",
+      "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d",
+      "also": [
+        {
+          "name": "EDPB Guidelines 9/2022 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf",
+          "sha256": "063f63d2b78a669b9af4b45fec2e16c7e6e1442989bf7d70c756361824306e6e"
+        },
+        {
+          "name": "EDPB Guidelines 01/2021 v2.0",
+          "url": "https://www.edpb.europa.eu/system/files/documents/2022-01/edpb_guidelines_012021_pdbnotification_adopted_en.pdf",
+          "sha256": "3a488520ab3a14500911ae44ac9cc5bcc3aa2242b2457f87bcd5286a10ae5949"
+        },
+        {
+          "name": "Reg. 1182/71",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31971R1182",
+          "hashed_url": "http://publications.europa.eu/resource/celex/31971R1182",
+          "sha256": "d04e07610a25c0dad545733afff515b670eb5a428480c71a6cd7a3a4732c74a5"
+        },
+        {
+          "name": "BDSG s. 41",
+          "url": "https://www.gesetze-im-internet.de/bdsg_2018/__41.html",
+          "sha256": "78403922cac1e077666f2e7a18559cba59326133feeabaa484067dfa8629ab8c"
+        },
+        {
+          "name": "BDSG s. 42",
+          "url": "https://www.gesetze-im-internet.de/bdsg_2018/__42.html",
+          "sha256": "04b1e36c91d66c1492c04186ea60cba9da7574a4819db4790cd2b2b6c0a60f97"
+        },
+        {
+          "name": "BDSG s. 43",
+          "url": "https://www.gesetze-im-internet.de/bdsg_2018/__43.html",
+          "sha256": "96c2a815b477827fbafe48bc2db3b1e1264c85cda3312ff47d735f3e402d45c6"
+        },
+        {
+          "name": "TKG s. 169",
+          "url": "https://www.gesetze-im-internet.de/tkg_2021/__169.html",
+          "sha256": "afc93e026a6b87a3bfdfd96aa4e85d015be676c7cb307fc25cd6722566ff1722"
+        },
+        {
+          "name": "NIS2 (Dir. 2022/2555)",
+          "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32022L2555",
+          "sha256": "6ee66d5c419d9a056fb98d94083cacf9b818803bd6b416435718e0d4919cb589"
+        },
+        {
+          "name": "DORA (Reg. 2022/2554)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32022R2554",
+          "sha256": "cf50d8f023d23b2a56f535aaee0760eba7f1925ef08a9858c5c31d43d414f46b"
+        },
+        {
+          "name": "eIDAS (Reg. 910/2014, text as published in the OJ)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2014/910/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32014R0910",
+          "sha256": "b4fa35255bc0ad6b7a8275cfa329a1f17f91830299b8096e6d5e6a3169b27f33"
+        },
+        {
+          "name": "Reg. 2024/1183 (amends eIDAS)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R1183",
+          "sha256": "1e0f838b7fdb1a07ddbc359c836796cb8fe5ba44f812ae4c4884cc4319add8cf"
+        },
+        {
+          "name": "AI Act (Reg. 2024/1689)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R1689",
+          "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+        },
+        {
+          "name": "Reg. 2026/1744 (amends the AI Act)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32026R1744",
+          "sha256": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db"
+        },
+        {
+          "name": "ENISA severity methodology, working document v1.0, December 2013",
+          "url": "https://www.enisa.europa.eu/sites/default/files/publications/Data%20breach%20severity%20methodology_1.0.pdf",
+          "sha256": "5595c3269f8a3da6b232260081dfc86f027122e5a67ca1140156d461058c5750"
+        },
+        {
+          "name": "UK GDPR Art. 3",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+          "sha256": "3e90056c70e50dd6fa06e813f765a045efb2cd43b941d690245fff30e3413a19"
+        },
+        {
+          "name": "UK GDPR Art. 33",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "sha256": "a3b4c57bc830146773452b0de967453738644b2303e3db1a2cba3642cf8dcd79"
+        },
+        {
+          "name": "UK GDPR Art. 34",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/34",
+          "sha256": "4a27c03182fdad08bf6fdc6050da83206c84f35f49bd945e972efb9dfb398a18"
+        },
+        {
+          "name": "CRA (Reg. 2024/2847)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R2847",
+          "sha256": "fe0cca4a0caec50e7cf5a91432b94a19b211f86be8584fdba56372bdcea571ed"
+        },
+        {
+          "name": "Delegated Reg. 2025/301 (DORA time limits)",
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32025R0301",
+          "sha256": "052c6f97988fc7e0753c2fc64d7b9aa985b3aab309e4e6d7bfc54f11c4b83554"
+        },
+        {
+          "name": "Medical devices (Reg. 2017/745, text as published in the OJ)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32017R0745",
+          "sha256": "81790aaa50163ca27e3794c82cfa8cee875cae2dace3ad3ab9e72d9f890e94f5"
+        },
+        {
+          "name": "BSIG s. 32",
+          "url": "https://www.gesetze-im-internet.de/bsig_2025/__32.html",
+          "sha256": "be3622c48e8144cc18a0e61cddac62c9b8a11080edcacdf721382d70b306d95b"
+        },
+        {
+          "name": "BSIG s. 28",
+          "url": "https://www.gesetze-im-internet.de/bsig_2025/__28.html",
+          "sha256": "10f890ea13bafa9c561df7d908ad226b9d5c839404e10eeb4942708ba7f0d3d8"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Legal points with pinpoints, read in the official texts on 2026-12-21. The hash of each text is of the file as saved on that day. The Council press release of 21 October 2026 (section 3) was read on the same day at https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/ (the page was not saved, so no hash; the proposal text itself was not read). The eIDAS text hashed is the one published in the OJ in 2014; the deletion of its Art. 19 was read in NIS2 Art. 42."
+    },
+    "references/mitigation-playbook.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The skill's own working method for an action plan; reproduces nothing official."
+    },
+    "references/parallel-regimes.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU/DE",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
+      "hashed_url": "http://publications.europa.eu/resource/celex/32022L2555",
+      "last_verified": "2026-12-21",
+      "sha256": "6ee66d5c419d9a056fb98d94083cacf9b818803bd6b416435718e0d4919cb589",
+      "also": [
+        {
+          "name": "DORA (Reg. 2022/2554)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32022R2554",
+          "sha256": "cf50d8f023d23b2a56f535aaee0760eba7f1925ef08a9858c5c31d43d414f46b"
+        },
+        {
+          "name": "eIDAS (Reg. 910/2014, text as published in the OJ)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2014/910/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32014R0910",
+          "sha256": "b4fa35255bc0ad6b7a8275cfa329a1f17f91830299b8096e6d5e6a3169b27f33"
+        },
+        {
+          "name": "Reg. 2024/1183 (amends eIDAS)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R1183",
+          "sha256": "1e0f838b7fdb1a07ddbc359c836796cb8fe5ba44f812ae4c4884cc4319add8cf"
+        },
+        {
+          "name": "AI Act (Reg. 2024/1689)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R1689",
+          "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+        },
+        {
+          "name": "Reg. 2026/1744 (amends the AI Act)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32026R1744",
+          "sha256": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db"
+        },
+        {
+          "name": "TKG s. 169",
+          "url": "https://www.gesetze-im-internet.de/tkg_2021/__169.html",
+          "sha256": "afc93e026a6b87a3bfdfd96aa4e85d015be676c7cb307fc25cd6722566ff1722"
+        },
+        {
+          "name": "CRA (Reg. 2024/2847)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32024R2847",
+          "sha256": "fe0cca4a0caec50e7cf5a91432b94a19b211f86be8584fdba56372bdcea571ed"
+        },
+        {
+          "name": "Delegated Reg. 2025/301 (DORA time limits)",
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32025R0301",
+          "sha256": "052c6f97988fc7e0753c2fc64d7b9aa985b3aab309e4e6d7bfc54f11c4b83554"
+        },
+        {
+          "name": "Medical devices (Reg. 2017/745, text as published in the OJ)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng",
+          "hashed_url": "http://publications.europa.eu/resource/celex/32017R0745",
+          "sha256": "81790aaa50163ca27e3794c82cfa8cee875cae2dace3ad3ab9e72d9f890e94f5"
+        },
+        {
+          "name": "BSIG s. 32",
+          "url": "https://www.gesetze-im-internet.de/bsig_2025/__32.html",
+          "sha256": "be3622c48e8144cc18a0e61cddac62c9b8a11080edcacdf721382d70b306d95b"
+        },
+        {
+          "name": "BSIG s. 28",
+          "url": "https://www.gesetze-im-internet.de/bsig_2025/__28.html",
+          "sha256": "10f890ea13bafa9c561df7d908ad226b9d5c839404e10eeb4942708ba7f0d3d8"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Pointers to NIS2 Art. 23(4), CRA Art. 14, BSIG ss. 28 and 32, DORA Art. 19 with Del. Reg. 2025/301 Art. 5, MDR Art. 87, eIDAS (deleted Art. 19, Art. 24(2)(fb), Art. 19a), AI Act Arts. 26(5), 73, Reg. 2026/1744 and TKG s. 169, read in the official texts on 2026-12-21; the right-hand column of the file lists what was not checked."
+    },
+    "references/post-notification-tracking.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The skill's own list of what to keep track of after a notification; reproduces nothing official."
+    },
+    "references/result-format.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The skill's own result format (format 4.0): fields, sections, check wording. Reproduces nothing official; legal points it names are in references/legal-points.md."
+    },
+    "references/strategic-advisory.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Practical advice in the skill's own words. Section 4 on the Digital Omnibus rests on the Council press release of 21 October 2026 (https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/, read on 2026-12-21; the page was not saved, so there is no hash) and COM(2025) 837 (CELEX 52025PC0837), whose text was not read."
+    },
+    "references/templates-authority.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Draft letters to authorities and controllers. Own drafts; content lists follow Art. 33(3) as read on 2026-12-21."
+    },
+    "references/templates-internal.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Internal notes. Own drafts; no official text reproduced."
+    },
+    "references/templates-people.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Draft letters to the people affected. Own drafts; content follows Art. 34(2) as read on 2026-12-21."
+    },
+    "references/web-research.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The skill's own rules for outside research (consent, official sites, no identifying terms); reproduces nothing official."
+    }
+  }
+}

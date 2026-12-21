@@ -4,7 +4,19 @@
 
 This reference documents the complete EDPB template structure field-by-field for use by DPIA Sentinel when generating EDPB-format output.
 
+> Note: the outcome words of Section 6 (REJECTED, CONSULTATION, APPROVED, CONDITIONALLY APPROVED) and the other wording below are the EDPB's own, reproduced from its consultation template. The skill does not use them as its own words; see `edpb-2026-population.md`, table 33.
+
 ---
+
+## Contents
+- Section 0 — Overview of the Processing
+- Section 1 — Systematic Description of the Processing
+- Section 2 — Analysis of the Processing
+- Section 3 — Considerations on Necessity and Proportionality
+- Section 4 — Risk Assessment and Management
+- Section 5 — Involvement of Interested Parties
+- Section 6 — Conclusion and Decision
+- Assessment Phase Cross-Reference
 
 ## Section 0 — Overview of the Processing
 

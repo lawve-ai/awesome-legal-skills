@@ -1,0 +1,643 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oliverschmidtprietz/claude-skills/skills/breach-sentinel/references/breach-result-schema.json",
+  "title": "breach-sentinel result head (format 4.0)",
+  "description": "The data head of the one result file the skill writes (YAML front matter of the Markdown result, or the same data as JSON). Defined in references/result-format.md. Facts only; no score decides. Times are ISO with offset, e.g. \"2026-12-18T17:40+01:00\" (a time without offset is accepted here and reported by the check program as TIME-1). Unknown fields are an error.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format_version",
+    "generated_by",
+    "mode",
+    "date"
+  ],
+  "properties": {
+    "format_version": {
+      "const": "4.0",
+      "description": "Format version of this head."
+    },
+    "generated_by": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The skill that wrote the result, e.g. 'breach-sentinel'."
+    },
+    "mode": {
+      "enum": [
+        "question",
+        "emergency",
+        "full"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date of this result (YYYY-MM-DD)."
+    },
+    "organisation": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The organisation the result is for."
+    },
+    "incident": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short name of the incident."
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Version number of this result, starting at 1."
+    },
+    "replaces": {
+      "type": "string",
+      "description": "Name and date of the earlier result this one replaces."
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "ready_for_decision",
+        "decided"
+      ]
+    },
+    "role": {
+      "enum": [
+        "controller",
+        "processor"
+      ],
+      "description": "The role of the organisation for the data of this result. One result file per role."
+    },
+    "personal_data_breach": {
+      "enum": [
+        "confirmed",
+        "not_a_breach",
+        "open"
+      ]
+    },
+    "aware_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$"
+        },
+        {
+          "const": "unknown"
+        }
+      ],
+      "description": "The time the organisation became aware (ISO with offset, e.g. 2026-12-18T17:40+01:00), or 'unknown'."
+    },
+    "aware_basis": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short text: why this time counts as the time of awareness."
+    },
+    "open_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "blocking"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "blocking": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "next_steps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "notification_due": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$",
+      "description": "Latest time for the notification to the authority; never later than aware_at + 72 hours (absolute); not needed with authority: not_required."
+    },
+    "risk": {
+      "enum": [
+        "unlikely",
+        "risk",
+        "high_risk",
+        "open"
+      ],
+      "description": "Risk to the people, Art. 33(1) and 34(1)."
+    },
+    "authority": {
+      "enum": [
+        "notify",
+        "not_required",
+        "open"
+      ],
+      "description": "The recommendation under Art. 33(1)."
+    },
+    "people": {
+      "enum": [
+        "inform",
+        "public_communication",
+        "not_required",
+        "open"
+      ],
+      "description": "The recommendation under Art. 34."
+    },
+    "no_notification_reason": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Reason for not notifying the authority (Art. 33(5)). Needed with authority: not_required."
+    },
+    "art34_3_exception": {
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ],
+      "description": "Exception relied on under Art. 34(3)(a), (b) or (c)."
+    },
+    "art34_3_reason": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Reason for the exception."
+    },
+    "authority_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the authority, or 'not_checked'."
+    },
+    "cross_border": {
+      "enum": [
+        "cross_border",
+        "national_only",
+        "open"
+      ]
+    },
+    "notified_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$",
+      "description": "When the authority was notified."
+    },
+    "delay_reason": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Reason for a notification after the due time (Art. 33(1))."
+    },
+    "people_informed_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$",
+      "description": "When the people were informed."
+    },
+    "decision_authority": {
+      "enum": [
+        "open",
+        "notify",
+        "not_notify"
+      ],
+      "description": "What the controller decided about the authority."
+    },
+    "decision_people": {
+      "enum": [
+        "open",
+        "inform",
+        "public_communication",
+        "not_inform"
+      ],
+      "description": "What the controller decided about the people."
+    },
+    "decided_by": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Who decided (name and role)."
+    },
+    "decided_on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?)?$",
+      "description": "When the decision was made: a date, or a time with offset."
+    },
+    "deviation_reason": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Reason when the decision departs from the recommendation."
+    },
+    "controller_informed_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$"
+        },
+        {
+          "const": "not_yet"
+        }
+      ],
+      "description": "When the processor informed the controller, or 'not_yet'."
+    },
+    "controllers_affected": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "const": "unknown"
+        }
+      ],
+      "description": "Number of controllers affected, or 'unknown'."
+    },
+    "contract_deadline": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$",
+      "description": "Deadline in the contract for informing the controller, if any."
+    },
+    "enisa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dpc",
+        "ei",
+        "cb",
+        "se",
+        "level"
+      ],
+      "description": "ENISA 2013 aid. An aid only; it decides nothing.",
+      "properties": {
+        "dpc": {
+          "type": "number"
+        },
+        "ei": {
+          "type": "number"
+        },
+        "cb": {
+          "type": "number"
+        },
+        "se": {
+          "type": "number"
+        },
+        "level": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "very_high"
+          ]
+        }
+      }
+    },
+    "uk_gdpr": {
+      "enum": [
+        "applies",
+        "does_not_apply",
+        "open",
+        "not_checked"
+      ]
+    },
+    "other_regimes_to_check": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "telecoms",
+          "nis2",
+          "cra",
+          "dora",
+          "eidas",
+          "ai_act",
+          "other"
+        ]
+      }
+    },
+    "web_research": {
+      "enum": [
+        "not_used",
+        "used_with_consent"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "question"
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      },
+      "then": {
+        "properties": {
+          "organisation": {
+            "not": {}
+          },
+          "incident": {
+            "not": {}
+          },
+          "version": {
+            "not": {}
+          },
+          "status": {
+            "not": {}
+          },
+          "role": {
+            "not": {}
+          },
+          "personal_data_breach": {
+            "not": {}
+          },
+          "aware_at": {
+            "not": {}
+          },
+          "aware_basis": {
+            "not": {}
+          },
+          "open_points": {
+            "not": {}
+          },
+          "next_steps": {
+            "not": {}
+          },
+          "replaces": {
+            "not": {}
+          },
+          "notification_due": {
+            "not": {}
+          },
+          "risk": {
+            "not": {}
+          },
+          "authority": {
+            "not": {}
+          },
+          "people": {
+            "not": {}
+          },
+          "no_notification_reason": {
+            "not": {}
+          },
+          "art34_3_exception": {
+            "not": {}
+          },
+          "art34_3_reason": {
+            "not": {}
+          },
+          "authority_name": {
+            "not": {}
+          },
+          "cross_border": {
+            "not": {}
+          },
+          "notified_at": {
+            "not": {}
+          },
+          "delay_reason": {
+            "not": {}
+          },
+          "people_informed_at": {
+            "not": {}
+          },
+          "decision_authority": {
+            "not": {}
+          },
+          "decision_people": {
+            "not": {}
+          },
+          "decided_by": {
+            "not": {}
+          },
+          "decided_on": {
+            "not": {}
+          },
+          "deviation_reason": {
+            "not": {}
+          },
+          "controller_informed_at": {
+            "not": {}
+          },
+          "controllers_affected": {
+            "not": {}
+          },
+          "contract_deadline": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "enum": [
+              "emergency",
+              "full"
+            ]
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      },
+      "then": {
+        "required": [
+          "organisation",
+          "incident",
+          "version",
+          "status",
+          "role",
+          "personal_data_breach",
+          "aware_at",
+          "aware_basis",
+          "open_points",
+          "next_steps"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "controller"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "controller_informed_at": {
+            "not": {}
+          },
+          "controllers_affected": {
+            "not": {}
+          },
+          "contract_deadline": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "processor"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "notification_due": {
+            "not": {}
+          },
+          "risk": {
+            "not": {}
+          },
+          "authority": {
+            "not": {}
+          },
+          "people": {
+            "not": {}
+          },
+          "no_notification_reason": {
+            "not": {}
+          },
+          "art34_3_exception": {
+            "not": {}
+          },
+          "art34_3_reason": {
+            "not": {}
+          },
+          "authority_name": {
+            "not": {}
+          },
+          "cross_border": {
+            "not": {}
+          },
+          "notified_at": {
+            "not": {}
+          },
+          "delay_reason": {
+            "not": {}
+          },
+          "people_informed_at": {
+            "not": {}
+          },
+          "decision_authority": {
+            "not": {}
+          },
+          "decision_people": {
+            "not": {}
+          },
+          "decided_by": {
+            "not": {}
+          },
+          "decided_on": {
+            "not": {}
+          },
+          "deviation_reason": {
+            "not": {}
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "controller"
+          },
+          "personal_data_breach": {
+            "enum": [
+              "confirmed",
+              "open"
+            ]
+          }
+        },
+        "required": [
+          "role",
+          "personal_data_breach"
+        ]
+      },
+      "then": {
+        "required": [
+          "risk",
+          "authority",
+          "people",
+          "authority_name",
+          "cross_border",
+          "decision_authority",
+          "decision_people"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "controller"
+          },
+          "personal_data_breach": {
+            "enum": [
+              "confirmed",
+              "open"
+            ]
+          },
+          "aware_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.(\\d{3}|\\d{6}))?)?(Z|[+-]\\d{2}:\\d{2})?$"
+          },
+          "authority": {
+            "not": {
+              "const": "not_required"
+            }
+          }
+        },
+        "required": [
+          "role",
+          "personal_data_breach",
+          "aware_at"
+        ]
+      },
+      "then": {
+        "required": [
+          "notification_due"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "processor"
+          },
+          "personal_data_breach": {
+            "enum": [
+              "confirmed",
+              "open"
+            ]
+          }
+        },
+        "required": [
+          "role",
+          "personal_data_breach"
+        ]
+      },
+      "then": {
+        "required": [
+          "controller_informed_at",
+          "controllers_affected"
+        ]
+      }
+    }
+  ]
+}

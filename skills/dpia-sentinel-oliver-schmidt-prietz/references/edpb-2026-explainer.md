@@ -6,6 +6,18 @@ This reference distills the EDPB's guidance on completing the DPIA template into
 
 ---
 
+## Contents
+- 1. Template Purpose and Scope
+- 2. Two Risk Categories
+- 3. Risk Assessment Methodology
+- 4. Asset-Based Risk Analysis
+- 5. Data Lifecycle Phases
+- 6. Implementation Status Model
+- 7. Necessity and Proportionality as Upstream Gates
+- 8. Four-Outcome Decision Model
+- 9. Relationship to WP 248 rev.01
+- 10. Annex: National SA DPIA Guidelines
+
 ## 1. Template Purpose and Scope
 
 The EDPB template is a **data-entry and reporting tool**, not a DPIA methodology. Key design principles:
@@ -212,7 +224,7 @@ Section 3 is assessed **before** risk mitigation (Section 4). These are sequenti
 
 ## 8. Four-Outcome Decision Model
 
-Section 6 prescribes four outcomes (para 49):
+Section 6 prescribes four outcomes (para 49). The words in the table are the **EDPB's own words** in a consultation text, reproduced as the Word template carries them; this skill's recommendations are `proceed`, `proceed with conditions`, `consult the authority before starting`, `redesign or abandon` (mapping in `edpb-2026-population.md`, table 33), and the decision is the controller's. Outcome (a) lists among its reasons that the processing was "advised by the DPO, data subjects or Supervisory Authority, etc.": that is guidance in a consultation text, not law (Arts. 35(2), 38(3), 39(1)(c) contain no veto).
 
 | Outcome | Code | When to use |
 |---|---|---|

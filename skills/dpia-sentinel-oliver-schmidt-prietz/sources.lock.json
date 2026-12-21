@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-20",
+  "files": {
+    "references/consultation-art36.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202208_identifying_lsa_targeted_update_v2_en.pdf",
+          "sha256": "6fd69a68b5b1dc1055bd07cfaf6a000044cade01e2908a3d07a90a67e34b1a18"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Art. 36 (when to consult, what to send, periods, powers) read against the official GDPR text on 2026-12-20; WP 248 rev.01 section III.E (pp. 18-19) also read. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/dpia-custom-population.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "Population guide for the skill's own 12-section Word template; the table layout and instructions are the skill's own."
+    },
+    "references/edpb-2026-explainer.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_explainer_2026_v1_en.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "647995b52467dba59f239ef6d50c9522871ff82c36863d27b7acfca9b1473f07",
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Distills the EDPB DPIA Template Explainer v1.0 (2026; methodology-agnostic guidance that comes with the template; a consultation text). The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/edpb-2026-population.md": {
+      "source_type": "template",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_2026_v1_en.docx",
+      "last_verified": "2026-12-20",
+      "sha256": "dd63eb8ef24db25639961a50e320e6c5fe674114d1478efce8f84be0ea269720",
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Table-by-table population guide for edpb-2026-template-v1.docx; the table and field names come from the official EDPB file, the instructions are the skill's own. Carries the public-consultation caveat. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/edpb-2026-template.md": {
+      "source_type": "template",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_2026_v1_en.docx",
+      "last_verified": "2026-12-20",
+      "sha256": "dd63eb8ef24db25639961a50e320e6c5fe674114d1478efce8f84be0ea269720",
+      "also": [
+        {
+          "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_explainer_2026_v1_en.pdf",
+          "sha256": "647995b52467dba59f239ef6d50c9522871ff82c36863d27b7acfca9b1473f07"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Field-by-field spec for the EDPB DPIA Template v1.0 (consultation text, adopted 10 March 2026; not yet final). The repo copy references/edpb-2026-template-v1.docx is byte-identical to this official file. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/edpb-criteria.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+      "last_verified": "2026-12-20",
+      "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67",
+      "also": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+          "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+          "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499"
+        },
+        {
+          "url": "https://ec.europa.eu/newsroom/article29/redirection/document/49826",
+          "sha256": "9046de3069ee27a6914796adf18521d4b439c4f39c9c1d58eead8c0182c942d2"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "Distills WP 248 rev.01 (adopted 4 April 2017, revised 4 October 2017): the nine criteria, the two-criteria rule, Annex 2 and the Art. 35(4)/(5) points. Statements read against the official text on 2026-12-20; criteria 4 and 7 (WP 248 pp. 9-10) and Art. 22(2) to (4) GDPR were quoted from the official texts on 2026-12-20. The worked examples that name countries are the file's own illustrations. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/full-assessment.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf",
+          "sha256": "addcafb4e28028fa87d13a15f91d593ac4b38c4d897be901e38556b5f816a50e"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_explainer_2026_v1_en.pdf",
+          "sha256": "647995b52467dba59f239ef6d50c9522871ff82c36863d27b7acfca9b1473f07"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Working order of the full assessment and the law behind it (Art. 35(7), 35(9), 26, 28(3)(f), 36), read in the official texts on 2026-12-20. Read and hashed: GDPR, WP 248 rev.01, EDPB Opinion 28/2024, EDPB template explainer. Cited but NOT hashed: CJEU C-667/21 (EUR-Lex refuses automated downloads). The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/intake.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Intake method (the skill's own) with a few legal statements: the special categories of Art. 9(1), criminal data under Art. 10, Art. 35(7)(d) and Art. 32(1), read against the official GDPR text on 2026-12-20. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/jurisdictions/be-apd.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "BE",
+      "url": "https://www.autoriteprotectiondonnees.be/publications/decision-n-01-2019-du-16-janvier-2019.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "76ad6aff30900f2cd45b12e4acaf45d6846281b59e09b6bc17bb5955e312b574",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "APD/GBA Decision of the Secretariat General n. 01/2019 of 16 January 2019 (in force 1 April 2019), 8 entries; EDPB Opinion 2/2018 of 25 Sep 2018 cited in the decision. Rebuilt 2026-12-04 from the full French PDF (SHA-256 76ad6aff30900f2cd45b12e4acaf45d6846281b59e09b6bc17bb5955e312b574). Corrects an earlier list of which only 3 of 8 entries matched. Unverified: Dutch version; amendments after 2019 (the decision foresees six-monthly updating). Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/jurisdictions/de-dsk.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "DE",
+      "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "c42fa3bed399ab837a3fad9fd8790009c754d4583245a8d7f37464d48ef8b027",
+      "also": [
+        {
+          "url": "https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DPIA_list_1_1__Germany_EN.pdf",
+          "sha256": "220ebd6daf1aed0a7981174ec6f6109aa7b214a2326ad05b0b555fd06f2cb32e"
+        }
+      ],
+      "confidence": "high",
+      "owner": "oliverschmidtprietz",
+      "notes": "DSK list of processing operations requiring a DPIA (non-public sector), Version 1.1 of 17.10.2018, 17 entries. Re-written 2026-12-04 from the full primary text: German PDF on datenschutzkonferenz-online.de (byte-identical to the LDA Bayern copy; SHA-256 c42fa3bed399ab837a3fad9fd8790009c754d4583245a8d7f37464d48ef8b027), official English translation 20181017_ah_DPIA_list_1_1__Germany_EN.pdf (SHA-256 220ebd6daf1aed0a7981174ec6f6109aa7b214a2326ad05b0b555fd06f2cb32e), Hamburg copy cross-checked for no. 8. Corrects an earlier 12-entry list that did not match the official list. Unverified in the file and marked so there: public-sector lists, the EDPB Opinion number, the s.203 StGB / s.87 BetrVG context. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/jurisdictions/fr-cnil.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "FR",
+      "url": "https://www.cnil.fr/sites/cnil/files/atoms/files/liste-traitements-aipd-requise.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "d74f3ff4df64cf531bb9a7ed469731120c0c2ee0cef0ef150b901be6f6eb2dbd",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "CNIL list of processing operations requiring an AIPD, deliberation 2018-327 of 11 October 2018, 14 types. Rebuilt 2026-12-04 from the PDF linked on cnil.fr/fr/liste-traitements-aipd-requise (SHA-256 d74f3ff4df64cf531bb9a7ed469731120c0c2ee0cef0ef150b901be6f6eb2dbd; 'v2' build cf3130c4940cc0bcdfc4563a716e84ae24f410962e076e1fe34d5e187f4751ff, identical text). Corrects an earlier 10-entry list with 3 non-list entries and 7 missing. Unverified: JORF/Legifrance text and publication date; EDPB Opinion number; CNIL PIA-methodology description in the file; amendments after 2018. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/jurisdictions/ie-dpc.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "IE",
+      "url": "https://www.dataprotection.ie/sites/default/files/uploads/2018-11/Data-Protection-Impact-Assessment.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "6c920638887f7f6401a3cd9ba315c91c731c943b3631d271a43cd884c3005f34",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "DPC 'List of Types of Data Processing Operations which require a DPIA', revised 15 November 2018, 10 entries (conditional on a documented screening indicating likely high risk). Rebuilt 2026-12-04 from the full primary PDF (SHA-256 6c920638887f7f6401a3cd9ba315c91c731c943b3631d271a43cd884c3005f34), still the file linked from the DPC DPIA page. Corrects an earlier 9-entry list with 3 non-list entries. Unverified: EDPB Opinion number; amendments after 2018. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/jurisdictions/it-garante.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "IT",
+      "url": "https://www.garanteprivacy.it/documents/10160/0/ALLEGATO+1+Elenco+delle+tipologie+di+trattamenti+soggetti+al+meccanismo+di+coerenza+da+sottoporre+a+valutazione+di+impatto.pdf/b9ceefa9-dd65-df86-fed4-df3c3570f59d?version=1.11",
+      "last_verified": "2026-12-20",
+      "sha256": "6ece43c22d072acb58879f8382f72a7f2230893d882e7916f78c553929b5ca10",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Garante provvedimento n. 467 of 11 October 2018 (GU n. 269 of 19 Nov 2018), Allegato 1 = the list, 12 entries [doc. web 9059358]. Rebuilt 2026-12-04 from the Annex 1 PDF (SHA-256 6ece43c22d072acb58879f8382f72a7f2230893d882e7916f78c553929b5ca10) and the decision page (SHA-256 c0b17ad65395ad210777b95d07dd740de138304fb101df9a88c560e51b0f9760). Corrects a false 'plus one criterion' condition on entries 11 and 12. Unverified: the 'chiarimento interpretativo' referenced on the Garante page; EDPB Opinion number; amendments after 2018; Art. 4 Statuto dei Lavoratori context. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild). The url is the Annex 1 PDF itself; the decision page (docweb 9058979) serves different bytes on each fetch and is not hashed."
+    },
+    "references/jurisdictions/nl-ap.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "NL",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2019-64418.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "7003538e9c53589ca1a1443edc2de98e4d31c70effa5212a6dfbcdc515928c4b",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "AP decision on the list of processing operations for which a DPIA is mandatory, Staatscourant 2019, nr. 64418 (27 November 2019; signed 19 Nov 2019), 17 entries. Rebuilt 2026-12-04 from the full PDF (SHA-256 7003538e9c53589ca1a1443edc2de98e4d31c70effa5212a6dfbcdc515928c4b). Corrects per-entry criteria and unconfirmed legal reference. Unverified: AP website version; a 2026 consultation on a draft DPIA-exceptions decision (not read); EDPB Opinion number; amendments after 2019. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/jurisdictions/pl-uodo.md": {
+      "source_type": "sa-guidance",
+      "jurisdiction": "PL",
+      "url": "https://monitorpolski.gov.pl/M2019000066601.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "39b99ef2a4207250aa3431fb7add6f199d62ca70f99bfe1b6392984303ed500e",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "UODO communique of 17 June 2019, Monitor Polski 2019 poz. 666 (published 8 July 2019), annex = 12 criteria-types under a two-criteria rule; repeals the 2018 communique (M.P. poz. 827). Rebuilt 2026-12-04 from the full PDF (SHA-256 39b99ef2a4207250aa3431fb7add6f199d62ca70f99bfe1b6392984303ed500e). Corrects an earlier file whose entries were mostly not UODO entries. Unverified: amendments after June 2019 (uodo.gov.pl not readable by automated fetch); EDPB Opinion number; English glosses of columns II-III are condensed. Re-checked 2026-12-20: the official file was fetched again and its hash is the one recorded here (unchanged since the rebuild)."
+    },
+    "references/legal-points.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf",
+          "sha256": "addcafb4e28028fa87d13a15f91d593ac4b38c4d897be901e38556b5f816a50e"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_2026_v1_en.docx",
+          "sha256": "dd63eb8ef24db25639961a50e320e6c5fe674114d1478efce8f84be0ea269720"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_explainer_2026_v1_en.pdf",
+          "sha256": "647995b52467dba59f239ef6d50c9522871ff82c36863d27b7acfca9b1473f07"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Legal points that models often get wrong, each checked against the official text on 2026-12-20. Read and hashed: GDPR, WP 248 rev.01, EDPB Opinion 28/2024, the EDPB DPIA template and its explainer. Cited but NOT hashed: CJEU C-667/21 and Regulation (EU) 2024/1689 (EUR-Lex refuses automated downloads); EDPB Guidelines 01/2025 on pseudonymisation (draft; not fetched in this check). The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/result-format.md": {
+      "kind": "own_work",
+      "source_type": "own-work",
+      "jurisdiction": "n/a",
+      "url": null,
+      "last_verified": null,
+      "confidence": "n/a",
+      "owner": "oliverschmidtprietz",
+      "notes": "The skill's own result format (data head, section order, wording of the technical check); reproduces nothing official."
+    },
+    "references/risk-catalog.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+      "last_verified": "2026-12-20",
+      "sha256": "51c9d9902b9aa5f444b694bd25aea5931aee8941aa049b7db80c647003188c4b",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Risk catalogue by processing type (Track A/B): the skill's own working aid derived from Recital 75 GDPR and WP 248. One statement is sourced: the storage-period passage for video surveillance (EDPB Guidelines 3/2019, version 2.0 of 29 January 2020, section 8, paras. 120-121), read in the official file on 2026-12-20; the hash is of that file (a second fetch gave the same hash). The rest states no rule of law of its own."
+    },
+    "references/scoring.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/2026-05/edpb_dpia_template_2026_v1_en.docx",
+          "sha256": "dd63eb8ef24db25639961a50e320e6c5fe674114d1478efce8f84be0ea269720"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "5x5 scoring aid (the matrix is the skill's own method) plus the legal statements around it: Art. 35(1), 35(7)(c) and (d), 36(1) and 36(5), 24(1), read against the official GDPR text on 2026-12-20; WP 248 rev.01 also read; modulating factors and tracks follow the EDPB DPIA template 2026. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/sources.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Bibliography of official links, corrected on 2026-12-20 against the official pages named in each entry. The first hash covers the GDPR text (Art. 35, 36, 83(4)(a) statements); the second is the EDPB Guidelines 3/2019 file (storage-period passage, paras. 120-121); the other links in the file are pointers and are NOT hashed here. Entries the file itself marks unverified stay unverified. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash).",
+      "also": [
+        {
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201903_video_devices_en_0.pdf",
+          "sha256": "51c9d9902b9aa5f444b694bd25aea5931aee8941aa049b7db80c647003188c4b"
+        }
+      ]
+    },
+    "references/templates.md": {
+      "source_type": "template",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "Document types for the Word export. Legal statements only on Art. 35(11), Art. 36(3) (what the controller sends) and the Art. 36(2) periods, read against the official GDPR text on 2026-12-20; the layouts are the skill's own. The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    },
+    "references/threshold-steps.md": {
+      "source_type": "ai-drafted",
+      "jurisdiction": "EU",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "hashed_url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.01/DOC_1",
+      "last_verified": "2026-12-20",
+      "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+      "also": [
+        {
+          "url": "https://ec.europa.eu/newsroom/just/document.cfm?doc_id=47711",
+          "sha256": "4de1ee2df6bbe9517847b45ba8b0657e7de4c1bd796f107d940df255ca6ded67"
+        },
+        {
+          "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf",
+          "sha256": "84e142c5fc7ccd14687dac11083e5a1a78c887af9f6278020f571984297e66b4"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
+          "sha256": "a98fd31a84b99300d6377df7f51696b905262c060296eb345c49cc8ed09e559f"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/betrvg/__87.html",
+          "sha256": "ef85be7c7beeba19973df99c888fca70ade1fb511f3d4e900c31304ebaf3ec8d"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/sgb_5/__307.html",
+          "sha256": "d82ea04e6e7f6682ea5c3d8acc26c4fddacad4443ee3cf12c284abce51401d4f"
+        },
+        {
+          "url": "https://ec.europa.eu/newsroom/article29/redirection/document/49826",
+          "sha256": "9046de3069ee27a6914796adf18521d4b439c4f39c9c1d58eead8c0182c942d2"
+        }
+      ],
+      "confidence": "medium",
+      "owner": "oliverschmidtprietz",
+      "notes": "The law behind each threshold step, read in the official texts on 2026-12-20. Read and hashed: GDPR (OJ L 119), WP 248 rev.01, EDPB Guidelines 3/2018, BDSG s. 38, BetrVG s. 87, SGB V s. 307. Cited but NOT hashed (EUR-Lex refuses automated downloads of the judgment and the consolidated text): CJEU C-634/21 and C-667/21, Regulation (EU) 2024/1689 consolidated text of 27 July 2026 with Regulation (EU) 2026/1744, COM(2025) 837 (proposal). The hash is of the official file fetched on 2026-12-20 (a second fetch gave the same hash)."
+    }
+  }
+}
