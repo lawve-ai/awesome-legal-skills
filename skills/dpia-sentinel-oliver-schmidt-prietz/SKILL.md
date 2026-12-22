@@ -4,7 +4,7 @@ description: Checks whether a GDPR data protection impact assessment (DPIA, DSFA
 license: AGPL-3.0
 metadata:
   author: Oliver Schmidt-Prietz
-  version: "2.0"
+  version: "2.1"
 ---
 
 # DPIA Sentinel

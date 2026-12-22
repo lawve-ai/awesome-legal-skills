@@ -4,7 +4,7 @@ description: Helps assess a personal data breach under GDPR Articles 33 and 34. 
 license: AGPL-3.0
 metadata:
   author: Oliver Schmidt-Prietz
-  version: "4.1"
+  version: "4.2"
 ---
 
 # Breach Sentinel

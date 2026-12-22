@@ -1,5 +1,13 @@
 # DPIA Sentinel — Changelog
 
+## [v2.1] — 2026-12-21
+
+**A small technical release: nothing changes in the law, the result or the check rules.**
+
+- The check program always read the data head with the safe YAML reader, but in a form that
+  automatic security scans did not recognise, so they warned. The code now shows it plainly.
+- A test makes sure that a head that asks for Python code is refused and runs nothing.
+
 ## [v2.0] — 2026-12-20
 
 **A rework around the question "must we carry out an impact assessment, and can the

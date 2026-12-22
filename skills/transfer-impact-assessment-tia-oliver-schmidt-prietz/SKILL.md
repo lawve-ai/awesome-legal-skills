@@ -4,7 +4,7 @@ description: Checks whether and how personal data may go to a country outside th
 license: AGPL-3.0
 metadata:
   author: Oliver Schmidt-Prietz
-  version: "2.0"
+  version: "2.1"
 ---
 
 # tia: transfers to third countries

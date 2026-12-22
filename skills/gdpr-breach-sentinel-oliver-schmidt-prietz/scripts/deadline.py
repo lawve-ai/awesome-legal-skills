@@ -55,7 +55,7 @@ def load_zone(name):
     except (ZoneInfoNotFoundError, ValueError, OSError):
         raise InputError(
             f"Time zone '{name}' was not found. Check the spelling (for example Europe/Berlin), or the "
-            "time zone data is missing on this computer: run 'pip install tzdata' and try again.")
+            "time zone data is missing on this computer (the Python package 'tzdata' provides it).")
 
 
 def _fixed_offset(text, what, shown):

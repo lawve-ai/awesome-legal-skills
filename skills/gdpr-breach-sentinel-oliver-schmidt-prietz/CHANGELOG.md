@@ -6,6 +6,16 @@ Format: `## [vX.Y] — YYYY-MM-DD`
 
 ---
 
+## [v4.2] — 2026-12-21
+
+**A small technical release: nothing changes in the law, the result or the check rules.**
+
+- The check program always read the data head with the safe YAML reader, but in a form that
+  automatic security scans did not recognise, so they warned. The code now shows it plainly.
+- A test makes sure that a head that asks for Python code is refused and runs nothing.
+- The message for missing time zone data now names the Python package `tzdata` instead of
+  giving an install command: the skill never installs anything itself.
+
 ## [v4.1] — 2026-12-21
 
 **The JSON file is back, and now comes with every result.** v4.0 could write it

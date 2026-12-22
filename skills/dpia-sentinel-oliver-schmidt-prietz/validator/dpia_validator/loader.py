@@ -46,10 +46,10 @@ def _json_pairs(pairs):
     return seen
 
 
-def _unique_key_loader(yaml):
+def _unique_key_safe_loader(yaml):
     """A safe YAML loader that refuses a repeated key, at any depth."""
 
-    class UniqueKeyLoader(yaml.SafeLoader):
+    class UniqueKeySafeLoader(yaml.SafeLoader):
         def construct_mapping(self, node, deep=False):
             seen = set()
             for key_node, _ in node.value:
@@ -66,7 +66,16 @@ def _unique_key_loader(yaml):
                 seen.add(key)
             return super().construct_mapping(node, deep)
 
-    return UniqueKeyLoader
+    return UniqueKeySafeLoader
+
+
+def _safe_load(yaml, text: str):
+    """Like yaml.safe_load, with the extra refusals above. Only plain data comes out: a tag that asks for a Python object is an error."""
+    loader = _unique_key_safe_loader(yaml)(text)
+    try:
+        return loader.get_single_data()
+    finally:
+        loader.dispose()
 
 
 def _plain_dates(value):
@@ -105,7 +114,7 @@ def _parse_markdown(text: str):
         return None, ("The Markdown reader needs the pyyaml package. Run the program "
                       "with 'uv run validator/validate.py ...' or give it the JSON file.")
     try:
-        return yaml.load(match.group(1), Loader=_unique_key_loader(yaml)), None
+        return _safe_load(yaml, match.group(1)), None
     except DuplicateKeyError as exc:
         return None, _duplicate_message(exc, "The data head")
     except yaml.YAMLError as exc:
