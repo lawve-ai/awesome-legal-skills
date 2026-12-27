@@ -1,0 +1,32 @@
+{
+  "singapore": {
+    "plaintiff": "claimant",
+    "writ of summons": "originating claim",
+    "originating summons": "originating application",
+    "memorandum of appearance": "notice of intention to contest or not contest",
+    "ex parte": "without notice",
+    "writ of execution": "enforcement order",
+    "discovery": "production of documents",
+    "temporary restraining order": "injunction",
+    "preliminary injunction": "injunction",
+    "TRO": "injunction",
+    "motion to dismiss": "striking out"
+  },
+  "england": {
+    "plaintiff": "claimant",
+    "complaint": "claim form",
+    "discovery": "disclosure",
+    "ex parte": "without notice",
+    "temporary restraining order": "interim injunction",
+    "preliminary injunction": "interim injunction",
+    "TRO": "interim injunction",
+    "motion to dismiss": "striking out a statement of case"
+  },
+  "us-federal": {
+    "claimant": "plaintiff",
+    "claim form": "complaint",
+    "originating claim": "complaint",
+    "interim injunction": "temporary restraining order or preliminary injunction",
+    "striking out": "motion to dismiss"
+  }
+}

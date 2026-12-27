@@ -1,0 +1,1 @@
+MAPPA. Sentenza inventata, Tribunale di Esempio: il venditore chiede il pagamento di 1.000 euro. Il compratore eccepisce di avere già pagato in contanti e lo afferma nella comparsa. Il giudice ritiene il pagamento non provato perché mancano ricevuta e testimoni, e condanna il compratore. La sentenza è impugnabile.

@@ -2932,6 +2932,13 @@
       "strict": false
     },
     {
+      "name": "somnoire-kevan-wee",
+      "source": "./plugins/somnoire-kevan-wee",
+      "description": "A legal-work assistant for lawyers and legal professionals that turns rough requests into precise instructions, routes work through structured workflows, and tracks sources and review checks. Supports contract review and drafting, research, disputes, privacy, IP, due diligence and more, with Singapore law among its focus areas. Produces first drafts for qualified lawyer review, not legal advice.",
+      "category": "Legal Operations",
+      "strict": false
+    },
+    {
       "name": "stakeholder-comms-planner-scott-margetts",
       "source": "./",
       "description": "Stakeholder mapping, communication plan design, reporting hierarchy, and mid-matter comms updates. Use when setting up a new matter and needing to identify who needs what information, designing the communication rhythm, building reporting structures for multi-jurisdiction programmes, or updating the comms plan when the stakeholder landscape changes.",
@@ -3050,6 +3057,14 @@
       "strict": false
     },
     {
+      "name": "frame-request-kevan-wee",
+      "source": "./",
+      "description": "Turns a rough legal request into a precise, ready-to-use instruction. Helps identify governing law, forum and applicable regulators; translate everyday or cross-jurisdictional terms; and specify relevant questions, sources, methods and checks. For people preparing legal research or advice requests. It frames the question rather than answering it.",
+      "category": "Legal Research",
+      "skills": ["./skills/frame-request-kevan-wee"],
+      "strict": false
+    },
+    {
       "name": "gibraltar-regulatory-compliance-osint-philip-vasquez",
       "source": "./",
       "description": "A jurisdiction-grounding reference file for AI assistants working on Gibraltar legal, regulatory, and compliance research. Corrects systematic errors AI models make when applying English law to Gibraltar — a distinct jurisdiction under the Gibraltar Constitution Order 2006, with its own court hierarchy, civil procedure rules, employment law, and regulatory framework. Covers the source hierarchy, court structure, civil procedure divergences (14-day deemed service, post-Jackson reforms not adopted), employment law specifics (uncapped discrimination awards, 5-employee redundancy threshold), FSC financial services regulation, AML/KYC compliance sources, Gibraltar Companies Act 2014 with UBO public register, and a structured directory of official public record sources. Includes research profiles for lawyers, compliance professionals, and due diligence practitioners. Not legal advice.",
@@ -3147,6 +3162,14 @@
       "source": "./plugins/legal-data-hunter-skills-zacharie-laik",
       "description": "Seven open-source agent skills for legal research with Legal Data Hunter, a worldwide open-source legal database of 86M+ laws, judgments and doctrine documents from 230+ jurisdictions, each linked to its official source. Built for lawyers, by lawyers. Includes legal-research, legal-citations, resolve-citation, cross-border-comparison, multi-issue-memo, legal-risk-assessment and install-legal-data-hunter. Every legal claim comes with a verified link to the official source. Install: npx skills add legaldatahunter/skills. Source: https://github.com/legaldatahunter/skills. Connect the MCP: https://legaldatahunter.com/connect",
       "category": "Legal Research",
+      "strict": false
+    },
+    {
+      "name": "legal-proof-engine-gaetano-gnasso",
+      "source": "./",
+      "description": "Strumento per professionisti, ricercatori e operatori del diritto che analizza e schematizza documenti e casi di diritto italiano e UE con la Mappa della Giustificazione Giuridica. Ricostruisce fatti, prove, norme, inferenze, eccezioni e fonti; segnala lacune e contraddizioni e produce report tracciabili. Supporto orientativo: non fornisce pareri legali né verifica formalmente la correttezza delle conclusioni.",
+      "category": "Legal Research",
+      "skills": ["./skills/legal-proof-engine-gaetano-gnasso"],
       "strict": false
     },
     {
@@ -3254,6 +3277,14 @@
       "description": "Skill for legal research on Italian and EU sources: legislation, administrative practice, and case law. Encode a working method, not an opinion: routing to official sources, citations with verifiable references, validity checks including ratione temporis, query minimization for contexts covered by professional secrecy, and concise output by default. The Agent Skills format is an open standard: the skill was created for Claude (claude.ai, Desktop, Cowork, Claude Code) and is reusable in tools that adopt the same format.",
       "category": "Legal Research",
       "skills": ["./skills/ricerca-giuridica-it-silvio-mistretta"],
+      "strict": false
+    },
+    {
+      "name": "singapore-legal-research-kevan-wee",
+      "source": "./",
+      "description": "A research skill for lawyers and other users investigating Singapore law. Guides statutory and case-law research, citation and quotation checks, version verification, Hansard research, draft review, case briefs, and source-library preparation, with emphasis on traceable primary sources and clear disclosure of access limits.",
+      "category": "Legal Research",
+      "skills": ["./skills/singapore-legal-research-kevan-wee"],
       "strict": false
     },
     {

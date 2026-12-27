@@ -1,0 +1,1 @@
+Analizza. Dati di fantasia. Penale di 50 euro per giorno di ritardo, consegna dovuta il 1 marzo 2026. Un verbale dice che la consegna è avvenuta il 1 marzo; una e-mail del destinatario dice che è avvenuta l'11 marzo.

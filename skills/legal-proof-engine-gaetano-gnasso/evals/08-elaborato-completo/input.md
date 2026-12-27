@@ -1,0 +1,1 @@
+MAPPA di questo contratto inventato: il locatore concede in uso una bicicletta per 30 giorni a 60 euro. L'utilizzatore paga in anticipo. Se restituisce in ritardo paga 5 euro al giorno, salvo che il ritardo dipenda da causa a lui non imputabile.

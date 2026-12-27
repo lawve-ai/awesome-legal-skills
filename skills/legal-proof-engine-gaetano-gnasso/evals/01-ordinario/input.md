@@ -1,0 +1,1 @@
+Analizza. Dati di fantasia. Contratto di fornitura, art. 7: "Per ogni giorno di ritardo nella consegna il fornitore paga una penale di 50 euro". Consegna dovuta il 1 marzo 2026, avvenuta l'11 marzo 2026 (documento di trasporto firmato). Nessuna eccezione è stata sollevata.

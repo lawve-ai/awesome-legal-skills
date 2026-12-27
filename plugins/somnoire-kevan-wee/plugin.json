@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "somnoire",
+  "version": "0.3.0",
+  "description": "Routing, workflows and review gates for legal work, built on source-checked component skills.",
+  "author": {
+    "name": "Kevan Wee",
+    "url": "https://github.com/kevanwee"
+  },
+  "homepage": "https://kevanwee.github.io/somnoire/",
+  "repository": "https://github.com/kevanwee/somnoire",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "contract-review",
+    "legal-research",
+    "legal-intake",
+    "singapore-law"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Somnoire",
+        "shortDescription": "Structured, checked legal work",
+        "longDescription": "Somnoire helps legal professionals turn a rough request into a precise legal instruction and carry the work through to a draft they can review.\n\nIt identifies the jurisdiction, corrects legal terms, chooses one of sixteen workflows, records which sources and checks were completed, and stops where a lawyer must decide. Workflows cover contract and NDA review, drafting, legal research, disputes, deadlines, privacy, intellectual property, due diligence and legal intake. Other skills challenge a finished advice, compare options, trace the effect of an amendment, review a set of documents and present an analysis as a visual brief.\n\nThe scripts need Python 3.11 or later and make no network requests. Some workflows use separate component plugins, and Somnoire reports any that are missing. Every result is a first draft for a qualified lawyer, not legal advice.",
+        "developerName": "Kevan Wee",
+        "category": "Productivity",
+        "capabilities": [
+          "Frame legal instructions",
+          "Run legal workflows",
+          "Record sources and checks"
+        ],
+        "websiteURL": "https://kevanwee.github.io/somnoire/",
+        "supportURL": "https://github.com/kevanwee/somnoire/issues",
+        "privacyPolicyURL": "https://kevanwee.github.io/somnoire/privacy.html",
+        "termsOfServiceURL": "https://kevanwee.github.io/somnoire/terms.html",
+        "defaultPrompt": [
+          "Turn this into a proper legal question: ex staff took our client list. Can we sue? Singapore.",
+          "Review this services agreement for us as customer under Singapore law.",
+          "Find the weaknesses in this advice before I send it."
+        ],
+        "brandColor": "#191919",
+        "brandColorDark": "#F5ECD9",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
