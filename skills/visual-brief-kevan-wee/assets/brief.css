@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:light-dark(#fffcf5,#211f1e);--ink:light-dark(#242220,#f5eddd);--soft:light-dark(#5c554d,#c0b6a6);--line:light-dark(#ddd3c1,#4a4540);--panel:light-dark(#f4ecdc,#2d2a28);--accent:light-dark(#2b2826,#f0e4ca);--high:light-dark(#b3261e,#ff9d94);--medium:light-dark(#8a5300,#f3bd62);--low:light-dark(#5c554d,#cbbfa8);--ok:light-dark(#176b3a,#7fd6a0);--open:light-dark(#69409a,#cbabf5)}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
+header,main,body>footer{max-width:1080px;margin:auto;padding:0 20px}
+header{padding-top:36px}header>p:first-child{color:var(--soft);margin:0}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.1;margin:8px 0 14px;text-wrap:balance}
+h2{font-size:23px;line-height:1.25;margin:0 0 12px}h3{font-size:18px;margin:6px 0 4px}p{margin:6px 0;max-width:72ch}
+.conclusion{font-size:20px;line-height:1.45}
+section{margin:38px 0}.listed{background:var(--panel);border-radius:10px;padding:18px 22px}.listed ul{margin:0;padding-left:20px}
+.high,.worse{--tone:var(--high)}.medium,.unclear{--tone:var(--medium)}.low,.same{--tone:var(--low)}.ok,.better{--tone:var(--ok)}.open{--tone:var(--open)}
+.tag{display:inline-block;color:var(--tone);border:1.5px solid;border-radius:20px;padding:1px 11px;font-size:14px;font-weight:600}
+.counts{display:flex;gap:4px;margin-bottom:16px}.counts span{background:var(--tone);color:var(--bg);padding:6px 10px;font-size:14px;font-weight:600;border-radius:5px}
+ol{list-style:none;margin:0;padding:0}.findings li{border-top:1px solid var(--line);padding:16px 0}
+blockquote{margin:10px 0;padding:10px 14px;background:var(--panel);border-radius:8px;font-family:Georgia,serif;max-width:76ch}
+blockquote footer{font:14px/1.4 "Segoe UI",system-ui,sans-serif;color:var(--soft);margin-top:6px}
+.confirmed{color:var(--ok)}.unconfirmed,.inference{color:var(--medium)}.confirmed::before{content:"✓ "}.inference{font-size:15px}
+ins{background:light-dark(#d5f2df,#164a2b);text-decoration:underline}del{background:light-dark(#fbdcd9,#5a211d)}
+table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}thead th{border-bottom:2px solid var(--ink)}th:first-child{width:17%}th:last-child{width:22%}
+.timeline{border-left:3px solid var(--line);margin-left:7px}.timeline li{position:relative;padding:0 0 22px 24px}.timeline li::before{content:"";position:absolute;left:-9px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--tone)}time{font-weight:700;margin-right:10px}
+.scroll{overflow-x:auto}.flow{display:block;width:100%;margin:auto}.flow rect{fill:var(--panel);stroke:var(--soft);stroke-width:1.5}.flow text{fill:var(--ink);font-size:13px;text-anchor:middle}.flow-label{font-weight:700;font-size:14px}
+.flow .flow-decision rect{stroke:var(--accent);stroke-width:2.5}.flow .flow-stop rect{stroke:var(--high);stroke-width:2.5;stroke-dasharray:6 4}.flow .flow-end rect{stroke:var(--ok);stroke-width:2.5}
+.flow-line{fill:none;stroke:var(--soft);stroke-width:1.8}.flow marker path{fill:var(--soft)}.flow .flow-note rect{fill:var(--bg);stroke:var(--line)}.flow-dot{fill:var(--accent)}
+body>footer{color:var(--soft);border-top:1px solid var(--line);padding-block:18px 40px}
+tbody tr,.findings li,.timeline li{animation:arrive .45s ease-out both;animation-delay:min(calc(var(--n)*70ms),1s)}
+@keyframes arrive{from{transform:translateX(18px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow-dot{display:none}}
+@media print{*{animation:none!important}.flow-dot{display:none}:root{color-scheme:light}section,li,tr{break-inside:avoid}}
+@media(max-width:720px){table,tbody,tr,td,th[scope=row]{display:block;width:auto!important}thead{display:none}tr{padding:12px 0;border-bottom:1px solid var(--line)}th[scope=row]{font-size:18px}td,th[scope=row]{border:0;padding:5px 0}td::before{content:attr(data-column);display:block;color:var(--soft);font-size:14px}}

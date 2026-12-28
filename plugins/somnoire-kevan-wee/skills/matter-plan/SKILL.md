@@ -17,4 +17,4 @@ The first deliverable is the method. Agree it before doing the work.
 8. **Run.** Complete and check one stage before starting the next. Record results in `method-log.md` in the matter folder, using pass, fail or not checked. Not checked is not a pass.
 9. **Finish.** Compare the result with the completion statements, then follow the **matter** skill's hand-over.
 
-If the method will be used again, offer to save it as the user's own workflow (`references/own-workflows.md` in the **matter** skill). If others will run it and it needs enforced approvals, use `workflow-build` in the **matter** skill instead.
+If the method will be used again, offer to save it as the user's own workflow, following the **matter** skill's instructions for those. If others will run it and it needs enforced approvals, use `workflow-build` in the **matter** skill instead.

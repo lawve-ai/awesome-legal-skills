@@ -10,9 +10,11 @@
   "chronology": {"needs_sources": true, "components": ["chronology"], "checks": ["source-identified", "all-sources-read", "chronology-valid", "conflicts-reported"]},
   "filing": {"needs_sources": true, "components": ["citecheck", "bundlebuild", "sg-deadline"], "checks": ["citations-verified", "bundle-preflight", "personal-data-scan", "date-computed"]},
   "privacy-review": {"needs_sources": false, "components": ["sg-pdpa-skill", "sg-legalresearch-skill", "data-flow-diff"], "checks": ["facts-confirmed", "provisions-retrieved", "assessment-check"]},
+  "employment": {"needs_sources": false, "components": ["employment-legal", "sg-legalresearch-skill", "sg-deadline"], "checks": ["facts-confirmed", "risks-checked", "provisions-retrieved", "challenge"]},
+  "corporate": {"needs_sources": false, "components": ["corporate-legal", "sg-legalresearch-skill"], "checks": ["facts-confirmed", "authority-to-approve-checked", "provisions-retrieved", "draft-check"]},
   "ip-review": {"needs_sources": false, "components": ["ipatlas", "licence-diff", "sg-legalresearch-skill"], "checks": ["facts-confirmed", "rights-compared", "authorities-retrieved"]},
   "premises-review": {"needs_sources": true, "components": ["lease-plan-check", "legal-extraction-skill"], "checks": ["source-identified", "measurements-run", "quotations-match"]},
-  "due-diligence": {"needs_sources": true, "components": ["legal-extraction-skill", "playbook-as-code", "oblig-register"], "checks": ["source-identified", "all-sources-read", "quotations-match", "gaps-reported", "challenge"]},
+  "due-diligence": {"needs_sources": true, "components": ["tabular-review", "legal-extraction-skill", "playbook-as-code", "oblig-register"], "checks": ["source-identified", "all-sources-read", "quotations-match", "gaps-reported", "challenge"]},
   "workflow-build": {"needs_sources": false, "components": ["legal-eng-workbench", "bpmn-workflow-skill"], "checks": ["process-confirmed", "rehearsal-run", "release-reviewed"]},
   "skill-evaluation": {"needs_sources": true, "components": [], "checks": ["answer-key-frozen", "baseline-run", "outputs-read"]}
 }

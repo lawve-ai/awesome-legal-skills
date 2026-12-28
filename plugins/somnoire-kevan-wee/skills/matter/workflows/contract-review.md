@@ -2,7 +2,7 @@
 
 Outcome: a prioritised list of issues, each tied to exact wording, with changes ready for a lawyer to accept.
 
-1. Confirm the document, our side, the deal and the negotiation playbook that applies: the preferred and fallback positions. Log `source-identified`. If there is no playbook, say which default positions you are using.
+1. Confirm the document, our side, the deal and the negotiation playbook that applies: the preferred and fallback positions. Log `source-identified`. If there is no playbook, say which default positions you are using, and offer to build one with **playbook-review** if the user has signed contracts of the same kind.
 2. List every clause, schedule and incorporated document. Check which one prevails in a conflict. Log `clauses-read` with anything missing or unreadable.
 3. Assess each position with **playbook-review**. It needs a playbook in YAML. If the playbook is prose, or none was supplied, assess each position by reading and quote the clause relied on.
 4. Look beyond the playbook for renewal, unilateral variation, assignment, change of control, exclusivity, data use, and terms incorporated from a website.

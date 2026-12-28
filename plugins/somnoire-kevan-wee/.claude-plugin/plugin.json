@@ -1,6 +1,6 @@
 {
   "name": "somnoire",
-  "version": "0.3.0",
+  "version": "0.4.3",
   "license": "MIT",
   "description": "Routing, workflows and review gates for legal work, built on source-checked component skills.",
   "author": {

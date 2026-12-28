@@ -2,7 +2,7 @@
   "sg-legalresearch-skill": {
     "access": "public",
     "layer": "knowledge",
-    "commit": "b8d7200b3cd1619b27232c4edf7839c56e00cba3",
+    "commit": "f95cfa9e49fb97e1d539780d1eaf0f53047de95c",
     "purpose": "Research Singapore law and verify authorities at the paragraph or provision relied on",
     "skills": [
       "singapore-legal-research"
@@ -22,16 +22,25 @@
   "legal-extraction-skill": {
     "access": "public",
     "layer": "extraction",
-    "commit": "e506713053372c1a71131dc030a7238d534aa261",
+    "commit": "458f69fbcae38a06475be3f4be5c80284f27de05",
     "purpose": "Extract fields from documents, each tied to its exact source text",
     "skills": [
       "source-span-extraction"
     ]
   },
+  "tabular-review": {
+    "access": "public",
+    "layer": "extraction",
+    "commit": "3dc6503d5940770a6b59055d73eb6bff110fb1ed",
+    "purpose": "Ask the same questions of many documents and produce a spreadsheet with a checked quotation behind every answer",
+    "skills": [
+      "tabular-review"
+    ]
+  },
   "chronology": {
     "access": "public",
     "layer": "extraction",
-    "commit": "af0f79e3e1dcd393eaa6e6b7c565d0ab39b9047f",
+    "commit": "1afe424394d6eda98d3ed66fc7754f3bb94d8b7f",
     "purpose": "Build, merge and test chronologies with a page or paragraph reference on every entry",
     "skills": [
       "chronology-extraction"
@@ -42,7 +51,7 @@
   "playbook-as-code": {
     "access": "public",
     "layer": "analysis",
-    "commit": "085b49dd06dc95d4341c63c9347df6cc26db314c",
+    "commit": "165fb00120bebefbd5a7cda9d95aff910380e0df",
     "purpose": "Assess a contract against a negotiation playbook and produce a memo and change set",
     "skills": [
       "playbook-review"
@@ -53,7 +62,7 @@
   "word-redline": {
     "access": "public",
     "layer": "drafting",
-    "commit": "5cb6b34aa5d2a287a2303f041fb2e2600b23b85c",
+    "commit": "d1604ff6a73629eec4a86d597b877f91673d087c",
     "purpose": "Write tracked changes and comments in Word files, and account for every change in the other side's mark-up",
     "skills": [
       "word-redline"
@@ -173,5 +182,34 @@
     ],
     "command": "legal-workbench",
     "package": "legal-eng-workbench"
+  },
+  "employment-legal": {
+    "access": "public",
+    "layer": "analysis",
+    "marketplace": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "purpose": "Review dismissals, offers, contractors, staff policies and investigations. Published by Anthropic",
+    "skills": [
+      "termination-review",
+      "hiring-review",
+      "worker-classification",
+      "policy-drafting",
+      "handbook-updates",
+      "internal-investigation"
+    ]
+  },
+  "corporate-legal": {
+    "access": "public",
+    "layer": "drafting",
+    "marketplace": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "purpose": "Draft board resolutions, minutes, closing checklists and entity calendars. Published by Anthropic",
+    "skills": [
+      "written-consent",
+      "board-minutes",
+      "closing-checklist",
+      "entity-compliance",
+      "material-contract-schedule"
+    ]
   }
 }

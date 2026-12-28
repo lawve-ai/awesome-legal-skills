@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "somnoire",
-  "version": "0.3.0",
+  "version": "0.4.3",
   "description": "Routing, workflows and review gates for legal work, built on source-checked component skills.",
   "author": {
     "name": "Kevan Wee",
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Somnoire",
         "shortDescription": "Structured, checked legal work",
-        "longDescription": "Somnoire helps legal professionals turn a rough request into a precise legal instruction and carry the work through to a draft they can review.\n\nIt identifies the jurisdiction, corrects legal terms, chooses one of sixteen workflows, records which sources and checks were completed, and stops where a lawyer must decide. Workflows cover contract and NDA review, drafting, legal research, disputes, deadlines, privacy, intellectual property, due diligence and legal intake. Other skills challenge a finished advice, compare options, trace the effect of an amendment, review a set of documents and present an analysis as a visual brief.\n\nThe scripts need Python 3.11 or later and make no network requests. Some workflows use separate component plugins, and Somnoire reports any that are missing. Every result is a first draft for a qualified lawyer, not legal advice.",
+        "longDescription": "Somnoire helps legal professionals turn a rough request into a precise legal instruction and carry the work through to a draft they can review.\n\nIt identifies the jurisdiction, corrects legal terms, chooses one of eighteen workflows, records which sources and checks were completed, and stops where a lawyer must decide. Workflows cover contract and NDA review, drafting, legal research, disputes, deadlines, privacy, intellectual property, employment, company approvals, due diligence and legal intake. Other skills challenge a finished advice, compare options, trace the effect of an amendment, review a set of documents and present an analysis as a visual brief.\n\nThe scripts need Python 3.11 or later and make no network requests. Some workflows use separate component plugins, and Somnoire reports any that are missing. Every result is a first draft for a qualified lawyer, not legal advice.",
         "developerName": "Kevan Wee",
         "category": "Productivity",
         "capabilities": [

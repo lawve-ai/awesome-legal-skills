@@ -63,8 +63,8 @@ def append(entry: dict[str, str]) -> None:
 
 
 def edits(arguments: argparse.Namespace) -> dict[str, str]:
-    given = {name: getattr(arguments, name) for name in EDITABLE}
-    changes = {name: one_line(value) for name, value in given.items() if value is not None}
+    given = vars(arguments)
+    changes = {name: one_line(given[name]) for name in EDITABLE if given[name] is not None}
     if changes.get("due") and not changes.get("due_words"):
         raise IntakeError("A due date needs --due-words quoting the words that set it.")
     return changes

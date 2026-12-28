@@ -1666,6 +1666,14 @@
       "strict": false
     },
     {
+      "name": "visual-brief-kevan-wee",
+      "source": "./",
+      "description": "Turns completed legal analysis into a self-contained, printable HTML page for lawyers, with findings, comparisons, decision flows, or timelines linked to exact source quotations. Works offline and includes no scripts.",
+      "category": "Document Tools",
+      "skills": ["./skills/visual-brief-kevan-wee"],
+      "strict": false
+    },
+    {
       "name": "word-editor-anthropic",
       "source": "./",
       "description": "Toolkit for comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",

@@ -11,12 +11,15 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from docx_text import docx_not_read, docx_text, text_signs
+
 REFERENCES = Path(__file__).resolve().parent.parent / "references"
 OWN_WORKFLOWS = Path.home() / ".somnoire" / "workflows"
 WORKFLOWS: dict[str, Any] = json.loads((REFERENCES / "workflows.json").read_text(encoding="utf-8"))
 COMPONENTS: dict[str, Any] = json.loads((REFERENCES / "components.json").read_text(encoding="utf-8"))
 LOG_COLUMNS = ["time", "check", "result", "summary", "evidence", "evidence_sha256", "covers", "covers_sha256"]
 DECISION = "decision"
+READABLE = {".docx", ".txt", ".md"}
 CHECK_RESULTS = ["pass", "fail", "not-checked"]
 
 
@@ -129,6 +132,25 @@ def open_matter(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def read_document(path: Path) -> tuple[str, list[str]]:
+    if path.suffix.lower() == ".docx":
+        try:
+            return docx_text(path), docx_not_read(path)
+        except ValueError as error:
+            raise MatterError(str(error)) from error
+    text = path.read_text(encoding="utf-8-sig", errors="replace")
+    return text, text_signs(text)
+
+
+def show_text(arguments: argparse.Namespace) -> int:
+    for path in arguments.files:
+        if path.suffix.lower() not in READABLE:
+            raise MatterError(f"{path} is not a .docx, .txt or .md file. Extract its text another way.")
+        text, notes = read_document(path)
+        print("\n".join([f"=== {path.name}", *notes, text]))
+    return 0
+
+
 def add_sources(arguments: argparse.Namespace) -> int:
     path = record_folder(arguments.matter) / "sources.json"
     sources = read_json(path)
@@ -138,6 +160,9 @@ def add_sources(arguments: argparse.Namespace) -> int:
             raise MatterError(f"{relative} was recorded with different content. Save it under a new name.")
         sources[relative] = sha256
         print(f"{sha256[:12]}  {relative}")
+        document = arguments.matter / relative
+        for note in read_document(document)[1] if document.suffix.lower() in READABLE else []:
+            print(f"              {note}")
     write_json(path, sources)
     return 0
 
@@ -228,14 +253,19 @@ def report_tools(arguments: argparse.Namespace) -> int:
         component = COMPONENTS[name]
         for skill in component["skills"]:
             print(f"SKILL    {skill}: start it. This list cannot tell whether a skill is installed")
+        if "marketplace" in component:
+            publisher = component["marketplace"]
+            print(f"OUTSIDE  {name}: published by {publisher}. To install it in Claude Code:")
+            print(f"         /plugin marketplace add {publisher}")
+            print(f"         /plugin install {name}@{publisher.split('/')[1]}")
         if "command" not in component:
             continue
         if shutil.which(component["command"]):
             print(f"COMMAND  {component['command']}: installed")
             continue
         missing = True
-        address = f"git+https://github.com/kevanwee/{name}@{component['commit']}"
-        print(f'MISSING  {component["command"]}: python -m pip install "{component["package"]} @ {address}"')
+        address = f"https://github.com/kevanwee/{name}/archive/{component['commit']}.zip"
+        print(f'MISSING  {component["command"]}: needs the package "{component["package"]} @ {address}"')
     return int(missing)
 
 
@@ -257,6 +287,8 @@ def parse_arguments(arguments: list[str]) -> argparse.Namespace:
     sources = command("source", add_sources, "record source documents and their hashes")
     sources.add_argument("matter", type=Path)
     sources.add_argument("files", nargs="+", help="paths from the current or matter folder")
+    text = command("text", show_text, "print documents, with warnings about text a reader cannot see")
+    text.add_argument("files", nargs="+", type=Path)
     logging = command("log", log_check, "record a check or a decision")
     logging.add_argument("matter", type=Path)
     logging.add_argument("--check", required=True)
