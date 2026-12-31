@@ -725,6 +725,14 @@
       "strict": false
     },
     {
+      "name": "tabular-review-kevan-wee",
+      "source": "./",
+      "description": "Creates evidence-backed Excel comparisons of terms across multiple contracts or other documents for lawyers and legal teams. Guides users to define comparison questions, review each document, capture checked quotations and clause numbers, flag ambiguity and silent terms, and validate the table before building it.",
+      "category": "Commercial Law",
+      "skills": ["./skills/tabular-review-kevan-wee"],
+      "strict": false
+    },
+    {
       "name": "tech-contract-negotiator-patrick-munro",
       "source": "./",
       "description": "Guide to negotiating technology services agreements, professional services contracts, and commercial B2B transactions. Provides three-position frameworks (provider-favorable, balanced, client-favorable), deal-size tactics, objection handling templates, and concession roadmaps. Use when: (1) Developing negotiation strategies for SaaS, cloud, or managed services agreements, (2) Preparing position papers and fallback positions, (3) Responding to counterparty objections and demands, (4) Creating concession roadmaps that protect critical interests, (5) Assessing tactics based on deal value and leverage, or (6) Structuring balanced outcomes for liability, IP, payment, SLA, or warranty provisions.",
@@ -1718,6 +1726,14 @@
       "license": "AGPL-3.0",
       "category": "Document Tools",
       "skills": ["./skills/word-editor-superdoc"],
+      "strict": false
+    },
+    {
+      "name": "word-redline-kevan-wee",
+      "source": "./",
+      "description": "Reads and writes tracked changes and comments in Word .docx contracts. Use it to prepare lawyer-reviewed redlines, review incoming mark-ups, group and account for every change, and compare a returned document with the version sent to identify untracked changes.",
+      "category": "Document Tools",
+      "skills": ["./skills/word-redline-kevan-wee"],
       "strict": false
     },
     {

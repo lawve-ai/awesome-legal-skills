@@ -1,0 +1,3 @@
+interface:
+  display_name: "Word redline"
+  short_description: "Write tracked changes and comments in Word contracts, and account for every change that comes back"
